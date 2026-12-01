@@ -20,6 +20,12 @@
     @keyframes promoWord { 0% { opacity: 0; transform: scale(.88) translateY(14px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
     .promo-word { animation: promoWord .75s cubic-bezier(.22,1,.36,1) both; }
   </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23db2777'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold' font-size='34'%3EZ.%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="Zoya Naushad | Co-Founder & Marketing Lead — Sales, CRM & BI Portfolio" />
+  <meta property="og:description" content="Explore Zoya Naushad's interactive portfolio: 300+ daily consultative sales calls, Salesforce CRM operations, Tally reconciliation & BI dashboards at A&I Consultancy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zoyanaushad27-sme.github.io/zoya-naushad-portfolio/" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body class="pb-24 bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
 
@@ -106,7 +112,7 @@
           </p>
           <div class="flex flex-col sm:flex-row gap-3 pt-1 justify-center md:justify-start">
             <a href="projects.html" onclick="playTone(600)" class="w-full sm:w-auto text-center px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white font-semibold text-sm shadow-lg shadow-rose-500/25">Explore My Work &rarr;</a>
-            <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" onclick="playTone(640)" class="w-full sm:w-auto text-center px-7 py-3.5 rounded-full bg-white/90 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm">View Resume</a>
+            <button type="button" onclick="openResumeModal()" class="w-full sm:w-auto text-center px-7 py-3.5 rounded-full bg-white/90 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm">View Resume</button>
           </div>
         </div>
 
@@ -229,7 +235,7 @@
     &copy; 2026 Zoya Naushad &bull; Kolkata, India
   </footer>
 
-  <script src="./assets/site.js?v=7"></script>
+  <script src="./assets/site.js?v=8"></script>
   <script>
     function dismissSplash() {
       const s = document.getElementById('promoSplash');

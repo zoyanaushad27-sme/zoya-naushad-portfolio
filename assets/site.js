@@ -144,6 +144,10 @@ function injectAtmosphereAndDoll() {
     .doll-bubble { position: absolute; top: -26px; left: 34px; background: #fff; color: #be185d; border: 1.5px solid #fbcfe8; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,.12); white-space: nowrap; }
     html.dark .doll-bubble { background: #2a1038; color: #fbcfe8; border-color: #831843; }
     @media(max-width:640px) { .sky-sun { width: 46px; height: 46px; right: 10%; } .doll-explorer { bottom: 8px; } }
+    @media (prefers-reduced-motion: reduce) {
+      .sky-sun, .sky-cloud-1, .sky-cloud-2, .sky-birds, .bird-wing, .doll-explorer, .doll-arm, .doll-leg-a, .doll-leg-b { animation: none !important; }
+      body.fade-in, body.fade-out { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
   `;
   document.head.appendChild(style);
   document.body.classList.add('fade-in');
@@ -214,6 +218,22 @@ function injectAtmosphereAndDoll() {
     </svg>
   `;
   document.body.appendChild(guide);
+}
+
+function openResumeModal() {
+  playTone(640);
+  openModal(
+    'Download Zoya Naushad Resume',
+    `<p class="text-sm text-slate-600 dark:text-slate-300 mb-4">Choose your preferred format — both PDF and Word (.docx) share the exact same layout and styling.</p>
+     <div class="flex flex-col gap-3">
+       <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-gradient-to-r from-rose-600 to-purple-600 text-white font-bold text-sm shadow-lg hover:opacity-95 transition">
+         <span>View / Download PDF Resume</span><span>PDF →</span>
+       </a>
+       <a href="./assets/Zoya_Naushad_Resume.docx" download="Zoya_Naushad_Resume.docx" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-rose-50 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-bold text-sm hover:bg-rose-100 dark:hover:bg-white/15 transition">
+         <span>Download Editable Word Resume</span><span>DOCX ↓</span>
+       </a>
+     </div>`
+  );
 }
 
 document.addEventListener('DOMContentLoaded', () => {
