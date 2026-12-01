@@ -82,7 +82,7 @@
   </header>
 
   <!-- Hero Section (Zooms in smoothly when Splash exits) -->
-  <section id="heroWrap" style="transform:scale(.96);transition:transform .75s cubic-bezier(.22,1,.36,1);" class="relative overflow-hidden">
+  <section id="heroWrap" style="z-index:10;transform:scale(.96);transition:transform .75s cubic-bezier(.22,1,.36,1);" class="relative overflow-hidden">
     <svg class="gpu-wave absolute -left-8 inset-y-0 w-[112%] h-full pointer-events-none opacity-35 dark:opacity-20" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="none">
       <path d="M-60 480 C 220 320, 480 540, 760 280 C 960 90, 1140 200, 1300 80" stroke="#ec4899" stroke-width="2" />
       <path d="M-40 340 C 260 180, 520 420, 820 180 C 1020 30, 1180 120, 1320 40" stroke="#9333ea" stroke-width="1.8" />
@@ -134,7 +134,7 @@
   </section>
 
   <!-- Interactive Role Story Switcher -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
+  <section class="relative z-10 max-w-6xl mx-auto px-5 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
     <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 sm:p-8 shadow-sm">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
         <div>
@@ -154,7 +154,7 @@
   </section>
 
   <!-- Featured Live Projects WITH Short Highlight / Insight Pointer -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
+  <section class="relative z-10 max-w-6xl mx-auto px-5 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
     <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
       <div>
         <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Interactive Showcase &amp; Insights</span>
@@ -229,7 +229,7 @@
     &copy; 2026 Zoya Naushad &bull; Kolkata, India
   </footer>
 
-  <script src="./assets/site.js?v=6"></script>
+  <script src="./assets/site.js?v=7"></script>
   <script>
     function dismissSplash() {
       const s = document.getElementById('promoSplash');

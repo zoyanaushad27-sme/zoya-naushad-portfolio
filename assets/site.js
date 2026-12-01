@@ -1,4 +1,4 @@
-// Zoya Naushad Portfolio — Page Transitions, Cute Walking/Waving Girl Guide, Left Drawer, Theme & Contact Us (v6)
+// Zoya Naushad Portfolio — Sky Cycle (Sunset/Sunrise, Clouds, Birds), Exploring Doll Guide, Drawer, Theme & Contact Us (v7)
 let soundOn = localStorage.getItem('zoya_sound') !== 'off';
 let audioCtx = null;
 
@@ -96,34 +96,78 @@ function closeModal() {
   if (bg) bg.style.display = 'none';
 }
 
-function injectPageTransitionsAndGuide() {
+function injectAtmosphereAndDoll() {
   const style = document.createElement('style');
   style.textContent = `
-    @keyframes pageIn { from { opacity: 0; transform: translateY(10px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
-    body.page-enter { animation: pageIn .42s cubic-bezier(.22,1,.36,1) both; }
-    body.page-exit { opacity: 0; transform: scale(.985); transition: opacity .22s ease, transform .22s ease; }
-    @keyframes girlWalk {
-      0%   { transform: translate3d(-10px, 0, 0); }
-      45%  { transform: translate3d(110px, -3px, 0); }
-      50%  { transform: translate3d(110px, 0, 0); }
-      95%  { transform: translate3d(-10px, -3px, 0); }
-      100% { transform: translate3d(-10px, 0, 0); }
+    /* Safe page transition on main/section only (never transform body, so fixed elements never break) */
+    @keyframes fadeOnly { from { opacity: 0; } to { opacity: 1; } }
+    body.fade-in { animation: fadeOnly .35s ease both; }
+    body.fade-out { opacity: 0; transition: opacity .22s ease; }
+
+    /* Automatic Sunset / Sunrise Sky Backdrop */
+    @keyframes skyShift {
+      0%,100% { background: radial-gradient(circle at 75% 18%, rgba(251,146,60,0.22), rgba(244,114,182,0.16) 45%, transparent 75%); }
+      50%     { background: radial-gradient(circle at 28% 24%, rgba(253,186,116,0.28), rgba(168,85,247,0.18) 45%, transparent 75%); }
     }
-    @keyframes armWave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-28deg); } }
-    @keyframes legStepA { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
-    @keyframes legStepB { 0%,100% { transform: rotate(12deg); } 50% { transform: rotate(-10deg); } }
-    .girl-guide-wrap { position: fixed; left: 14px; bottom: 14px; z-index: 45; pointer-events: auto; cursor: pointer; animation: girlWalk 11s ease-in-out infinite; }
-    .girl-arm { transform-origin: 48px 46px; animation: armWave .9s ease-in-out infinite; }
-    .girl-leg-a { transform-origin: 31px 74px; animation: legStepA .7s ease-in-out infinite; }
-    .girl-leg-b { transform-origin: 41px 74px; animation: legStepB .7s ease-in-out infinite; }
-    .girl-bubble { position: absolute; top: -28px; left: 36px; background: #fff; color: #be185d; border: 1.5px solid #fbcfe8; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,.12); white-space: nowrap; }
-    html.dark .girl-bubble { background: #2a1038; color: #fbcfe8; border-color: #831843; }
-    @media(max-width:640px) { .girl-guide-wrap { transform: scale(.86); left: 6px; bottom: 10px; } }
+    @keyframes sunArc {
+      0%,100% { transform: translate3d(0, 0, 0) scale(1); background: radial-gradient(circle, #fde68a, #fb923c); box-shadow: 0 0 45px rgba(251,146,60,0.45); }
+      50%     { transform: translate3d(-120px, -28px, 0) scale(1.08); background: radial-gradient(circle, #fef08a, #f472b6); box-shadow: 0 0 55px rgba(244,114,182,0.45); }
+    }
+    @keyframes cloudDriftA { 0% { transform: translate3d(-12%,0,0); } 100% { transform: translate3d(105vw,0,0); } }
+    @keyframes cloudDriftB { 0% { transform: translate3d(105vw,0,0); } 100% { transform: translate3d(-25%,0,0); } }
+    @keyframes birdFly { 0% { transform: translate3d(-10vw, 10px, 0); } 50% { transform: translate3d(48vw, -16px, 0); } 100% { transform: translate3d(108vw, 6px, 0); } }
+    @keyframes wingFlap { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+
+    .sky-stage { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; animation: skyShift 22s ease-in-out infinite; }
+    .sky-sun { position: absolute; top: 76px; right: 14%; width: 64px; height: 64px; border-radius: 50%; opacity: .7; animation: sunArc 22s ease-in-out infinite; }
+    .sky-cloud-1 { position: absolute; top: 92px; left: 0; opacity: .55; animation: cloudDriftA 44s linear infinite; }
+    .sky-cloud-2 { position: absolute; top: 158px; left: 0; opacity: .42; animation: cloudDriftB 56s linear infinite; }
+    .sky-birds { position: absolute; top: 108px; left: 0; opacity: .65; animation: birdFly 24s linear infinite; }
+    .bird-wing { transform-origin: center; animation: wingFlap .55s ease-in-out infinite; }
+
+    /* Interactive Exploring Doll (weaves behind cards z-index:5 and around content) */
+    @keyframes dollExplore {
+      0%   { transform: translate3d(12px, 0, 0); }
+      25%  { transform: translate3d(34vw, -8px, 0); }
+      50%  { transform: translate3d(68vw, 0, 0); }
+      75%  { transform: translate3d(32vw, -6px, 0); }
+      100% { transform: translate3d(12px, 0, 0); }
+    }
+    @keyframes armWave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-30deg); } }
+    @keyframes legStepA { 0%,100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+    @keyframes legStepB { 0%,100% { transform: rotate(12deg); } 50% { transform: rotate(-12deg); } }
+
+    .doll-explorer { position: fixed; left: 0; bottom: 14px; z-index: 5; cursor: pointer; will-change: transform; animation: dollExplore 22s ease-in-out infinite; }
+    .doll-arm { transform-origin: 48px 46px; animation: armWave .85s ease-in-out infinite; }
+    .doll-leg-a { transform-origin: 31px 74px; animation: legStepA .65s ease-in-out infinite; }
+    .doll-leg-b { transform-origin: 41px 74px; animation: legStepB .65s ease-in-out infinite; }
+    .doll-bubble { position: absolute; top: -26px; left: 34px; background: #fff; color: #be185d; border: 1.5px solid #fbcfe8; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,.12); white-space: nowrap; }
+    html.dark .doll-bubble { background: #2a1038; color: #fbcfe8; border-color: #831843; }
+    @media(max-width:640px) { .sky-sun { width: 46px; height: 46px; right: 10%; } .doll-explorer { bottom: 8px; } }
   `;
   document.head.appendChild(style);
-  document.body.classList.add('page-enter');
+  document.body.classList.add('fade-in');
 
-  // Intercept internal .html links for smooth page exit animation
+  // Atmospheric Sky Layer (Sun, Clouds, Flying Birds)
+  const sky = document.createElement('div');
+  sky.className = 'sky-stage';
+  sky.innerHTML = `
+    <div class="sky-sun"></div>
+    <svg class="sky-cloud-1" width="150" height="58" viewBox="0 0 150 58" fill="none">
+      <path d="M26 48 H124 C136 48 144 40 144 30 C144 21 136 14 126 14 C122 5 112 0 100 0 C87 0 76 7 72 17 C67 13 60 11 53 11 C40 11 29 20 28 32 C18 33 12 39 12 46 C12 47 18 48 26 48 Z" fill="white" fill-opacity="0.72"/>
+    </svg>
+    <svg class="sky-cloud-2" width="120" height="48" viewBox="0 0 150 58" fill="none">
+      <path d="M26 48 H124 C136 48 144 40 144 30 C144 21 136 14 126 14 C122 5 112 0 100 0 C87 0 76 7 72 17 C67 13 60 11 53 11 C40 11 29 20 28 32 C18 33 12 39 12 46 C12 47 18 48 26 48 Z" fill="white" fill-opacity="0.58"/>
+    </svg>
+    <svg class="sky-birds" width="90" height="40" viewBox="0 0 90 40" fill="none">
+      <g class="bird-wing"><path d="M6 20 Q12 10 18 18 Q24 10 30 20" stroke="#9d174d" stroke-width="2" stroke-linecap="round"/></g>
+      <g class="bird-wing" style="animation-delay:.18s;"><path d="M36 12 Q41 4 46 10 Q51 4 56 12" stroke="#7e22ce" stroke-width="1.8" stroke-linecap="round"/></g>
+      <g class="bird-wing" style="animation-delay:.32s;"><path d="M58 24 Q63 16 68 22 Q73 16 78 24" stroke="#be185d" stroke-width="1.6" stroke-linecap="round"/></g>
+    </svg>
+  `;
+  document.body.prepend(sky);
+
+  // Smooth Page-Exit on internal .html navigation
   document.querySelectorAll('a[href$=".html"]').forEach((a) => {
     if (a.target === '_blank') return;
     a.addEventListener('click', (e) => {
@@ -131,51 +175,41 @@ function injectPageTransitionsAndGuide() {
       if (!href || href.startsWith('#')) return;
       e.preventDefault();
       playTone(580, 0.05);
-      document.body.classList.add('page-exit');
+      document.body.classList.add('fade-out');
       setTimeout(() => { window.location.href = href; }, 210);
     });
   });
 
-  // Cute Waving & Walking Girl Guide
+  // Cute Exploring Doll Guide
   const greetings = {
-    'projects.html': 'My Projects!',
-    'insights.html': 'Key Insights!',
-    'about.html': 'My Story!',
+    'projects.html': 'See My Work!',
+    'insights.html': 'Business Tips!',
+    'about.html': 'My Journey!',
   };
   const pageName = window.location.pathname.split('/').pop() || 'index.html';
-  const msg = greetings[pageName] || 'Hi! Explore!';
+  const msg = greetings[pageName] || 'Hi! I’m Zoya!';
 
   const guide = document.createElement('div');
-  guide.className = 'girl-guide-wrap';
-  guide.title = 'Hi! Tap me for a quick guide';
-  guide.onclick = () => openModal('Hi, I’m Zoya!', 'Welcome to my interactive portfolio! Use the top navigation (or left menu on mobile) to explore my live dashboards, business insights, and resume.');
+  guide.className = 'doll-explorer';
+  guide.title = 'Tap me!';
+  guide.onclick = () => openModal('Hi, I’m Zoya!', 'Welcome to my interactive portfolio! Scroll down or use the menu to explore my live dashboards, business insights, and resume.');
   guide.innerHTML = `
-    <div class="girl-bubble">${msg}</div>
-    <svg width="68" height="88" viewBox="0 0 72 96" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Hair back -->
+    <div class="doll-bubble">${msg}</div>
+    <svg width="64" height="84" viewBox="0 0 72 96" fill="none" xmlns="http://www.w3.org/2000/svg">
       <ellipse cx="36" cy="24" rx="16" ry="17" fill="#2d1b2e"/>
-      <!-- Dress -->
       <path d="M24 44 L48 44 L53 74 L19 74 Z" fill="#ec4899"/>
       <path d="M24 44 L48 44 L46 53 L26 53 Z" fill="#be185d"/>
-      <!-- Legs -->
-      <g class="girl-leg-a"><rect x="28" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="30" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
-      <g class="girl-leg-b"><rect x="39" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="42" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
-      <!-- Left Arm -->
+      <g class="doll-leg-a"><rect x="28" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="30" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
+      <g class="doll-leg-b"><rect x="39" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="42" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
       <rect x="19" y="45" width="5" height="16" rx="2.5" transform="rotate(14 21 45)" fill="#fbd3b6"/>
-      <!-- Waving Right Arm -->
-      <g class="girl-arm">
+      <g class="doll-arm">
         <rect x="47" y="31" width="5" height="17" rx="2.5" transform="rotate(28 48 46)" fill="#fbd3b6"/>
         <circle cx="55" cy="31" r="3.2" fill="#fbd3b6"/>
       </g>
-      <!-- Face -->
       <circle cx="36" cy="25" r="12" fill="#fbd3b6"/>
-      <!-- Hair bangs -->
       <path d="M24 23 C25 13, 47 13, 48 23 C43 18, 29 18, 24 23 Z" fill="#2d1b2e"/>
-      <!-- Eyes & Smile -->
-      <circle cx="31.5" cy="25" r="1.6" fill="#1e1028"/>
-      <circle cx="40.5" cy="25" r="1.6" fill="#1e1028"/>
-      <circle cx="29" cy="28" r="2" fill="#fda4af" opacity=".65"/>
-      <circle cx="43" cy="28" r="2" fill="#fda4af" opacity=".65"/>
+      <circle cx="31.5" cy="25" r="1.6" fill="#1e1028"/><circle cx="40.5" cy="25" r="1.6" fill="#1e1028"/>
+      <circle cx="29" cy="28" r="2" fill="#fda4af" opacity=".65"/><circle cx="43" cy="28" r="2" fill="#fda4af" opacity=".65"/>
       <path d="M32.5 29.5 Q36 33 39.5 29.5" stroke="#9d174d" stroke-width="1.6" stroke-linecap="round" fill="none"/>
     </svg>
   `;
@@ -184,7 +218,7 @@ function injectPageTransitionsAndGuide() {
 
 document.addEventListener('DOMContentLoaded', () => {
   syncControls();
-  injectPageTransitionsAndGuide();
+  injectAtmosphereAndDoll();
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) {
