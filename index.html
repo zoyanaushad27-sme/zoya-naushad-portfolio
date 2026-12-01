@@ -2,7 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zoya Naushad | Customer Support, Sales Advisory &amp; Marketing Portfolio</title>
+  <title>Zoya Naushad | Customer Experience, Sales Advisory &amp; Growth</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
@@ -11,15 +11,29 @@
     .glass { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
     @keyframes pathFlow { 0% { stroke-dashoffset: 1000; opacity: .25; } 50% { opacity: .65; } 100% { stroke-dashoffset: 0; opacity: .25; } }
     .bg-path { stroke-dasharray: 220 120; animation: pathFlow 16s linear infinite; }
+    @keyframes shimmerText { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .kinetic-name { background-size: 200% auto; animation: shimmerText 5s ease infinite; }
     @keyframes floatSoft { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     .float-soft { animation: floatSoft 4.5s ease-in-out infinite; }
-    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-    .hero-enter { animation: fadeSlideUp .8s cubic-bezier(.22,1,.36,1) both; }
+    @keyframes introPop { 0% { opacity: 0; transform: scale(.92) translateY(14px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+    .intro-pop { animation: introPop .75s cubic-bezier(.22,1,.36,1) both; }
   </style>
 </head>
 <body class="pb-24 bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
 
-  <!-- Left-Side Mobile Drawer Overlay -->
+  <!-- Opening Promo Splash Animation (Auto-fades cleanly) -->
+  <div id="promoSplash" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-gradient-to-br from-rose-950 via-[#2a1038] to-slate-950 text-white px-6 text-center transition-opacity duration-700">
+    <div class="intro-pop space-y-3">
+      <div class="text-xs font-bold tracking-[0.28em] uppercase text-rose-300">Welcome</div>
+      <div class="font-serif text-4xl sm:text-6xl font-bold">
+        Hi, I&rsquo;m <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-300 via-pink-200 to-purple-300">Zoya Naushad</span>
+      </div>
+      <p class="text-sm sm:text-base text-rose-100/80 max-w-md mx-auto">Customer Experience &bull; Sales Advisory &bull; Growth Storytelling</p>
+    </div>
+    <button onclick="dismissSplash()" class="mt-8 text-xs font-semibold text-rose-300/80 hover:text-white underline">Enter Portfolio</button>
+  </div>
+
+  <!-- Left-Side Slide-In Mobile Drawer -->
   <div id="drawerOverlay" onclick="closeLeftDrawer()" style="display:none;" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs">
     <aside id="leftDrawer" onclick="event.stopPropagation()" style="transform:translateX(-100%);transition:transform .24s ease;" class="fixed inset-y-0 left-0 w-72 bg-white dark:bg-[#1a0f24] border-r border-rose-200 dark:border-rose-900 p-6 flex flex-col justify-between shadow-2xl">
       <div>
@@ -36,22 +50,18 @@
           <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">LinkedIn &#8599;</a>
         </nav>
       </div>
-      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">
-        Kolkata, India &bull; +91 6291822645
-      </div>
+      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">Kolkata, India &bull; +91 6291822645</div>
     </aside>
   </div>
 
-  <!-- Top Navbar (Left Hamburger on Mobile, Right Sunset Theme Icon) -->
+  <!-- Symmetrical 3-Point Navbar (Left Drawer | Center Logo on Mobile | Right Sunset Icon) -->
   <header class="sticky top-0 z-40 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-        <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
-      </div>
-      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+      <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a href="index.html" class="font-serif text-2xl font-bold text-rose-700 dark:text-rose-300 tracking-tight">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold">
         <a href="index.html" class="text-rose-600 dark:text-rose-300">Home</a>
         <a href="projects.html" class="hover:text-rose-600 transition">Projects</a>
         <a href="insights.html" class="hover:text-rose-600 transition">Business Insights</a>
@@ -62,7 +72,7 @@
     </div>
   </header>
 
-  <!-- Hero Section with Animated Background Paths -->
+  <!-- Hero Section (Scriptwriter Storytelling + Animated Background Paths) -->
   <section class="relative overflow-hidden">
     <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-45 dark:opacity-25" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="none">
       <path class="bg-path" d="M-100 480 C 200 320, 480 560, 760 280 C 960 90, 1140 200, 1320 80" stroke="#ec4899" stroke-width="2" />
@@ -70,40 +80,39 @@
       <path class="bg-path" style="animation-delay:-8s" d="M-120 560 C 240 420, 560 600, 880 360 C 1080 210, 1200 280, 1360 160" stroke="#f43f5e" stroke-width="1.5" />
     </svg>
 
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:pt-16 sm:pb-20">
-      <div class="grid md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-7 space-y-5 hero-enter text-center md:text-left">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-100/90 dark:bg-rose-950/80 text-rose-700 dark:text-rose-200 text-xs font-bold uppercase tracking-wide">
-            <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span> Kolkata, India &bull; Customer Support &bull; Sales &amp; Marketing
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-6 pt-12 pb-16 sm:pt-20 sm:pb-24">
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7 space-y-5 text-center md:text-left">
+          <div class="text-xs font-extrabold tracking-[0.22em] uppercase text-rose-600 dark:text-rose-300">
+            Customer Experience &bull; Growth &amp; Strategy
           </div>
-          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-slate-900 dark:text-white">
-            Hi, I&rsquo;m <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-purple-600 dark:from-rose-300 dark:to-purple-300">Zoya Naushad</span>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] text-slate-900 dark:text-white">
+            Hi, I&rsquo;m <span class="kinetic-name text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-pink-500 to-purple-600 dark:from-rose-300 dark:via-pink-200 dark:to-purple-300">Zoya Naushad</span>.
           </h1>
-          <p class="text-sm sm:text-lg text-slate-600 dark:text-rose-100/85 leading-relaxed max-w-2xl mx-auto md:mx-0">
-            B.Com graduate &amp; Co-Founder / Marketing Lead at <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="text-rose-600 dark:text-rose-300 font-semibold underline">A&amp;I Consultancy</a>. Experienced in <strong>300+ daily customer calls</strong>, <strong>consultative cross-selling</strong>, <strong>Salesforce CRM</strong>, <strong>sales advisory</strong>, and <strong>closing sales calls</strong>.
+          <p class="text-base sm:text-lg text-slate-600 dark:text-rose-100/85 leading-relaxed max-w-xl mx-auto md:mx-0">
+            I turn everyday customer conversations into lasting brand trust. As Co-Founder &amp; Marketing Lead at <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="text-rose-600 dark:text-rose-300 font-semibold underline">A&amp;I Consultancy</a>, I blend frontline empathy from <strong>300+ daily interactions</strong> with consultative sales advisory, creative outreach, and data-backed clarity.
           </p>
-          <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1 justify-center md:justify-start">
-            <a href="projects.html" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white font-semibold text-sm shadow-lg shadow-rose-500/25">Explore Projects &rarr;</a>
-            <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-white dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm">Download Resume</a>
-            <a href="insights.html" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-white/80 dark:bg-white/5 border border-rose-200 dark:border-rose-800 font-semibold text-sm">Business Insights</a>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 justify-center md:justify-start">
+            <a href="projects.html" class="w-full sm:w-auto text-center px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white font-semibold text-sm shadow-lg shadow-rose-500/25 hover:opacity-95 transition">Explore My Work &rarr;</a>
+            <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" class="w-full sm:w-auto text-center px-7 py-3.5 rounded-full bg-white/90 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm hover:bg-rose-50 transition">View Resume</a>
           </div>
         </div>
 
-        <div class="md:col-span-5 hero-enter" style="animation-delay:.12s;">
-          <div class="float-soft glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/60 rounded-3xl p-5 sm:p-6 shadow-xl shadow-rose-200/40 dark:shadow-none">
-            <div class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300 mb-3.5 text-center md:text-left">Quick Impact Snapshot</div>
-            <div class="grid grid-cols-2 gap-3">
-              <div onclick="openModal('300+ Daily Calls','Managed 300+ inbound & outbound customer calls daily at Woodrock Infotech with high CSAT and consultative cross-selling.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900">
-                <div class="text-xl sm:text-2xl font-extrabold text-rose-700 dark:text-rose-300">300+</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Daily Calls</div>
+        <div class="md:col-span-5">
+          <div class="float-soft glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/60 rounded-3xl p-6 shadow-xl shadow-rose-200/40 dark:shadow-none">
+            <div class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300 mb-4 text-center md:text-left">Impact Highlights</div>
+            <div class="grid grid-cols-2 gap-3.5">
+              <div onclick="openModal('300+ Daily Interactions','Managed 300+ inbound & outbound customer calls daily with high CSAT and natural consultative cross-selling.')" class="cursor-pointer p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900">
+                <div class="text-2xl font-extrabold text-rose-700 dark:text-rose-300">300+</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Daily Calls</div>
               </div>
-              <div onclick="openModal('Sales Advisory & Closing','Co-led marketing campaigns, cold calling, and closing sales calls at A&I Consultancy—doubling conversion with pain-first Script B.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900">
-                <div class="text-xl sm:text-2xl font-extrabold text-purple-700 dark:text-purple-300">2.1x</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Conversion Lift</div>
+              <div onclick="openModal('2.1x Conversion Lift','Pain-first discovery scripts and consultative closing calls doubled Closed Won conversion from ~6% to ~13%.')" class="cursor-pointer p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900">
+                <div class="text-2xl font-extrabold text-purple-700 dark:text-purple-300">2.1x</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Sales Conversion</div>
               </div>
-              <div onclick="openModal('4,050+ Rows Analyzed','Built 4 portfolio projects covering 1,800+ support tickets, 1,200+ invoices, and 1,050+ CRM sales leads.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900">
-                <div class="text-xl sm:text-2xl font-extrabold text-pink-700 dark:text-pink-300">4,050+</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Data Records</div>
+              <div onclick="openModal('4,050+ Records Analyzed','Structured 1,800+ support tickets, 1,200+ invoices, and 1,050+ CRM leads into actionable dashboards.')" class="cursor-pointer p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900">
+                <div class="text-2xl font-extrabold text-pink-700 dark:text-pink-300">4,050+</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Rows Analyzed</div>
               </div>
-              <div onclick="openModal('Live BI & 3D Deck','Interactive mobile-friendly HTML dashboards, Excel Master workbooks, PDF SOPs, and 10-slide 3D presentation.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
-                <div class="text-xl sm:text-2xl font-extrabold text-amber-700 dark:text-amber-300">4</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Case Studies</div>
+              <div onclick="openModal('4 Interactive Projects','Live mobile-friendly HTML dashboards, Excel Master workbooks, PDF SOPs, and a 10-slide 3D presentation.')" class="cursor-pointer p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
+                <div class="text-2xl font-extrabold text-amber-700 dark:text-amber-300">4</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Case Studies</div>
               </div>
             </div>
           </div>
@@ -112,43 +121,43 @@
     </div>
   </section>
 
-  <!-- Business Pointers -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
-    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
+  <!-- Scroll-Reveal Business Value Pointers -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-6 py-10 reveal opacity-0 translate-y-6 transition-all duration-700">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-6">
       <div>
-        <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Business Value Pointers</span>
-        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">How I Drive Measurable Business Results</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">What I Bring to a Team</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Business Value &amp; Operational Insights</h2>
       </div>
-      <a href="insights.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">Deep-Dive Insights &rarr;</a>
+      <a href="insights.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">Explore All Insights &rarr;</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <div onclick="openModal('1. Consultative Cross-Selling','During 300+ daily support interactions, identifying genuine customer needs turns routine service calls into revenue-generating cross-sell opportunities.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
-        <div class="text-rose-600 font-extrabold text-sm mb-1">01 &bull; Support + Cross-Sell</div>
-        <p class="text-xs text-slate-600 dark:text-rose-100/80">Turning high-volume inbound support into consultative retention &amp; product adoption.</p>
+      <div onclick="openModal('1. Empathy Meets Cross-Selling','Resolving a customer’s core concern first earns trust—turning routine support calls into natural, value-driven cross-selling moments.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
+        <div class="text-rose-600 font-extrabold text-sm mb-1.5">01 &bull; Support + Cross-Sell</div>
+        <p class="text-xs text-slate-600 dark:text-rose-100/80 leading-relaxed">Turning high-volume service calls into consultative retention &amp; product adoption.</p>
       </div>
-      <div onclick="openModal('2. Sales Advisory & Closing','At A&I Consultancy, pairing market research with pain-first discovery calls doubled Closed Won conversion from ~6% to ~13%.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
-        <div class="text-purple-600 font-extrabold text-sm mb-1">02 &bull; Sales Call Closure</div>
-        <p class="text-xs text-slate-600 dark:text-rose-100/80">Structured objection handling, consultative advisory, and follow-up discipline.</p>
+      <div onclick="openModal('2. Sales Advisory & Closing','Leading with client pain points instead of feature lists doubled Closed Won conversion across 1,050+ tracked outreach leads.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
+        <div class="text-purple-600 font-extrabold text-sm mb-1.5">02 &bull; Closing Sales Calls</div>
+        <p class="text-xs text-slate-600 dark:text-rose-100/80 leading-relaxed">Calm objection handling, discovery questioning, and structured follow-ups.</p>
       </div>
-      <div onclick="openModal('3. SLA & Backlog Control','Data analysis of 1,800+ tickets pinpointed +45% Monday volume spikes—rebalancing schedules protects SLA compliance.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
-        <div class="text-pink-600 font-extrabold text-sm mb-1">03 &bull; SLA Optimization</div>
-        <p class="text-xs text-slate-600 dark:text-rose-100/80">Using Pivot Tables &amp; VLOOKUP trackers to catch bottlenecks before they breach.</p>
+      <div onclick="openModal('3. SLA & Backlog Clarity','Spotting +45% Monday ticket surges in Excel lets teams rebalance schedules before response times slip.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
+        <div class="text-pink-600 font-extrabold text-sm mb-1.5">03 &bull; SLA Optimization</div>
+        <p class="text-xs text-slate-600 dark:text-rose-100/80 leading-relaxed">Using Pivot Tables &amp; VLOOKUP trackers to catch bottlenecks early.</p>
       </div>
-      <div onclick="openModal('4. AI-Assisted Workflows','Using Generative AI prompts for weekly executive summaries and call-outcome clustering saves hours of manual reporting.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
-        <div class="text-indigo-600 font-extrabold text-sm mb-1">04 &bull; Practical AI Ops</div>
-        <p class="text-xs text-slate-600 dark:text-rose-100/80">Self-learned prompt engineering applied to pitch templates &amp; weekly summaries.</p>
+      <div onclick="openModal('4. Practical AI & Design','Self-learned prompt engineering and clean visual presentation design save hours of manual weekly reporting.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
+        <div class="text-indigo-600 font-extrabold text-sm mb-1.5">04 &bull; AI &amp; Storytelling</div>
+        <p class="text-xs text-slate-600 dark:text-rose-100/80 leading-relaxed">Turning raw operational numbers into clear, executive-ready narratives.</p>
       </div>
     </div>
   </section>
 
-  <!-- Live Dashboards -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
-    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
+  <!-- Featured Projects -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-6 py-10 reveal opacity-0 translate-y-6 transition-all duration-700">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-6">
       <div>
         <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Interactive Showcase</span>
-        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Explore Live Dashboards &amp; 3D Deck</h2>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Live Dashboards &amp; 3D Presentation</h2>
       </div>
-      <a href="projects.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">All Projects &amp; Downloads &rarr;</a>
+      <a href="projects.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">All Projects &rarr;</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
       <a href="./01-customer-support-sla-dashboard/deliverables/Customer_Ops_SLA_Dashboard.html" target="_blank" class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:border-rose-500 transition block">
@@ -187,15 +196,24 @@
     </div>
   </div>
 
-  <footer class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-8 text-center text-xs text-slate-500 dark:text-rose-200/60">
+  <footer class="max-w-6xl mx-auto px-5 sm:px-6 pt-6 pb-8 text-center text-xs text-slate-500 dark:text-rose-200/60">
     <div class="flex flex-wrap justify-center gap-4 mb-3 font-semibold text-xs sm:text-sm">
       <a href="mailto:zoyanaushad21@gmail.com" class="text-rose-600 dark:text-rose-300 hover:underline">zoyanaushad21@gmail.com</a> &bull;
-      <a href="https://wa.me/916291822645" target="_blank" class="text-emerald-600 dark:text-emerald-300 hover:underline">WhatsApp: +91 6291822645</a> &bull;
+      <a href="https://wa.me/916291822645" target="_blank" class="text-emerald-600 dark:text-emerald-300 hover:underline">WhatsApp</a> &bull;
       <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="text-blue-600 dark:text-blue-300 hover:underline">LinkedIn</a> &bull;
       <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="text-purple-600 dark:text-purple-300 hover:underline">A&amp;I Consultancy</a>
     </div>
     &copy; 2026 Zoya Naushad &bull; Kolkata, India
   </footer>
   <script src="./assets/site.js"></script>
+  <script>
+    function dismissSplash() {
+      const s = document.getElementById('promoSplash');
+      if (!s) return;
+      s.style.opacity = '0';
+      setTimeout(() => { s.style.display = 'none'; }, 650);
+    }
+    setTimeout(dismissSplash, 1750);
+  </script>
 </body>
 </html>
