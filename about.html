@@ -99,6 +99,28 @@
   </div>
 
   <!-- Symmetrical Top Navbar -->
+  <!-- Left-Side Slide-In Mobile Drawer -->
+  <div id="drawerOverlay" onclick="closeLeftDrawer()" style="display:none;" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs">
+    <aside id="leftDrawer" onclick="event.stopPropagation()" style="transform:translate3d(-100%,0,0);transition:transform .26s cubic-bezier(.22,1,.36,1);" class="fixed inset-y-0 left-0 w-72 bg-white dark:bg-[#1a0f24] border-r border-rose-200 dark:border-rose-900 p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-rose-100 dark:border-rose-900/60">
+          <span class="font-serif text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600">.</span></span>
+          <button onclick="closeLeftDrawer()" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 dark:hover:bg-white/10 text-xl leading-none">&times;</button>
+        </div>
+        <nav class="mt-5 flex flex-col gap-2 text-sm font-semibold">
+          <a href="index.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Home</a>
+          <a href="projects.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Projects</a>
+          <a href="insights.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Business Insights</a>
+          <a href="about.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">About &amp; Experience</a>
+          <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">A&amp;I Consultancy &#8599;</a>
+          <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">LinkedIn &#8599;</a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">Kolkata, India &bull; +91 6291822645</div>
+    </aside>
+  </div>
+
+  <!-- Symmetrical Top Navbar -->
   <header class="sticky top-0 z-40 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
@@ -120,6 +142,7 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-8">
+    <div class="mb-6"><a href="index.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/85 dark:bg-white/10 border border-rose-200 dark:border-rose-800 text-xs font-bold text-rose-700 dark:text-rose-200 hover:border-rose-400 transition">&larr; Back to Home</a></div>
     <div class="text-center max-w-2xl mx-auto">
       <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Profile &amp; Credentials</span>
       <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white">About Zoya Naushad</h1>
@@ -194,6 +217,6 @@
       <p id="modalBody" class="text-sm text-slate-600 dark:text-rose-100/85 leading-relaxed"></p>
       <div class="text-right mt-5"><button onclick="closeModal()" class="px-4 py-2 rounded-full bg-rose-600 text-white text-xs font-bold">Close</button></div>
     </div>
-  <script src="./assets/site.js?v=5"></script>
+  <script src="./assets/site.js?v=6"></script>
 </body>
 </html>

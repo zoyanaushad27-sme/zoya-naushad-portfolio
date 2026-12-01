@@ -1,4 +1,4 @@
-// Zoya Naushad Portfolio — Fluid Animations, Left Drawer, Sunset/Sound Icons & Contact Us (v5)
+// Zoya Naushad Portfolio — Page Transitions, Cute Walking/Waving Girl Guide, Left Drawer, Theme & Contact Us (v6)
 let soundOn = localStorage.getItem('zoya_sound') !== 'off';
 let audioCtx = null;
 
@@ -96,8 +96,95 @@ function closeModal() {
   if (bg) bg.style.display = 'none';
 }
 
+function injectPageTransitionsAndGuide() {
+  const style = document.createElement('style');
+  style.textContent = `
+    @keyframes pageIn { from { opacity: 0; transform: translateY(10px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    body.page-enter { animation: pageIn .42s cubic-bezier(.22,1,.36,1) both; }
+    body.page-exit { opacity: 0; transform: scale(.985); transition: opacity .22s ease, transform .22s ease; }
+    @keyframes girlWalk {
+      0%   { transform: translate3d(-10px, 0, 0); }
+      45%  { transform: translate3d(110px, -3px, 0); }
+      50%  { transform: translate3d(110px, 0, 0); }
+      95%  { transform: translate3d(-10px, -3px, 0); }
+      100% { transform: translate3d(-10px, 0, 0); }
+    }
+    @keyframes armWave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-28deg); } }
+    @keyframes legStepA { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+    @keyframes legStepB { 0%,100% { transform: rotate(12deg); } 50% { transform: rotate(-10deg); } }
+    .girl-guide-wrap { position: fixed; left: 14px; bottom: 14px; z-index: 45; pointer-events: auto; cursor: pointer; animation: girlWalk 11s ease-in-out infinite; }
+    .girl-arm { transform-origin: 48px 46px; animation: armWave .9s ease-in-out infinite; }
+    .girl-leg-a { transform-origin: 31px 74px; animation: legStepA .7s ease-in-out infinite; }
+    .girl-leg-b { transform-origin: 41px 74px; animation: legStepB .7s ease-in-out infinite; }
+    .girl-bubble { position: absolute; top: -28px; left: 36px; background: #fff; color: #be185d; border: 1.5px solid #fbcfe8; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,.12); white-space: nowrap; }
+    html.dark .girl-bubble { background: #2a1038; color: #fbcfe8; border-color: #831843; }
+    @media(max-width:640px) { .girl-guide-wrap { transform: scale(.86); left: 6px; bottom: 10px; } }
+  `;
+  document.head.appendChild(style);
+  document.body.classList.add('page-enter');
+
+  // Intercept internal .html links for smooth page exit animation
+  document.querySelectorAll('a[href$=".html"]').forEach((a) => {
+    if (a.target === '_blank') return;
+    a.addEventListener('click', (e) => {
+      const href = a.getAttribute('href');
+      if (!href || href.startsWith('#')) return;
+      e.preventDefault();
+      playTone(580, 0.05);
+      document.body.classList.add('page-exit');
+      setTimeout(() => { window.location.href = href; }, 210);
+    });
+  });
+
+  // Cute Waving & Walking Girl Guide
+  const greetings = {
+    'projects.html': 'My Projects!',
+    'insights.html': 'Key Insights!',
+    'about.html': 'My Story!',
+  };
+  const pageName = window.location.pathname.split('/').pop() || 'index.html';
+  const msg = greetings[pageName] || 'Hi! Explore!';
+
+  const guide = document.createElement('div');
+  guide.className = 'girl-guide-wrap';
+  guide.title = 'Hi! Tap me for a quick guide';
+  guide.onclick = () => openModal('Hi, I’m Zoya!', 'Welcome to my interactive portfolio! Use the top navigation (or left menu on mobile) to explore my live dashboards, business insights, and resume.');
+  guide.innerHTML = `
+    <div class="girl-bubble">${msg}</div>
+    <svg width="68" height="88" viewBox="0 0 72 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Hair back -->
+      <ellipse cx="36" cy="24" rx="16" ry="17" fill="#2d1b2e"/>
+      <!-- Dress -->
+      <path d="M24 44 L48 44 L53 74 L19 74 Z" fill="#ec4899"/>
+      <path d="M24 44 L48 44 L46 53 L26 53 Z" fill="#be185d"/>
+      <!-- Legs -->
+      <g class="girl-leg-a"><rect x="28" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="30" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
+      <g class="girl-leg-b"><rect x="39" y="72" width="5" height="16" rx="2.5" fill="#fbd3b6"/><ellipse cx="42" cy="89" rx="4.5" ry="2.5" fill="#831843"/></g>
+      <!-- Left Arm -->
+      <rect x="19" y="45" width="5" height="16" rx="2.5" transform="rotate(14 21 45)" fill="#fbd3b6"/>
+      <!-- Waving Right Arm -->
+      <g class="girl-arm">
+        <rect x="47" y="31" width="5" height="17" rx="2.5" transform="rotate(28 48 46)" fill="#fbd3b6"/>
+        <circle cx="55" cy="31" r="3.2" fill="#fbd3b6"/>
+      </g>
+      <!-- Face -->
+      <circle cx="36" cy="25" r="12" fill="#fbd3b6"/>
+      <!-- Hair bangs -->
+      <path d="M24 23 C25 13, 47 13, 48 23 C43 18, 29 18, 24 23 Z" fill="#2d1b2e"/>
+      <!-- Eyes & Smile -->
+      <circle cx="31.5" cy="25" r="1.6" fill="#1e1028"/>
+      <circle cx="40.5" cy="25" r="1.6" fill="#1e1028"/>
+      <circle cx="29" cy="28" r="2" fill="#fda4af" opacity=".65"/>
+      <circle cx="43" cy="28" r="2" fill="#fda4af" opacity=".65"/>
+      <path d="M32.5 29.5 Q36 33 39.5 29.5" stroke="#9d174d" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </svg>
+  `;
+  document.body.appendChild(guide);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   syncControls();
+  injectPageTransitionsAndGuide();
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) {
