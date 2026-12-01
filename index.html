@@ -6,14 +6,51 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
-  <style>.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);} @keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}} .float-soft{animation:floatSoft 4.5s ease-in-out infinite;}</style>
+  <style>
+    html, body { overflow-x: hidden; }
+    .glass { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+    @keyframes pathFlow { 0% { stroke-dashoffset: 1000; opacity: .25; } 50% { opacity: .65; } 100% { stroke-dashoffset: 0; opacity: .25; } }
+    .bg-path { stroke-dasharray: 220 120; animation: pathFlow 16s linear infinite; }
+    @keyframes floatSoft { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .float-soft { animation: floatSoft 4.5s ease-in-out infinite; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    .hero-enter { animation: fadeSlideUp .8s cubic-bezier(.22,1,.36,1) both; }
+  </style>
 </head>
-<body class="overflow-x-hidden pb-16 bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
+<body class="pb-24 bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
+  <!-- Left-Side Mobile Drawer Overlay -->
+  <div id="drawerOverlay" onclick="closeLeftDrawer()" style="display:none;" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs">
+    <aside id="leftDrawer" onclick="event.stopPropagation()" style="transform:translateX(-100%);transition:transform .24s ease;" class="fixed inset-y-0 left-0 w-72 bg-white dark:bg-[#1a0f24] border-r border-rose-200 dark:border-rose-900 p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-rose-100 dark:border-rose-900/60">
+          <span class="font-serif text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600">.</span></span>
+          <button onclick="closeLeftDrawer()" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 dark:hover:bg-white/10 text-xl leading-none">&times;</button>
+        </div>
+        <nav class="mt-5 flex flex-col gap-2 text-sm font-semibold">
+          <a href="index.html" class="px-3 py-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-200">Home</a>
+          <a href="projects.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Projects</a>
+          <a href="insights.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Business Insights</a>
+          <a href="about.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">About &amp; Experience</a>
+          <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">A&amp;I Consultancy &#8599;</a>
+          <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">LinkedIn &#8599;</a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">
+        Kolkata, India &bull; +91 6291822645
+      </div>
+    </aside>
+  </div>
+
+  <!-- Top Navbar (Left Hamburger on Mobile, Right Sunset Theme Icon) -->
+  <header class="sticky top-0 z-40 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <div class="flex items-center gap-3">
+        <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      </div>
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
         <a href="index.html" class="text-rose-600 dark:text-rose-300">Home</a>
         <a href="projects.html" class="hover:text-rose-600 transition">Projects</a>
@@ -21,74 +58,68 @@
         <a href="about.html" class="hover:text-rose-600 transition">About &amp; Experience</a>
         <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
       </nav>
-      <div class="flex items-center gap-2">
-        <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode" title="Toggle Dark Mode" class="p-2 rounded-full border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10 hover:border-rose-400 transition"></button>
-        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-rose-200 dark:border-rose-800" aria-label="Menu">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </div>
-    </div>
-    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-rose-100 dark:border-rose-900/50 flex flex-col gap-2 text-sm font-semibold">
-      <a href="index.html" class="py-1.5 text-rose-600">Home</a>
-      <a href="projects.html" class="py-1.5">Projects</a>
-      <a href="insights.html" class="py-1.5">Business Insights</a>
-      <a href="about.html" class="py-1.5">About &amp; Experience</a>
-      <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="py-1.5">A&amp;I Consultancy</a>
+      <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Theme" title="Toggle Theme" class="p-2.5 rounded-full border border-rose-200 dark:border-rose-800 bg-amber-50/80 dark:bg-white/10 text-amber-600 dark:text-rose-200 hover:scale-105 transition"></button>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-14 sm:pt-16 sm:pb-18">
-    <div class="grid md:grid-cols-12 gap-8 items-center">
-      <div class="md:col-span-7 space-y-5">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-100 dark:bg-rose-950/70 text-rose-700 dark:text-rose-200 text-xs font-bold uppercase tracking-wide">
-          <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span> Kolkata, India &bull; Customer Support &bull; Sales &amp; Marketing
-        </div>
-        <h1 class="font-serif text-4xl sm:text-5xl font-bold leading-tight text-slate-900 dark:text-white">
-          Hi, I&rsquo;m <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-purple-600 dark:from-rose-300 dark:to-purple-300">Zoya Naushad</span>
-        </h1>
-        <p class="text-base sm:text-lg text-slate-600 dark:text-rose-100/80 leading-relaxed">
-          B.Com graduate &amp; Co-Founder / Marketing Lead at <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="text-rose-600 dark:text-rose-300 font-semibold underline">A&amp;I Consultancy</a>. Experienced in <strong>300+ daily customer calls</strong>, <strong>consultative cross-selling</strong>, <strong>Salesforce CRM</strong>, <strong>sales advisory</strong>, and <strong>closing sales calls</strong>.
-        </p>
-        <div class="flex flex-wrap gap-3 pt-1">
-          <a href="projects.html" class="px-5 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white font-semibold text-sm shadow-lg shadow-rose-500/25">Explore Projects &rarr;</a>
-          <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" class="px-5 py-3 rounded-full bg-white dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm">Download Resume</a>
-          <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20visited%20your%20portfolio%20website." target="_blank" class="px-5 py-3 rounded-full bg-emerald-600 text-white font-semibold text-sm hover:bg-emerald-700 transition">WhatsApp Me</a>
-          <a href="tel:+916291822645" class="px-5 py-3 rounded-full bg-white/80 dark:bg-white/10 border border-slate-200 dark:border-rose-800 font-semibold text-sm">Call Now</a>
-        </div>
-      </div>
+  <!-- Hero Section with Animated Background Paths -->
+  <section class="relative overflow-hidden">
+    <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-45 dark:opacity-25" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="none">
+      <path class="bg-path" d="M-100 480 C 200 320, 480 560, 760 280 C 960 90, 1140 200, 1320 80" stroke="#ec4899" stroke-width="2" />
+      <path class="bg-path" style="animation-delay:-4s" d="M-80 340 C 260 180, 520 420, 820 180 C 1020 30, 1180 120, 1340 40" stroke="#9333ea" stroke-width="1.8" />
+      <path class="bg-path" style="animation-delay:-8s" d="M-120 560 C 240 420, 560 600, 880 360 C 1080 210, 1200 280, 1360 160" stroke="#f43f5e" stroke-width="1.5" />
+    </svg>
 
-      <div class="md:col-span-5">
-        <div class="float-soft glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/60 rounded-3xl p-6 shadow-xl shadow-rose-200/40 dark:shadow-none">
-          <div class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300 mb-4">Quick Impact Snapshot</div>
-          <div class="grid grid-cols-2 gap-3.5">
-            <div onclick="openModal('300+ Daily Calls','Managed 300+ inbound & outbound customer calls daily at Woodrock Infotech with high CSAT and consultative cross-selling.')" class="cursor-pointer p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900 hover:border-rose-400 transition">
-              <div class="text-2xl font-extrabold text-rose-700 dark:text-rose-300">300+</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Daily Customer Calls</div>
-            </div>
-            <div onclick="openModal('Sales Advisory & Closing','Co-led marketing campaigns, cold calling, and closing sales calls at A&I Consultancy—doubling conversion with pain-first Script B.')" class="cursor-pointer p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900 hover:border-purple-400 transition">
-              <div class="text-2xl font-extrabold text-purple-700 dark:text-purple-300">2.1x</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Pitch Conversion Lift</div>
-            </div>
-            <div onclick="openModal('4,050+ Rows Analyzed','Built 4 portfolio projects covering 1,800+ support tickets, 1,200+ invoices, and 1,050+ CRM sales leads.')" class="cursor-pointer p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900 hover:border-pink-400 transition">
-              <div class="text-2xl font-extrabold text-pink-700 dark:text-pink-300">4,050+</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Records Analyzed</div>
-            </div>
-            <div onclick="openModal('Live BI & 3D Deck','Interactive mobile-friendly HTML dashboards, Excel Master workbooks, PDF SOPs, and 10-slide 3D presentation.')" class="cursor-pointer p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50 hover:border-amber-400 transition">
-              <div class="text-2xl font-extrabold text-amber-700 dark:text-amber-300">4</div><div class="text-xs text-slate-600 dark:text-rose-100/75 mt-1">Live Case Studies</div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <div class="grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 space-y-5 hero-enter text-center md:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-100/90 dark:bg-rose-950/80 text-rose-700 dark:text-rose-200 text-xs font-bold uppercase tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span> Kolkata, India &bull; Customer Support &bull; Sales &amp; Marketing
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-slate-900 dark:text-white">
+            Hi, I&rsquo;m <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-purple-600 dark:from-rose-300 dark:to-purple-300">Zoya Naushad</span>
+          </h1>
+          <p class="text-sm sm:text-lg text-slate-600 dark:text-rose-100/85 leading-relaxed max-w-2xl mx-auto md:mx-0">
+            B.Com graduate &amp; Co-Founder / Marketing Lead at <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="text-rose-600 dark:text-rose-300 font-semibold underline">A&amp;I Consultancy</a>. Experienced in <strong>300+ daily customer calls</strong>, <strong>consultative cross-selling</strong>, <strong>Salesforce CRM</strong>, <strong>sales advisory</strong>, and <strong>closing sales calls</strong>.
+          </p>
+          <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1 justify-center md:justify-start">
+            <a href="projects.html" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white font-semibold text-sm shadow-lg shadow-rose-500/25">Explore Projects &rarr;</a>
+            <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-white dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-semibold text-sm">Download Resume</a>
+            <a href="insights.html" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-white/80 dark:bg-white/5 border border-rose-200 dark:border-rose-800 font-semibold text-sm">Business Insights</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 hero-enter" style="animation-delay:.12s;">
+          <div class="float-soft glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/60 rounded-3xl p-5 sm:p-6 shadow-xl shadow-rose-200/40 dark:shadow-none">
+            <div class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300 mb-3.5 text-center md:text-left">Quick Impact Snapshot</div>
+            <div class="grid grid-cols-2 gap-3">
+              <div onclick="openModal('300+ Daily Calls','Managed 300+ inbound & outbound customer calls daily at Woodrock Infotech with high CSAT and consultative cross-selling.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900">
+                <div class="text-xl sm:text-2xl font-extrabold text-rose-700 dark:text-rose-300">300+</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Daily Calls</div>
+              </div>
+              <div onclick="openModal('Sales Advisory & Closing','Co-led marketing campaigns, cold calling, and closing sales calls at A&I Consultancy—doubling conversion with pain-first Script B.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900">
+                <div class="text-xl sm:text-2xl font-extrabold text-purple-700 dark:text-purple-300">2.1x</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Conversion Lift</div>
+              </div>
+              <div onclick="openModal('4,050+ Rows Analyzed','Built 4 portfolio projects covering 1,800+ support tickets, 1,200+ invoices, and 1,050+ CRM sales leads.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900">
+                <div class="text-xl sm:text-2xl font-extrabold text-pink-700 dark:text-pink-300">4,050+</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Data Records</div>
+              </div>
+              <div onclick="openModal('Live BI & 3D Deck','Interactive mobile-friendly HTML dashboards, Excel Master workbooks, PDF SOPs, and 10-slide 3D presentation.')" class="cursor-pointer p-3.5 sm:p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
+                <div class="text-xl sm:text-2xl font-extrabold text-amber-700 dark:text-amber-300">4</div><div class="text-[11px] sm:text-xs text-slate-600 dark:text-rose-100/75 mt-1">Case Studies</div>
+              </div>
             </div>
           </div>
-          <p class="text-[11px] text-slate-500 dark:text-rose-200/60 mt-3 text-center">Tap any card for details</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Business Pointers -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-10 reveal opacity-0 translate-y-6 transition-all duration-700">
-    <div class="flex items-end justify-between flex-wrap gap-4 mb-6">
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
       <div>
         <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Business Value Pointers</span>
         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">How I Drive Measurable Business Results</h2>
       </div>
-      <a href="insights.html" class="text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">View All Business Insights &rarr;</a>
+      <a href="insights.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">Deep-Dive Insights &rarr;</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
       <div onclick="openModal('1. Consultative Cross-Selling','During 300+ daily support interactions, identifying genuine customer needs turns routine service calls into revenue-generating cross-sell opportunities.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
@@ -105,19 +136,19 @@
       </div>
       <div onclick="openModal('4. AI-Assisted Workflows','Using Generative AI prompts for weekly executive summaries and call-outcome clustering saves hours of manual reporting.')" class="cursor-pointer glass bg-white/85 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:-translate-y-1 transition">
         <div class="text-indigo-600 font-extrabold text-sm mb-1">04 &bull; Practical AI Ops</div>
-        <p class="text-xs text-slate-600 dark:text-rose-100/80">Self-learned prompt engineering applied to pitch templates &amp; weekly reporting.</p>
+        <p class="text-xs text-slate-600 dark:text-rose-100/80">Self-learned prompt engineering applied to pitch templates &amp; weekly summaries.</p>
       </div>
     </div>
   </section>
 
-  <!-- Quick Links to Live Dashboards -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-10 reveal opacity-0 translate-y-6 transition-all duration-700">
-    <div class="flex items-end justify-between flex-wrap gap-4 mb-6">
+  <!-- Live Dashboards -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 reveal opacity-0 translate-y-6 transition-all duration-700">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
       <div>
         <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Interactive Showcase</span>
         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Explore Live Dashboards &amp; 3D Deck</h2>
       </div>
-      <a href="projects.html" class="text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">All Projects &amp; Downloads &rarr;</a>
+      <a href="projects.html" class="text-xs sm:text-sm font-bold text-rose-600 dark:text-rose-300 hover:underline">All Projects &amp; Downloads &rarr;</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
       <a href="./01-customer-support-sla-dashboard/deliverables/Customer_Ops_SLA_Dashboard.html" target="_blank" class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:border-rose-500 transition block">
@@ -130,35 +161,25 @@
         <div class="text-xs font-bold text-pink-600 mb-1">PROJECT 03</div><div class="font-bold text-slate-900 dark:text-white">Sales &amp; CRM Funnel</div><p class="text-xs text-slate-500 mt-1">1,050+ Leads &bull; A/B Test &amp; QA</p>
       </a>
       <a href="./04-ai-business-insights-presentation/deliverables/Zoya_Naushad_AI_Business_Insights_Presentation.html" target="_blank" class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-2xl p-5 hover:border-indigo-500 transition block">
-        <div class="text-xs font-bold text-indigo-600 mb-1">PROJECT 04</div><div class="font-bold text-slate-900 dark:text-white">3D Web Presentation</div><p class="text-xs text-slate-500 mt-1">10 Animated Slides &bull; Sound FX</p>
+        <div class="text-xs font-bold text-indigo-600 mb-1">PROJECT 04</div><div class="font-bold text-slate-900 dark:text-white">3D Web Presentation</div><p class="text-xs text-slate-500 mt-1">10 Animated Slides &bull; Interactive</p>
       </a>
     </div>
   </section>
 
-    <!-- Expandable Contact Us Button -->
-    <!-- Expandable Contact Us Button -->
-  <div class="fixed right-4 bottom-5 z-50 flex flex-col items-end gap-2.5">
-    <div id="contactMenu" class="hidden flex-col gap-2 items-end mb-1">
-      <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg transition">
-        <span>WhatsApp</span><span>&#128172;</span>
-      </a>
-      <a href="tel:+916291822645" class="flex items-center gap-2 px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-lg transition">
-        <span>Call Now</span><span>&#128222;</span>
-      </a>
-      <a href="mailto:zoyanaushad21@gmail.com" class="flex items-center gap-2 px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-lg transition">
-        <span>Email</span><span>&#9993;</span>
-      </a>
+  <!-- Expandable Contact Us Floating Button -->
+  <div class="fixed right-4 bottom-5 z-50 flex flex-col items-end gap-2">
+    <div id="contactMenu" data-open="false" style="display:none;flex-direction:column;align-items:flex-end;gap:8px;margin-bottom:4px;">
+      <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg">WhatsApp &#128172;</a>
+      <a href="tel:+916291822645" class="flex items-center gap-2 px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-lg">Call Now &#128222;</a>
+      <a href="mailto:zoyanaushad21@gmail.com" class="flex items-center gap-2 px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-lg">Email &#9993;</a>
     </div>
     <button onclick="toggleContactMenu()" class="px-4 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white text-xs sm:text-sm font-bold shadow-xl shadow-rose-500/30 hover:scale-105 transition flex items-center gap-2">
       <span>&#128172;</span><span>Contact Us</span>
     </button>
   </div>
-    <button onclick="toggleContactMenu()" class="px-4 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white text-xs sm:text-sm font-bold shadow-xl shadow-rose-500/30 hover:scale-105 transition flex items-center gap-2">
-      <span>&#128172;</span><span>Contact Us</span>
-    </button>
-  </div>
+
   <!-- Pop-up Modal -->
-  <div id="modalBg" onclick="if(event.target===this)closeModal()" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm items-center justify-center p-4">
+  <div id="modalBg" onclick="if(event.target===this)closeModal()" style="display:none;" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white dark:bg-[#1e1028] border border-rose-200 dark:border-rose-800 rounded-3xl max-w-md w-full p-6 shadow-2xl">
       <h3 id="modalTitle" class="font-serif text-xl font-bold text-rose-700 dark:text-rose-300 mb-2"></h3>
       <p id="modalBody" class="text-sm text-slate-600 dark:text-rose-100/85 leading-relaxed"></p>
@@ -166,9 +187,8 @@
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-12 text-center text-xs text-slate-500 dark:text-rose-200/60">
-    <div class="flex flex-wrap justify-center gap-4 mb-3 font-semibold text-sm">
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-8 text-center text-xs text-slate-500 dark:text-rose-200/60">
+    <div class="flex flex-wrap justify-center gap-4 mb-3 font-semibold text-xs sm:text-sm">
       <a href="mailto:zoyanaushad21@gmail.com" class="text-rose-600 dark:text-rose-300 hover:underline">zoyanaushad21@gmail.com</a> &bull;
       <a href="https://wa.me/916291822645" target="_blank" class="text-emerald-600 dark:text-emerald-300 hover:underline">WhatsApp: +91 6291822645</a> &bull;
       <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="text-blue-600 dark:text-blue-300 hover:underline">LinkedIn</a> &bull;

@@ -9,23 +9,46 @@
   <style>.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}</style>
 </head>
 <body class="overflow-x-hidden pb-16 bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
-  <header class="sticky top-0 z-50 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
+  <!-- Left-Side Mobile Drawer Overlay -->
+  <div id="drawerOverlay" onclick="closeLeftDrawer()" style="display:none;" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs">
+    <aside id="leftDrawer" onclick="event.stopPropagation()" style="transform:translateX(-100%);transition:transform .24s ease;" class="fixed inset-y-0 left-0 w-72 bg-white dark:bg-[#1a0f24] border-r border-rose-200 dark:border-rose-900 p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-rose-100 dark:border-rose-900/60">
+          <span class="font-serif text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600">.</span></span>
+          <button onclick="closeLeftDrawer()" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 dark:hover:bg-white/10 text-xl leading-none">&times;</button>
+        </div>
+        <nav class="mt-5 flex flex-col gap-2 text-sm font-semibold">
+          <a href="index.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Home</a>
+          <a href="projects.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Projects</a>
+          <a href="insights.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Business Insights</a>
+          <a href="about.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">About &amp; Experience</a>
+          <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">A&amp;I Consultancy &#8599;</a>
+          <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">LinkedIn &#8599;</a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">
+        Kolkata, India &bull; +91 6291822645
+      </div>
+    </aside>
+  </div>
+
+  <!-- Top Navbar (Left Hamburger on Mobile, Right Sunset Theme Icon) -->
+  <header class="sticky top-0 z-40 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <div class="flex items-center gap-3">
+        <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      </div>
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
-        <a href="index.html" class="hover:text-rose-600 transition">Home</a>
+        <a href="index.html" class="text-rose-600 dark:text-rose-300">Home</a>
         <a href="projects.html" class="hover:text-rose-600 transition">Projects</a>
         <a href="insights.html" class="hover:text-rose-600 transition">Business Insights</a>
-        <a href="about.html" class="text-rose-600 dark:text-rose-300">About &amp; Experience</a>
+        <a href="about.html" class="hover:text-rose-600 transition">About &amp; Experience</a>
         <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
       </nav>
-      <div class="flex items-center gap-2">
-        <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode" title="Toggle Dark Mode" class="p-2 rounded-full border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10 hover:border-rose-400 transition"></button>
-        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-rose-200 dark:border-rose-800"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-      </div>
-    </div>
-    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-rose-100 dark:border-rose-900/50 flex flex-col gap-2 text-sm font-semibold">
-      <a href="index.html" class="py-1.5">Home</a><a href="projects.html" class="py-1.5">Projects</a><a href="insights.html" class="py-1.5">Business Insights</a><a href="about.html" class="py-1.5 text-rose-600">About &amp; Experience</a><a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="py-1.5">A&amp;I Consultancy</a>
+      <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Theme" title="Toggle Theme" class="p-2.5 rounded-full border border-rose-200 dark:border-rose-800 bg-amber-50/80 dark:bg-white/10 text-amber-600 dark:text-rose-200 hover:scale-105 transition"></button>
     </div>
   </header>
 
@@ -86,23 +109,24 @@
     </div>
   </main>
 
-    <!-- Expandable Contact Us Button -->
-  <div class="fixed right-4 bottom-5 z-50 flex flex-col items-end gap-2.5">
-    <div id="contactMenu" class="hidden flex-col gap-2 items-end mb-1">
-      <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg transition">
-        <span>WhatsApp</span><span>&#128172;</span>
-      </a>
-      <a href="tel:+916291822645" class="flex items-center gap-2 px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-lg transition">
-        <span>Call Now</span><span>&#128222;</span>
-      </a>
-      <a href="mailto:zoyanaushad21@gmail.com" class="flex items-center gap-2 px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-lg transition">
-        <span>Email</span><span>&#9993;</span>
-      </a>
+    <!-- Expandable Contact Us Floating Button -->
+  <div class="fixed right-4 bottom-5 z-50 flex flex-col items-end gap-2">
+    <div id="contactMenu" data-open="false" style="display:none;flex-direction:column;align-items:flex-end;gap:8px;margin-bottom:4px;">
+      <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg">WhatsApp &#128172;</a>
+      <a href="tel:+916291822645" class="flex items-center gap-2 px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-lg">Call Now &#128222;</a>
+      <a href="mailto:zoyanaushad21@gmail.com" class="flex items-center gap-2 px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-lg">Email &#9993;</a>
     </div>
     <button onclick="toggleContactMenu()" class="px-4 py-3 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 text-white text-xs sm:text-sm font-bold shadow-xl shadow-rose-500/30 hover:scale-105 transition flex items-center gap-2">
       <span>&#128172;</span><span>Contact Us</span>
     </button>
   </div>
+  <!-- Pop-up Modal -->
+  <div id="modalBg" onclick="if(event.target===this)closeModal()" style="display:none;" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white dark:bg-[#1e1028] border border-rose-200 dark:border-rose-800 rounded-3xl max-w-md w-full p-6 shadow-2xl">
+      <h3 id="modalTitle" class="font-serif text-xl font-bold text-rose-700 dark:text-rose-300 mb-2"></h3>
+      <p id="modalBody" class="text-sm text-slate-600 dark:text-rose-100/85 leading-relaxed"></p>
+      <div class="text-right mt-5"><button onclick="closeModal()" class="px-4 py-2 rounded-full bg-rose-600 text-white text-xs font-bold">Close</button></div>
+    </div>
   <script src="./assets/site.js"></script>
 </body>
 </html>
