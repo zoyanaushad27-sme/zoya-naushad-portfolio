@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Insights | Zoya Naushad Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
+  <style>.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}</style>
+</head>
+<body class="bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
+  <header class="sticky top-0 z-50 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="index.html" class="hover:text-rose-600 transition">Home</a>
+        <a href="projects.html" class="hover:text-rose-600 transition">Projects</a>
+        <a href="insights.html" class="text-rose-600 dark:text-rose-300">Business Insights</a>
+        <a href="about.html" class="hover:text-rose-600 transition">About &amp; Experience</a>
+        <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="soundToggle" onclick="toggleSound()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Sound: ON</button>
+        <button id="themeToggle" onclick="toggleTheme()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Dark Mode</button>
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-rose-200 dark:border-rose-800"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-rose-100 dark:border-rose-900/50 flex flex-col gap-2 text-sm font-semibold">
+      <a href="index.html" class="py-1.5">Home</a><a href="projects.html" class="py-1.5">Projects</a><a href="insights.html" class="py-1.5 text-rose-600">Business Insights</a><a href="about.html" class="py-1.5">About &amp; Experience</a><a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="py-1.5">A&amp;I Consultancy</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-10">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Strategic Business Pointers</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white">Operational &amp; Sales Insights</h1>
+      <p class="text-sm text-slate-600 dark:text-rose-100/75 mt-2">Actionable takeaways from 300+ daily calls, 1,800+ support tickets, 1,200+ invoices, and 1,050+ outbound sales leads.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <div class="text-xs font-bold text-rose-600 uppercase mb-1">Business Pointer 01 &bull; Revenue Retention</div>
+        <h2 class="font-serif text-xl font-bold mb-2">Turning Support Calls into Cross-Selling</h2>
+        <p class="text-sm text-slate-600 dark:text-rose-100/80">Resolving the primary issue first builds immediate trust. Once CSAT is secured, consultative cross-selling during inbound calls increases product adoption without feeling pushy.</p>
+      </div>
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <div class="text-xs font-bold text-purple-600 uppercase mb-1">Business Pointer 02 &bull; Outbound Conversion</div>
+        <h2 class="font-serif text-xl font-bold mb-2">Pain-First Script B Doubled Deal Closure</h2>
+        <p class="text-sm text-slate-600 dark:text-rose-100/80">In our 1,050-lead A/B test, feature-first cold calls yielded ~6% Closed Won. Leading with the prospect&rsquo;s operational bottleneck (Script B) doubled conversion to ~13%.</p>
+      </div>
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <div class="text-xs font-bold text-pink-600 uppercase mb-1">Business Pointer 03 &bull; Capacity Planning</div>
+        <h2 class="font-serif text-xl font-bold mb-2">Absorbing +45% Monday Inflow Spikes</h2>
+        <p class="text-sm text-slate-600 dark:text-rose-100/80">Shifting 2 hours of non-urgent outbound follow-ups from Monday mornings to Tuesday/Wednesday keeps First Response Times under 15 minutes during peak hours.</p>
+      </div>
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <div class="text-xs font-bold text-indigo-600 uppercase mb-1">Business Pointer 04 &bull; Data Accuracy</div>
+        <h2 class="font-serif text-xl font-bold mb-2">Fixing Split-Payment &amp; CSAT Blindspots</h2>
+        <p class="text-sm text-slate-600 dark:text-rose-100/80">Using SUMIFS instead of single-match VLOOKUP catches split NEFT/UPI installments, while AVERAGEIFS(&gt;0) prevents blank surveys from distorting agent CSAT.</p>
+      </div>
+    </div>
+
+    <!-- Interactive Outbound Sales & Call Estimator -->
+    <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 sm:p-8">
+      <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white mb-2">Interactive Outbound Sales Funnel Estimator</h2>
+      <p class="text-sm text-slate-600 dark:text-rose-100/75 mb-5">Slide the daily call volume to estimate monthly discovery calls and closed deals using our A&amp;I Consultancy Script B benchmark.</p>
+      <div class="grid md:grid-cols-4 gap-5 items-center">
+        <div>
+          <label class="text-xs font-bold uppercase text-rose-600">Daily Outbound Calls: <span id="callsLbl">50</span></label>
+          <input id="callsRange" type="range" min="20" max="150" value="50" oninput="calcFunnel()" class="w-full mt-2 accent-rose-600">
+        </div>
+        <div class="p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 text-center"><div class="text-2xl font-extrabold text-rose-700 dark:text-rose-300" id="mCalls">1,100</div><div class="text-xs text-slate-500">Monthly Calls (22 days)</div></div>
+        <div class="p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 text-center"><div class="text-2xl font-extrabold text-purple-700 dark:text-purple-300" id="mDisc">308</div><div class="text-xs text-slate-500">Connects (~28%)</div></div>
+        <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 text-center"><div class="text-2xl font-extrabold text-emerald-700 dark:text-emerald-300" id="mWon">40</div><div class="text-xs text-slate-500">Est. Qualified/Won (~13%)</div></div>
+      </div>
+    </div>
+  </main>
+
+  <div class="fixed right-4 bottom-5 z-50 flex flex-col gap-2.5">
+    <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20viewed%20your%20Business%20Insights." target="_blank" title="WhatsApp" class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-xl">&#128172;</a>
+    <a href="tel:+916291822645" title="Call" class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#128222;</a>
+    <a href="mailto:zoyanaushad21@gmail.com" title="Email" class="w-12 h-12 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#9993;</a>
+  </div>
+  <script src="./assets/site.js"></script>
+  <script>
+    function calcFunnel() {
+      const c = Number(document.getElementById('callsRange').value);
+      document.getElementById('callsLbl').textContent = c;
+      const mc = c * 22, conn = Math.round(mc * 0.28), won = Math.round(conn * 0.13);
+      document.getElementById('mCalls').textContent = mc.toLocaleString();
+      document.getElementById('mDisc').textContent = conn.toLocaleString();
+      document.getElementById('mWon').textContent = won.toLocaleString();
+    }
+    calcFunnel();
+  </script>
+</body>
+</html>

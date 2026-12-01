@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Experience | Zoya Naushad Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
+  <style>.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}</style>
+</head>
+<body class="bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
+  <header class="sticky top-0 z-50 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="index.html" class="hover:text-rose-600 transition">Home</a>
+        <a href="projects.html" class="hover:text-rose-600 transition">Projects</a>
+        <a href="insights.html" class="hover:text-rose-600 transition">Business Insights</a>
+        <a href="about.html" class="text-rose-600 dark:text-rose-300">About &amp; Experience</a>
+        <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="soundToggle" onclick="toggleSound()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Sound: ON</button>
+        <button id="themeToggle" onclick="toggleTheme()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Dark Mode</button>
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-rose-200 dark:border-rose-800"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-rose-100 dark:border-rose-900/50 flex flex-col gap-2 text-sm font-semibold">
+      <a href="index.html" class="py-1.5">Home</a><a href="projects.html" class="py-1.5">Projects</a><a href="insights.html" class="py-1.5">Business Insights</a><a href="about.html" class="py-1.5 text-rose-600">About &amp; Experience</a><a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="py-1.5">A&amp;I Consultancy</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-8">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Profile &amp; Credentials</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white">About Zoya Naushad</h1>
+      <p class="text-sm text-slate-600 dark:text-rose-100/75 mt-2">Customer-focused B.Com graduate combining frontline support, consultative cross-selling, sales advisory, and marketing execution.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <span class="px-3 py-1 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-200 text-xs font-bold">02/2026 &ndash; Present</span>
+        <h2 class="font-serif text-xl font-bold mt-3">Co-Founder &amp; Marketing Lead</h2>
+        <p class="text-sm font-semibold text-rose-600 dark:text-rose-300 mb-3"><a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="underline">A&amp;I Consultancy</a> &bull; Kolkata</p>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-rose-100/80 list-disc pl-5">
+          <li>Planned and executed marketing campaigns, market research, and social media lead generation for B2B &amp; SMB clients.</li>
+          <li>Provided consultative sales advisory, led direct cold calling &amp; product pitching, and handled closing sales calls.</li>
+          <li>Managed client follow-ups, CRM pipeline tracking, Excel performance dashboards, and client onboarding.</li>
+        </ul>
+      </div>
+
+      <div class="glass bg-white/90 dark:bg-white/5 border border-purple-200 dark:border-purple-800/50 rounded-3xl p-6">
+        <span class="px-3 py-1 rounded-full bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 text-xs font-bold">30/09/2025 &ndash; 31/01/2026</span>
+        <h2 class="font-serif text-xl font-bold mt-3">Customer Support Executive</h2>
+        <p class="text-sm font-semibold text-purple-600 dark:text-purple-300 mb-3">Woodrock Infotech Pvt. Ltd. &bull; Kolkata</p>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-rose-100/80 list-disc pl-5">
+          <li>Handled <strong>300+ inbound and outbound calls daily</strong>, delivering high CSAT and executing consultative cross-selling.</li>
+          <li>Used Salesforce CRM to track customer workflows, update lifecycle records, and execute timely follow-ups.</li>
+          <li>Reviewed customer documentation, maintained compliant records, and handled SLA-based issue escalation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <h3 class="font-serif text-xl font-bold mb-4">Education</h3>
+        <div class="space-y-3 text-sm">
+          <div><strong>Bachelor of Commerce (B.Com)</strong><br><span class="text-slate-600 dark:text-rose-100/75">Shree Shikshayatan College, Kolkata &bull; CGPA: 6.39 (2022 &ndash; 2025)</span></div>
+          <div><strong>Class XII (ISC &ndash; Commerce)</strong><br><span class="text-slate-600 dark:text-rose-100/75">Grace Ling Liang English School &bull; 86%</span></div>
+          <div><strong>Class X (ICSE)</strong><br><span class="text-slate-600 dark:text-rose-100/75">Albany Hall Public School &bull; 83%</span></div>
+        </div>
+      </div>
+
+      <div class="glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6">
+        <h3 class="font-serif text-xl font-bold mb-4">Certifications &amp; Self-Directed Learning</h3>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-rose-100/80 list-disc pl-5">
+          <li><strong>Google AI &amp; Digital Marketing Course</strong> (Ongoing)</li>
+          <li><strong>Prompt Engineering &amp; Generative AI Tools</strong> (Self-Learned)</li>
+          <li><strong>Social Media Marketing &amp; Lead Generation</strong> (Self-Learned)</li>
+          <li><strong>Visual Design &amp; Business Presentation Styling</strong> (Self-Learned)</li>
+        </ul>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" class="px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-bold">Open Resume PDF</a>
+          <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-5 py-2.5 rounded-full border border-rose-300 dark:border-rose-700 text-xs font-bold">View LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="fixed right-4 bottom-5 z-50 flex flex-col gap-2.5">
+    <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20viewed%20your%20profile." target="_blank" title="WhatsApp" class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-xl">&#128172;</a>
+    <a href="tel:+916291822645" title="Call" class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#128222;</a>
+    <a href="mailto:zoyanaushad21@gmail.com" title="Email" class="w-12 h-12 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#9993;</a>
+  </div>
+  <script src="./assets/site.js"></script>
+</body>
+</html>

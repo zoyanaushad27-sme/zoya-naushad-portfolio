@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Zoya Naushad Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
+  <style>.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}</style>
+</head>
+<body class="bg-gradient-to-br from-rose-50 via-pink-50/70 to-purple-50 text-slate-800 dark:from-[#160d1d] dark:via-[#1e1028] dark:to-[#120b18] dark:text-rose-50 transition-colors duration-300">
+  <header class="sticky top-0 z-50 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl sm:text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600 dark:text-purple-300">.</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="index.html" class="hover:text-rose-600 transition">Home</a>
+        <a href="projects.html" class="text-rose-600 dark:text-rose-300">Projects</a>
+        <a href="insights.html" class="hover:text-rose-600 transition">Business Insights</a>
+        <a href="about.html" class="hover:text-rose-600 transition">About &amp; Experience</a>
+        <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="soundToggle" onclick="toggleSound()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Sound: ON</button>
+        <button id="themeToggle" onclick="toggleTheme()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-rose-200 dark:border-rose-800 bg-white/70 dark:bg-white/10">Dark Mode</button>
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-rose-200 dark:border-rose-800"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-rose-100 dark:border-rose-900/50 flex flex-col gap-2 text-sm font-semibold">
+      <a href="index.html" class="py-1.5">Home</a><a href="projects.html" class="py-1.5 text-rose-600">Projects</a><a href="insights.html" class="py-1.5">Business Insights</a><a href="about.html" class="py-1.5">About &amp; Experience</a><a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="py-1.5">A&amp;I Consultancy</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="text-center max-w-2xl mx-auto mb-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300">Case Studies &amp; Live Deliverables</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white">Portfolio Projects</h1>
+      <p class="text-sm text-slate-600 dark:text-rose-100/75 mt-2">Filter by focus area and open any live HTML dashboard, Excel Master workbook, or SOP PDF.</p>
+      <div class="flex flex-wrap justify-center gap-2 mt-5">
+        <button onclick="filterProj('all',this)" class="f-btn px-4 py-1.5 rounded-full text-xs font-bold bg-rose-600 text-white">All (4)</button>
+        <button onclick="filterProj('support',this)" class="f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700">Support &amp; SLA</button>
+        <button onclick="filterProj('tally',this)" class="f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700">Tally &amp; Invoices</button>
+        <button onclick="filterProj('sales',this)" class="f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700">Sales &amp; CRM</button>
+        <button onclick="filterProj('ai',this)" class="f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700">AI &amp; Strategy</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6" id="projGrid">
+      <article data-cat="support" class="proj-item glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-200 text-xs font-bold">Support &amp; SLA &bull; 1,800+ Tickets</span>
+          <h2 class="font-serif text-2xl font-bold mt-3 mb-2">Customer Support &amp; SLA Dashboard</h2>
+          <p class="text-sm text-slate-600 dark:text-rose-100/80 mb-4">Analyzed 20 months of support tickets across Inbound Call, Outbound Follow-up, Email, and Chat using Pivot Tables, VLOOKUP, AVERAGEIFS, and an Agent Leaderboard.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="./01-customer-support-sla-dashboard/deliverables/Customer_Ops_SLA_Dashboard.html" target="_blank" class="px-4 py-2 rounded-full bg-rose-600 text-white text-xs font-bold">Open Live Dashboard</a>
+          <a href="./01-customer-support-sla-dashboard/deliverables/Customer_Ops_SLA_Master.xlsx" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">Excel Master</a>
+          <a href="./01-customer-support-sla-dashboard/docs/SOP_Customer_Support_SLA_Operations.pdf" target="_blank" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">SOP PDF</a>
+          <button onclick="openModal('Project 1 Business Insight','Billing & Technical queries drove the highest SLA breaches, and Monday ticket inflow spiked +45%. Rebalancing outbound callbacks to Tue/Wed mornings protects frontline SLAs.')" class="px-4 py-2 rounded-full bg-rose-50 dark:bg-white/10 text-rose-700 dark:text-rose-200 text-xs font-bold">Business Insight</button>
+        </div>
+      </article>
+
+      <article data-cat="tally" class="proj-item glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 text-xs font-bold">Tally &amp; Invoices &bull; 1,200+ Records</span>
+          <h2 class="font-serif text-2xl font-bold mt-3 mb-2">Customer Invoice &amp; Tally Tracker</h2>
+          <p class="text-sm text-slate-600 dark:text-rose-100/80 mb-4">Organized 1,200+ sample invoices and bank settlements using SUMIFS and COUNTIF to track split partial payments, duplicate UTRs, and 0&ndash;60+ day aging buckets.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="./02-customer-invoice-tally-tracker/deliverables/Billing_Reconciliation_Dashboard.html" target="_blank" class="px-4 py-2 rounded-full bg-purple-600 text-white text-xs font-bold">Open Live Dashboard</a>
+          <a href="./02-customer-invoice-tally-tracker/deliverables/Billing_Reconciliation_Master.xlsx" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">Excel Master</a>
+          <a href="./02-customer-invoice-tally-tracker/docs/SOP_Billing_Reconciliation_Tally_Audit.pdf" target="_blank" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">SOP PDF</a>
+          <button onclick="openModal('Project 2 Business Insight','Single-match VLOOKUP missed second installments on split NEFT/UPI payments. Switching to SUMIFS + COUNTIF achieved 100% split-payment accuracy and flagged orphan bank credits.')" class="px-4 py-2 rounded-full bg-purple-50 dark:bg-white/10 text-purple-700 dark:text-purple-200 text-xs font-bold">Business Insight</button>
+        </div>
+      </article>
+
+      <article data-cat="sales" class="proj-item glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-pink-100 dark:bg-pink-950 text-pink-700 dark:text-pink-200 text-xs font-bold">Sales &amp; CRM &bull; 1,050+ Leads</span>
+          <h2 class="font-serif text-2xl font-bold mt-3 mb-2">Outbound Sales, CRM &amp; QA Playbook</h2>
+          <p class="text-sm text-slate-600 dark:text-rose-100/80 mb-4">Tested cold-calling scripts across 1,050+ prospects, built a weighted CRM pipeline, 100-point Call Quality QA scorecard (120 calls), and AI summary prompts.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="./03-outbound-sales-crm-playbook/deliverables/CRM_Pipeline_Dashboard.html" target="_blank" class="px-4 py-2 rounded-full bg-pink-600 text-white text-xs font-bold">Open Live Dashboard</a>
+          <a href="./03-outbound-sales-crm-playbook/deliverables/CRM_Pipeline_Master.xlsx" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">Excel Master</a>
+          <a href="./03-outbound-sales-crm-playbook/docs/SOP_Cold_Calling_CRM_and_QA.pdf" target="_blank" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">SOP PDF</a>
+          <button onclick="openModal('Project 3 Business Insight','Pain-first Script B doubled Closed Won conversion (~13% vs ~6% for feature-first Script A) by opening with client workflow bottlenecks instead of generic pitches.')" class="px-4 py-2 rounded-full bg-pink-50 dark:bg-white/10 text-pink-700 dark:text-pink-200 text-xs font-bold">Business Insight</button>
+        </div>
+      </article>
+
+      <article data-cat="ai" class="proj-item glass bg-white/90 dark:bg-white/5 border border-rose-200 dark:border-rose-800/50 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-200 text-xs font-bold">AI &amp; Strategy &bull; 10-Slide 3D Deck</span>
+          <h2 class="font-serif text-2xl font-bold mt-3 mb-2">AI Business Insights 3D Presentation</h2>
+          <p class="text-sm text-slate-600 dark:text-rose-100/80 mb-4">10-slide futuristic 3D executive presentation (PPTX, PDF &amp; Interactive Web Deck) illustrating how frontline support, sales advisory, and AI workflows integrate.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="./04-ai-business-insights-presentation/deliverables/Zoya_Naushad_AI_Business_Insights_Presentation.html" target="_blank" class="px-4 py-2 rounded-full bg-indigo-600 text-white text-xs font-bold">Launch 3D Web Deck</a>
+          <a href="./04-ai-business-insights-presentation/deliverables/Zoya_Naushad_AI_Business_Insights_Deck.pdf" target="_blank" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">Deck PDF</a>
+          <a href="./04-ai-business-insights-presentation/deliverables/Zoya_Naushad_AI_Business_Insights_Deck.pptx" class="px-4 py-2 rounded-full border border-rose-200 dark:border-rose-700 text-xs font-semibold">PPTX</a>
+          <button onclick="openModal('Project 4 Business Insight','Packages 4,050+ operational records into a visual executive narrative showing how zero-license Excel + AI workflows cut weekly reporting time by ~70%.')" class="px-4 py-2 rounded-full bg-indigo-50 dark:bg-white/10 text-indigo-700 dark:text-indigo-200 text-xs font-bold">Business Insight</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div class="fixed right-4 bottom-5 z-50 flex flex-col gap-2.5">
+    <a href="https://wa.me/916291822645?text=Hi%20Zoya%2C%20I%20viewed%20your%20projects." target="_blank" title="WhatsApp" class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-xl">&#128172;</a>
+    <a href="tel:+916291822645" title="Call" class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#128222;</a>
+    <a href="mailto:zoyanaushad21@gmail.com" title="Email" class="w-12 h-12 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition text-lg">&#9993;</a>
+  </div>
+  <div id="modalBg" onclick="if(event.target===this)closeModal()" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm items-center justify-center p-4"><div class="bg-white dark:bg-[#1e1028] border border-rose-200 dark:border-rose-800 rounded-3xl max-w-md w-full p-6 shadow-2xl"><h3 id="modalTitle" class="font-serif text-xl font-bold text-rose-700 dark:text-rose-300 mb-2"></h3><p id="modalBody" class="text-sm leading-relaxed"></p><div class="text-right mt-5"><button onclick="closeModal()" class="px-4 py-2 rounded-full bg-rose-600 text-white text-xs font-bold">Close</button></div></div></div>
+  <script src="./assets/site.js"></script>
+  <script>
+    function filterProj(cat, btn) {
+      document.querySelectorAll('.f-btn').forEach(b => { b.className = 'f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700'; });
+      btn.className = 'f-btn px-4 py-1.5 rounded-full text-xs font-bold bg-rose-600 text-white';
+      document.querySelectorAll('.proj-item').forEach(el => { el.style.display = (cat === 'all' || el.dataset.cat === cat) ? 'flex' : 'none'; });
+      playTone(540, 0.05);
+    }
+  </script>
+</body>
+</html>
