@@ -1,46 +1,34 @@
-// Shared UI, Dark Mode, Sound Effects, Scroll Reveal & Pop-up Modals — Zoya Naushad Portfolio
-let soundOn = localStorage.getItem('zoya_sound') !== 'off';
-let audioCtx = null;
+// Shared UI: Icon Dark Mode, Expandable Contact Us Dock, Scroll Reveal & Modals
+const MOON_SVG = '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>';
+const SUN_SVG = '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>';
 
-function playTone(freq = 560, dur = 0.055) {
-  if (!soundOn) return;
-  try {
-    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-    o.type = 'sine'; o.frequency.value = freq;
-    g.gain.setValueAtTime(0.035, audioCtx.currentTime);
-    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
-    o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + dur);
-  } catch (e) {}
-}
-
-function syncControls() {
+function syncThemeIcon() {
   if (localStorage.getItem('zoya_theme') === 'dark') {
     document.documentElement.classList.add('dark');
   }
-  const tBtn = document.getElementById('themeToggle');
-  if (tBtn) tBtn.textContent = document.documentElement.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
-  const sBtn = document.getElementById('soundToggle');
-  if (sBtn) sBtn.textContent = soundOn ? 'Sound: ON' : 'Sound: OFF';
+  const btn = document.getElementById('themeToggle');
+  if (btn) {
+    btn.innerHTML = document.documentElement.classList.contains('dark') ? SUN_SVG : MOON_SVG;
+  }
 }
 
 function toggleTheme() {
   document.documentElement.classList.toggle('dark');
   const isDark = document.documentElement.classList.contains('dark');
   localStorage.setItem('zoya_theme', isDark ? 'dark' : 'light');
-  document.getElementById('themeToggle').textContent = isDark ? 'Light Mode' : 'Dark Mode';
-  playTone(480, 0.05);
-}
-
-function toggleSound() {
-  soundOn = !soundOn;
-  localStorage.setItem('zoya_sound', soundOn ? 'on' : 'off');
-  document.getElementById('soundToggle').textContent = soundOn ? 'Sound: ON' : 'Sound: OFF';
-  if (soundOn) playTone(660, 0.07);
+  const btn = document.getElementById('themeToggle');
+  if (btn) btn.innerHTML = isDark ? SUN_SVG : MOON_SVG;
 }
 
 function toggleMobileMenu() {
   document.getElementById('mobileMenu')?.classList.toggle('hidden');
+}
+
+function toggleContactMenu() {
+  const menu = document.getElementById('contactMenu');
+  if (!menu) return;
+  menu.classList.toggle('hidden');
+  menu.classList.toggle('flex');
 }
 
 function openModal(title, html) {
@@ -50,7 +38,6 @@ function openModal(title, html) {
   document.getElementById('modalBody').innerHTML = html;
   bg.classList.remove('hidden');
   bg.classList.add('flex');
-  playTone(640, 0.06);
 }
 
 function closeModal() {
@@ -61,7 +48,7 @@ function closeModal() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  syncControls();
+  syncThemeIcon();
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) {

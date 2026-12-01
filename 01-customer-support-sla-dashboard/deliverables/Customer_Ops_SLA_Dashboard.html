@@ -44,6 +44,28 @@ tr.clickable:hover { background:rgba(37,99,235,.08); cursor:pointer; }
 .modal-bg.open { display:flex; }
 .modal { background:var(--card); color:var(--text); max-width:580px; width:100%; border-radius:14px; padding:22px; border:1px solid var(--border); }
 footer { text-align:center; color:var(--muted); font-size:.82rem; padding:18px; }
+
+html, body { overflow-x: hidden; }
+.contact-fab { position:fixed; right:16px; bottom:16px; z-index:90; display:flex; flex-direction:column; align-items:flex-end; gap:8px; }
+.contact-menu { display:none; flex-direction:column; align-items:flex-end; gap:8px; }
+.contact-menu.open { display:flex; }
+.contact-item { display:flex; align-items:center; gap:8px; padding:8px 14px; border-radius:999px; color:#fff; text-decoration:none; font-size:.78rem; font-weight:700; box-shadow:0 6px 16px rgba(0,0,0,.22); }
+.contact-main { padding:10px 16px; border-radius:999px; border:none; background:linear-gradient(135deg,#db2777,#7c3aed); color:#fff; font-weight:700; font-size:.82rem; cursor:pointer; box-shadow:0 8px 22px rgba(0,0,0,.25); }
+.icon-btn { display:inline-flex; align-items:center; justify-content:center; padding:7px 10px; }
+@media(max-width:640px) {
+  header { padding:14px 14px; }
+  header h1 { font-size:1.08rem; }
+  .controls { width:100%; }
+  .controls select { flex:1 1 46%; min-width:130px; font-size:.78rem; }
+  .nav-tabs { padding:8px 12px; overflow-x:auto; flex-wrap:nowrap; }
+  .tab-btn { white-space:nowrap; font-size:.78rem; padding:6px 11px; }
+  .container { padding:0 12px; margin:14px auto; }
+  .kpis { grid-template-columns:repeat(2,1fr); gap:10px; }
+  .kpi { padding:12px; }
+  .kpi .val { font-size:1.28rem; }
+  .card { padding:14px; }
+}
+
 </style></head><body>
 <header>
   <div>
@@ -55,8 +77,8 @@ footer { text-align:center; color:var(--muted); font-size:.82rem; padding:18px; 
     <select id="catFilter"><option value="ALL">All Categories</option></select>
     <select id="agFilter"><option value="ALL">All Agents</option></select>
     <button onclick="openInsights()">Manager Insights</button>
-    <button id="soundBtn" onclick="toggleSound()">Sound: ON</button>
-    <button id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    <a href="../../index.html" style="padding:7px 11px;border-radius:8px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:.8rem;font-weight:700;">&larr; Portfolio</a>
+    <button id="themeBtn" onclick="toggleTheme()" aria-label="Toggle Dark Mode" title="Toggle Dark Mode" class="icon-btn"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg></button>
   </div>
 </header>
 
@@ -109,16 +131,13 @@ const ymSel=document.getElementById('ymFilter'), catSel=document.getElementById(
 [...new Set(DATA.map(d=>d.cat))].sort().forEach(c=>catSel.add(new Option(c,c)));
 [...new Set(DATA.map(d=>d.ag))].sort().forEach(a=>agSel.add(new Option(a,a)));
 
-let soundOn=true, audioCtx=null;
-function playTone(f=540,d=0.05){ if(!soundOn)return; try{ audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)(); const o=audioCtx.createOscillator(),g=audioCtx.createGain(); o.type='triangle'; o.frequency.value=f; g.gain.setValueAtTime(0.04,audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+d); o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime+d); }catch(e){} }
-function toggleSound(){ soundOn=!soundOn; document.getElementById('soundBtn').textContent=soundOn?'Sound: ON':'Sound: OFF'; if(soundOn)playTone(660,0.07); }
 function switchTab(id,btn){
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-  document.getElementById('view-'+id).classList.add('active'); btn.classList.add('active'); playTone(580,0.05);
+  document.getElementById('view-'+id).classList.add('active'); btn.classList.add('active');
 }
-function toggleTheme(){ document.body.classList.toggle('dark'); document.getElementById('themeBtn').textContent=document.body.classList.contains('dark')?'Light Mode':'Dark Mode'; playTone(460,0.05); }
-function showModal(t,h){ document.getElementById('mTitle').textContent=t; document.getElementById('mBody').innerHTML=h; document.getElementById('modalBg').classList.add('open'); playTone(640,0.06); }
+function toggleTheme(){ document.body.classList.toggle('dark');  }
+function showModal(t,h){ document.getElementById('mTitle').textContent=t; document.getElementById('mBody').innerHTML=h; document.getElementById('modalBg').classList.add('open'); }
 function closeModal(){ document.getElementById('modalBg').classList.remove('open'); }
 function openInsights(){ showModal('Managerial Insights — Zoya Naushad','<ul><li><b>Billing & Invoices:</b> Highest SLA breach driver. Grant L1 read-only Tally status.</li><li><b>Monday Spikes:</b> +45% volume on Mondays; rebalance outbound callbacks to Tue/Wed.</li><li><b>Agent Coaching:</b> Use the Leaderboard tab to inspect individual FCR and CSAT trends.</li></ul>'); }
 function selectAgent(name){ agSel.value=name; render(); }
