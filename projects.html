@@ -55,6 +55,28 @@
   </div>
 
   <!-- Symmetrical 3-Point Navbar (Left Drawer | Center Logo on Mobile | Right Sunset Icon) -->
+  <!-- Left-Side Slide-In Mobile Drawer -->
+  <div id="drawerOverlay" onclick="closeLeftDrawer()" style="display:none;" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs">
+    <aside id="leftDrawer" onclick="event.stopPropagation()" style="transform:translateX(-100%);transition:transform .24s ease;" class="fixed inset-y-0 left-0 w-72 bg-white dark:bg-[#1a0f24] border-r border-rose-200 dark:border-rose-900 p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-rose-100 dark:border-rose-900/60">
+          <span class="font-serif text-2xl font-bold text-rose-700 dark:text-rose-300">Zoya<span class="text-purple-600">.</span></span>
+          <button onclick="closeLeftDrawer()" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 dark:hover:bg-white/10 text-xl leading-none">&times;</button>
+        </div>
+        <nav class="mt-5 flex flex-col gap-2 text-sm font-semibold">
+          <a href="index.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Home</a>
+          <a href="projects.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Projects</a>
+          <a href="insights.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">Business Insights</a>
+          <a href="about.html" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">About &amp; Experience</a>
+          <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">A&amp;I Consultancy &#8599;</a>
+          <a href="https://www.linkedin.com/in/zoya-naushad-5086b227b" target="_blank" class="px-3 py-2.5 rounded-xl hover:bg-rose-50 dark:hover:bg-white/5">LinkedIn &#8599;</a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-rose-100 dark:border-rose-900/60 text-xs text-slate-500 dark:text-rose-200/70">Kolkata, India &bull; +91 6291822645</div>
+    </aside>
+  </div>
+
+  <!-- Symmetrical Top Navbar (Left Drawer | Center Logo | Right Sound + Sunset Icons) -->
   <header class="sticky top-0 z-40 glass bg-white/85 dark:bg-[#1a0f24]/90 border-b border-rose-200/70 dark:border-rose-900/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <button onclick="openLeftDrawer()" class="md:hidden p-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10" aria-label="Open Menu">
@@ -68,7 +90,10 @@
         <a href="about.html" class="hover:text-rose-600 transition">About &amp; Experience</a>
         <a href="https://a-i-consultancy-dvb6.vercel.app/" target="_blank" class="hover:text-rose-600 transition">A&amp;I Consultancy</a>
       </nav>
-      <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Theme" title="Toggle Theme" class="p-2.5 rounded-full border border-rose-200 dark:border-rose-800 bg-amber-50/80 dark:bg-white/10 text-amber-600 dark:text-rose-200 hover:scale-105 transition"></button>
+      <div class="flex items-center gap-2">
+        <button id="soundToggle" onclick="toggleSound()" aria-label="Toggle Sound" title="Toggle Sound" class="p-2 rounded-full border border-rose-200 dark:border-rose-800 bg-white/80 dark:bg-white/10 text-rose-600 dark:text-rose-200 hover:scale-105 transition"></button>
+        <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Theme" title="Toggle Theme" class="p-2 rounded-full border border-rose-200 dark:border-rose-800 bg-amber-50/80 dark:bg-white/10 text-amber-600 dark:text-rose-200 hover:scale-105 transition"></button>
+      </div>
     </div>
   </header>
 
@@ -163,7 +188,7 @@
       <p id="modalBody" class="text-sm text-slate-600 dark:text-rose-100/85 leading-relaxed"></p>
       <div class="text-right mt-5"><button onclick="closeModal()" class="px-4 py-2 rounded-full bg-rose-600 text-white text-xs font-bold">Close</button></div>
     </div>
-  <script src="./assets/site.js"></script>
+  <script src="./assets/site.js?v=4"></script>
   <script>
     function filterProj(cat, btn) {
       document.querySelectorAll('.f-btn').forEach(b => { b.className = 'f-btn px-4 py-1.5 rounded-full text-xs font-bold border border-rose-300 dark:border-rose-700'; });
