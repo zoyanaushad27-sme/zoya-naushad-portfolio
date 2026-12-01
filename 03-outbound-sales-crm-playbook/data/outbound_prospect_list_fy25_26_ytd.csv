@@ -1,0 +1,1051 @@
+Lead_ID,Company,Contact_Person,City,Industry,Owner,Stage,Deal_Value_INR,Last_Touch_Date,Follow_Up_Date,Script_Version,Call_Outcome
+LD-FY-00001,Mehta Ventures Pvt Ltd,Rahul Menon,Pune,EdTech,Saurabh Sen,Closed Won,120000,2025-07-15,2025-07-18,Script A,Not Interested
+LD-FY-00002,Menon Commerce Pvt Ltd,Divya Das,Kolkata,Logistics,Zoya Naushad,Discovery,45000,2025-12-02,2025-12-04,Script A,Interested - Demo Booked
+LD-FY-00003,Joshi Commerce Pvt Ltd,Nikhil Sharma,Mumbai,Healthcare,Zoya Naushad,Contacted,85000,2025-11-02,2025-11-07,Script A,Callback Scheduled
+LD-FY-00004,Mehta Enterprises Pvt Ltd,Vikram Das,Pune,Logistics,Zoya Naushad,Pitch Sent,120000,2025-08-23,2025-08-30,Script A,Budget Freeze
+LD-FY-00005,Sharma Ventures Pvt Ltd,Pooja Patel,Pune,Healthcare,Zoya Naushad,Closed Won,45000,2025-07-02,2025-07-07,Script A,Not Interested
+LD-FY-00006,Gupta Commerce Pvt Ltd,Karan Menon,Delhi NCR,EdTech,Zoya Naushad,Discovery,60000,2025-12-21,2025-12-26,Script A,Requested Proposal
+LD-FY-00007,Kapoor Solutions Pvt Ltd,Tanvi Menon,Delhi NCR,SaaS,Saurabh Sen,Discovery,25000,2025-07-15,2025-07-22,Script A,Interested - Demo Booked
+LD-FY-00008,Joshi Commerce Pvt Ltd,Nikhil Das,Hyderabad,Logistics,Saurabh Sen,Discovery,120000,2026-10-11,2026-10-15,Script A,Gatekeeper / Follow-up
+LD-FY-00009,Patel Technologies Pvt Ltd,Vikram Iyer,Pune,Healthcare,Saurabh Sen,New,35000,2025-04-10,2025-04-12,Script A,Requested Proposal
+LD-FY-00010,Iyer Commerce Pvt Ltd,Pooja Menon,Kolkata,Logistics,Neha Kulkarni,Discovery,45000,2026-08-23,2026-08-28,Script A,Interested - Demo Booked
+LD-FY-00011,Das Enterprises Pvt Ltd,Pooja Kapoor,Kolkata,Retail Distribution,Neha Kulkarni,Discovery,45000,2026-06-10,2026-06-17,Script A,Callback Scheduled
+LD-FY-00012,Mehta Technologies Pvt Ltd,Tanvi Patel,Kolkata,E-Commerce,Saurabh Sen,Closed Lost,60000,2025-08-28,2025-09-02,Script A,Not Interested
+LD-FY-00013,Mehta Technologies Pvt Ltd,Ritika Mehta,Hyderabad,Retail Distribution,Neha Kulkarni,Closed Lost,25000,2025-05-16,2025-05-22,Script A,Interested - Demo Booked
+LD-FY-00014,Sharma Commerce Pvt Ltd,Tanvi Banerjee,Pune,SaaS,Neha Kulkarni,Contacted,18000,2025-08-17,2025-08-23,Script A,Gatekeeper / Follow-up
+LD-FY-00015,Joshi Retail Pvt Ltd,Siddharth Gupta,Bengaluru,EdTech,Aman Roy,Contacted,45000,2026-02-08,2026-02-14,Script A,Interested - Demo Booked
+LD-FY-00016,Mehta Logistics Pvt Ltd,Meera Sen,Kolkata,E-Commerce,Saurabh Sen,Contacted,35000,2026-03-22,2026-03-29,Script A,Budget Freeze
+LD-FY-00017,Iyer Commerce Pvt Ltd,Ananya Mehta,Bengaluru,SaaS,Aman Roy,Discovery,45000,2026-08-23,2026-08-28,Script A,Not Interested
+LD-FY-00018,Sharma Commerce Pvt Ltd,Divya Bose,Bengaluru,Retail Distribution,Aman Roy,Contacted,18000,2025-06-11,2025-06-17,Script A,Budget Freeze
+LD-FY-00019,Menon Solutions Pvt Ltd,Pooja Joshi,Kolkata,SaaS,Aman Roy,Pitch Sent,120000,2025-10-11,2025-10-16,Script A,Not Interested
+LD-FY-00020,Kapoor Retail Pvt Ltd,Nikhil Kapoor,Delhi NCR,E-Commerce,Saurabh Sen,Contacted,35000,2026-05-05,2026-05-09,Script A,Requested Proposal
+LD-FY-00021,Sharma Retail Pvt Ltd,Vikram Das,Bengaluru,Logistics,Saurabh Sen,Contacted,45000,2026-08-23,2026-08-28,Script A,Interested - Demo Booked
+LD-FY-00022,Menon Enterprises Pvt Ltd,Meera Bose,Delhi NCR,Retail Distribution,Neha Kulkarni,Closed Lost,45000,2025-11-23,2025-11-25,Script A,Not Interested
+LD-FY-00023,Joshi Retail Pvt Ltd,Arjun Sharma,Pune,EdTech,Aman Roy,Discovery,18000,2025-09-08,2025-09-12,Script A,Not Interested
+LD-FY-00024,Banerjee Enterprises Pvt Ltd,Rahul Gupta,Mumbai,Retail Distribution,Aman Roy,Contacted,18000,2025-11-06,2025-11-12,Script A,Callback Scheduled
+LD-FY-00025,Mehta Logistics Pvt Ltd,Siddharth Mehta,Bengaluru,Retail Distribution,Zoya Naushad,Pitch Sent,60000,2025-06-01,2025-06-05,Script A,Callback Scheduled
+LD-FY-00026,Iyer Systems Pvt Ltd,Vikram Sharma,Kolkata,Healthcare,Neha Kulkarni,Contacted,45000,2025-09-13,2025-09-17,Script A,Interested - Demo Booked
+LD-FY-00027,Sen Systems Pvt Ltd,Ritika Sen,Pune,EdTech,Neha Kulkarni,New,35000,2026-02-12,2026-02-14,Script A,Gatekeeper / Follow-up
+LD-FY-00028,Gupta Solutions Pvt Ltd,Karan Sharma,Hyderabad,E-Commerce,Neha Kulkarni,Discovery,120000,2025-11-07,2025-11-13,Script A,Not Interested
+LD-FY-00029,Joshi Enterprises Pvt Ltd,Karan Iyer,Delhi NCR,E-Commerce,Neha Kulkarni,Pitch Sent,85000,2026-03-31,2026-04-02,Script A,Callback Scheduled
+LD-FY-00030,Iyer Systems Pvt Ltd,Vikram Patel,Pune,Logistics,Aman Roy,Closed Lost,60000,2026-02-21,2026-02-27,Script A,Interested - Demo Booked
+LD-FY-00031,Banerjee Systems Pvt Ltd,Siddharth Gupta,Pune,Logistics,Neha Kulkarni,New,18000,2025-08-04,2025-08-06,Script A,Gatekeeper / Follow-up
+LD-FY-00032,Gupta Retail Pvt Ltd,Ananya Patel,Delhi NCR,Retail Distribution,Aman Roy,Contacted,120000,2026-04-29,2026-05-04,Script A,Requested Proposal
+LD-FY-00033,Kapoor Solutions Pvt Ltd,Nikhil Banerjee,Mumbai,SaaS,Aman Roy,Discovery,18000,2026-10-07,2026-10-14,Script A,Interested - Demo Booked
+LD-FY-00034,Iyer Commerce Pvt Ltd,Karan Iyer,Pune,E-Commerce,Aman Roy,Closed Lost,60000,2026-02-17,2026-02-20,Script A,Interested - Demo Booked
+LD-FY-00035,Joshi Enterprises Pvt Ltd,Ananya Joshi,Hyderabad,E-Commerce,Aman Roy,Contacted,45000,2026-09-15,2026-09-22,Script A,Interested - Demo Booked
+LD-FY-00036,Bose Retail Pvt Ltd,Tanvi Patel,Mumbai,Logistics,Aman Roy,Discovery,35000,2026-04-04,2026-04-07,Script A,Callback Scheduled
+LD-FY-00037,Das Commerce Pvt Ltd,Rahul Das,Hyderabad,Healthcare,Aman Roy,Contacted,45000,2026-11-16,2026-11-20,Script A,Interested - Demo Booked
+LD-FY-00038,Sharma Logistics Pvt Ltd,Arjun Joshi,Pune,Retail Distribution,Neha Kulkarni,Contacted,25000,2025-09-24,2025-09-26,Script A,Budget Freeze
+LD-FY-00039,Banerjee Systems Pvt Ltd,Arjun Menon,Pune,E-Commerce,Saurabh Sen,Discovery,45000,2025-11-09,2025-11-16,Script A,Not Interested
+LD-FY-00040,Menon Retail Pvt Ltd,Rahul Mehta,Mumbai,EdTech,Neha Kulkarni,Pitch Sent,35000,2025-06-27,2025-06-30,Script A,Interested - Demo Booked
+LD-FY-00041,Banerjee Technologies Pvt Ltd,Siddharth Iyer,Bengaluru,Healthcare,Aman Roy,Contacted,85000,2026-01-28,2026-02-03,Script A,Budget Freeze
+LD-FY-00042,Sen Commerce Pvt Ltd,Karan Sharma,Kolkata,SaaS,Neha Kulkarni,Pitch Sent,60000,2026-10-03,2026-10-06,Script A,Requested Proposal
+LD-FY-00043,Kapoor Solutions Pvt Ltd,Meera Menon,Mumbai,SaaS,Aman Roy,New,60000,2025-04-03,2025-04-07,Script A,Not Interested
+LD-FY-00044,Bose Retail Pvt Ltd,Meera Sharma,Hyderabad,E-Commerce,Saurabh Sen,Closed Won,35000,2026-08-10,2026-08-12,Script A,Not Interested
+LD-FY-00045,Iyer Systems Pvt Ltd,Ananya Das,Bengaluru,Logistics,Saurabh Sen,Discovery,60000,2026-08-24,2026-08-26,Script A,Callback Scheduled
+LD-FY-00046,Mehta Systems Pvt Ltd,Meera Das,Bengaluru,SaaS,Neha Kulkarni,Pitch Sent,45000,2026-02-14,2026-02-18,Script A,Not Interested
+LD-FY-00047,Menon Ventures Pvt Ltd,Ananya Banerjee,Bengaluru,Healthcare,Aman Roy,Contacted,120000,2026-08-19,2026-08-24,Script A,Budget Freeze
+LD-FY-00048,Sharma Ventures Pvt Ltd,Karan Gupta,Hyderabad,EdTech,Aman Roy,New,45000,2026-04-26,2026-04-29,Script A,Callback Scheduled
+LD-FY-00049,Sharma Systems Pvt Ltd,Ananya Iyer,Hyderabad,Logistics,Aman Roy,New,35000,2026-06-30,2026-07-04,Script A,Requested Proposal
+LD-FY-00050,Menon Systems Pvt Ltd,Vikram Iyer,Delhi NCR,E-Commerce,Neha Kulkarni,Discovery,85000,2026-11-10,2026-11-15,Script A,Gatekeeper / Follow-up
+LD-FY-00051,Sharma Systems Pvt Ltd,Nikhil Das,Mumbai,Retail Distribution,Neha Kulkarni,Contacted,18000,2026-10-12,2026-10-18,Script A,Gatekeeper / Follow-up
+LD-FY-00052,Banerjee Retail Pvt Ltd,Arjun Iyer,Mumbai,EdTech,Saurabh Sen,Contacted,120000,2026-10-25,2026-11-01,Script A,Gatekeeper / Follow-up
+LD-FY-00053,Das Ventures Pvt Ltd,Arjun Sen,Mumbai,Logistics,Zoya Naushad,New,120000,2025-11-12,2025-11-19,Script A,Requested Proposal
+LD-FY-00054,Das Enterprises Pvt Ltd,Divya Joshi,Bengaluru,EdTech,Zoya Naushad,Discovery,18000,2026-04-14,2026-04-16,Script A,Requested Proposal
+LD-FY-00055,Sharma Technologies Pvt Ltd,Pooja Bose,Pune,Healthcare,Aman Roy,Contacted,18000,2025-09-22,2025-09-29,Script A,Interested - Demo Booked
+LD-FY-00056,Iyer Logistics Pvt Ltd,Arjun Kapoor,Bengaluru,Healthcare,Neha Kulkarni,Discovery,35000,2026-10-16,2026-10-23,Script A,Callback Scheduled
+LD-FY-00057,Sharma Commerce Pvt Ltd,Vikram Das,Delhi NCR,SaaS,Zoya Naushad,New,45000,2026-03-01,2026-03-05,Script A,Callback Scheduled
+LD-FY-00058,Iyer Commerce Pvt Ltd,Ritika Sharma,Delhi NCR,Logistics,Aman Roy,Closed Won,60000,2026-01-06,2026-01-12,Script A,Interested - Demo Booked
+LD-FY-00059,Patel Systems Pvt Ltd,Tanvi Banerjee,Mumbai,Healthcare,Zoya Naushad,Discovery,120000,2026-09-04,2026-09-11,Script A,Not Interested
+LD-FY-00060,Menon Ventures Pvt Ltd,Pooja Sharma,Pune,SaaS,Neha Kulkarni,Contacted,120000,2026-03-14,2026-03-18,Script A,Not Interested
+LD-FY-00061,Menon Logistics Pvt Ltd,Nikhil Mehta,Bengaluru,Healthcare,Aman Roy,Discovery,60000,2025-11-06,2025-11-08,Script A,Requested Proposal
+LD-FY-00062,Iyer Commerce Pvt Ltd,Siddharth Menon,Delhi NCR,EdTech,Aman Roy,Closed Lost,25000,2026-02-28,2026-03-04,Script A,Not Interested
+LD-FY-00063,Menon Retail Pvt Ltd,Tanvi Kapoor,Hyderabad,E-Commerce,Neha Kulkarni,Discovery,120000,2025-08-13,2025-08-20,Script A,Callback Scheduled
+LD-FY-00064,Kapoor Retail Pvt Ltd,Vikram Menon,Bengaluru,Retail Distribution,Zoya Naushad,Contacted,120000,2026-04-01,2026-04-04,Script A,Requested Proposal
+LD-FY-00065,Joshi Retail Pvt Ltd,Karan Joshi,Mumbai,SaaS,Neha Kulkarni,Closed Lost,60000,2026-08-15,2026-08-21,Script A,Interested - Demo Booked
+LD-FY-00066,Das Logistics Pvt Ltd,Siddharth Sharma,Delhi NCR,E-Commerce,Zoya Naushad,Discovery,18000,2025-08-28,2025-09-04,Script A,Callback Scheduled
+LD-FY-00067,Gupta Enterprises Pvt Ltd,Ananya Sen,Kolkata,Healthcare,Saurabh Sen,Contacted,25000,2025-09-15,2025-09-21,Script A,Requested Proposal
+LD-FY-00068,Bose Technologies Pvt Ltd,Nikhil Das,Delhi NCR,Retail Distribution,Saurabh Sen,New,45000,2025-11-04,2025-11-08,Script A,Callback Scheduled
+LD-FY-00069,Banerjee Technologies Pvt Ltd,Vikram Joshi,Kolkata,SaaS,Aman Roy,Discovery,18000,2026-06-26,2026-07-02,Script A,Interested - Demo Booked
+LD-FY-00070,Sharma Retail Pvt Ltd,Meera Kapoor,Delhi NCR,E-Commerce,Aman Roy,Contacted,85000,2025-10-26,2025-11-02,Script A,Budget Freeze
+LD-FY-00071,Iyer Enterprises Pvt Ltd,Tanvi Sharma,Delhi NCR,Logistics,Neha Kulkarni,Discovery,45000,2026-05-13,2026-05-15,Script A,Requested Proposal
+LD-FY-00072,Mehta Retail Pvt Ltd,Rahul Bose,Hyderabad,EdTech,Zoya Naushad,Contacted,85000,2026-04-03,2026-04-08,Script A,Budget Freeze
+LD-FY-00073,Menon Ventures Pvt Ltd,Vikram Joshi,Pune,EdTech,Zoya Naushad,Discovery,120000,2025-06-20,2025-06-25,Script A,Callback Scheduled
+LD-FY-00074,Iyer Solutions Pvt Ltd,Meera Gupta,Delhi NCR,EdTech,Zoya Naushad,Discovery,45000,2025-05-13,2025-05-15,Script A,Budget Freeze
+LD-FY-00075,Gupta Commerce Pvt Ltd,Divya Das,Mumbai,SaaS,Zoya Naushad,New,18000,2026-10-06,2026-10-08,Script A,Gatekeeper / Follow-up
+LD-FY-00076,Mehta Retail Pvt Ltd,Rahul Iyer,Kolkata,EdTech,Zoya Naushad,Pitch Sent,85000,2025-04-19,2025-04-21,Script A,Callback Scheduled
+LD-FY-00077,Banerjee Retail Pvt Ltd,Vikram Das,Delhi NCR,Retail Distribution,Aman Roy,Pitch Sent,45000,2025-12-04,2025-12-08,Script A,Requested Proposal
+LD-FY-00078,Menon Ventures Pvt Ltd,Karan Sen,Delhi NCR,SaaS,Zoya Naushad,Discovery,60000,2026-08-14,2026-08-17,Script A,Gatekeeper / Follow-up
+LD-FY-00079,Gupta Logistics Pvt Ltd,Pooja Menon,Delhi NCR,Retail Distribution,Zoya Naushad,Closed Lost,60000,2025-04-17,2025-04-22,Script A,Gatekeeper / Follow-up
+LD-FY-00080,Kapoor Enterprises Pvt Ltd,Ritika Menon,Hyderabad,EdTech,Zoya Naushad,Negotiation,35000,2026-02-16,2026-02-20,Script A,Not Interested
+LD-FY-00081,Menon Retail Pvt Ltd,Rahul Mehta,Pune,E-Commerce,Aman Roy,Negotiation,45000,2026-10-29,2026-11-02,Script A,Gatekeeper / Follow-up
+LD-FY-00082,Mehta Systems Pvt Ltd,Karan Patel,Mumbai,SaaS,Neha Kulkarni,Contacted,35000,2025-04-06,2025-04-09,Script A,Interested - Demo Booked
+LD-FY-00083,Iyer Retail Pvt Ltd,Arjun Bose,Pune,Retail Distribution,Zoya Naushad,Closed Won,35000,2026-10-28,2026-10-30,Script A,Budget Freeze
+LD-FY-00084,Das Solutions Pvt Ltd,Ritika Joshi,Bengaluru,Retail Distribution,Zoya Naushad,Contacted,35000,2026-08-07,2026-08-09,Script A,Requested Proposal
+LD-FY-00085,Sen Enterprises Pvt Ltd,Divya Joshi,Kolkata,Retail Distribution,Aman Roy,Closed Lost,60000,2025-05-15,2025-05-20,Script A,Budget Freeze
+LD-FY-00086,Menon Technologies Pvt Ltd,Pooja Sen,Delhi NCR,Healthcare,Zoya Naushad,Contacted,25000,2026-10-07,2026-10-11,Script A,Interested - Demo Booked
+LD-FY-00087,Sen Logistics Pvt Ltd,Karan Menon,Bengaluru,SaaS,Aman Roy,Pitch Sent,25000,2025-07-01,2025-07-06,Script A,Not Interested
+LD-FY-00088,Bose Ventures Pvt Ltd,Karan Iyer,Mumbai,E-Commerce,Aman Roy,New,60000,2025-09-20,2025-09-25,Script A,Not Interested
+LD-FY-00089,Bose Commerce Pvt Ltd,Tanvi Kapoor,Kolkata,SaaS,Zoya Naushad,Discovery,120000,2026-02-25,2026-02-28,Script A,Gatekeeper / Follow-up
+LD-FY-00090,Mehta Commerce Pvt Ltd,Nikhil Patel,Mumbai,E-Commerce,Zoya Naushad,Discovery,85000,2026-11-02,2026-11-06,Script A,Callback Scheduled
+LD-FY-00091,Bose Systems Pvt Ltd,Karan Bose,Hyderabad,EdTech,Aman Roy,Pitch Sent,35000,2026-02-06,2026-02-12,Script A,Budget Freeze
+LD-FY-00092,Menon Solutions Pvt Ltd,Arjun Sharma,Kolkata,SaaS,Saurabh Sen,Contacted,120000,2025-09-27,2025-10-04,Script A,Requested Proposal
+LD-FY-00093,Gupta Commerce Pvt Ltd,Meera Mehta,Mumbai,SaaS,Saurabh Sen,Discovery,35000,2025-08-09,2025-08-11,Script A,Interested - Demo Booked
+LD-FY-00094,Das Enterprises Pvt Ltd,Siddharth Patel,Kolkata,SaaS,Neha Kulkarni,Discovery,45000,2025-04-06,2025-04-11,Script A,Interested - Demo Booked
+LD-FY-00095,Patel Enterprises Pvt Ltd,Pooja Das,Pune,Healthcare,Saurabh Sen,Contacted,35000,2026-01-30,2026-02-03,Script A,Callback Scheduled
+LD-FY-00096,Kapoor Systems Pvt Ltd,Divya Menon,Hyderabad,Logistics,Saurabh Sen,Contacted,25000,2025-05-02,2025-05-05,Script A,Budget Freeze
+LD-FY-00097,Joshi Ventures Pvt Ltd,Siddharth Mehta,Mumbai,Retail Distribution,Saurabh Sen,New,25000,2025-11-22,2025-11-27,Script A,Not Interested
+LD-FY-00098,Menon Enterprises Pvt Ltd,Rahul Menon,Delhi NCR,SaaS,Aman Roy,Contacted,60000,2026-04-23,2026-04-30,Script A,Callback Scheduled
+LD-FY-00099,Sen Technologies Pvt Ltd,Vikram Kapoor,Delhi NCR,Healthcare,Saurabh Sen,Discovery,85000,2026-06-15,2026-06-22,Script A,Interested - Demo Booked
+LD-FY-00100,Gupta Enterprises Pvt Ltd,Tanvi Sen,Delhi NCR,SaaS,Neha Kulkarni,Discovery,120000,2026-09-09,2026-09-13,Script A,Budget Freeze
+LD-FY-00101,Gupta Ventures Pvt Ltd,Ananya Patel,Pune,Healthcare,Saurabh Sen,New,60000,2026-09-21,2026-09-24,Script A,Callback Scheduled
+LD-FY-00102,Bose Logistics Pvt Ltd,Ananya Banerjee,Bengaluru,Healthcare,Saurabh Sen,Contacted,45000,2025-04-30,2025-05-02,Script A,Requested Proposal
+LD-FY-00103,Patel Technologies Pvt Ltd,Ananya Sen,Kolkata,SaaS,Saurabh Sen,Closed Lost,18000,2026-10-11,2026-10-13,Script A,Gatekeeper / Follow-up
+LD-FY-00104,Gupta Ventures Pvt Ltd,Nikhil Menon,Mumbai,E-Commerce,Zoya Naushad,Contacted,18000,2025-07-10,2025-07-15,Script A,Callback Scheduled
+LD-FY-00105,Joshi Retail Pvt Ltd,Pooja Joshi,Bengaluru,EdTech,Saurabh Sen,Pitch Sent,35000,2026-05-29,2026-05-31,Script A,Not Interested
+LD-FY-00106,Kapoor Systems Pvt Ltd,Meera Sharma,Kolkata,EdTech,Saurabh Sen,Contacted,120000,2025-11-29,2025-12-02,Script A,Requested Proposal
+LD-FY-00107,Mehta Solutions Pvt Ltd,Nikhil Das,Kolkata,Healthcare,Saurabh Sen,Contacted,35000,2026-06-08,2026-06-10,Script A,Budget Freeze
+LD-FY-00108,Mehta Solutions Pvt Ltd,Karan Kapoor,Hyderabad,EdTech,Aman Roy,New,45000,2026-06-13,2026-06-20,Script A,Interested - Demo Booked
+LD-FY-00109,Sharma Retail Pvt Ltd,Arjun Kapoor,Delhi NCR,E-Commerce,Aman Roy,Negotiation,35000,2026-02-09,2026-02-13,Script A,Interested - Demo Booked
+LD-FY-00110,Patel Systems Pvt Ltd,Divya Gupta,Pune,EdTech,Neha Kulkarni,Contacted,25000,2025-12-27,2025-12-31,Script A,Budget Freeze
+LD-FY-00111,Gupta Retail Pvt Ltd,Rahul Patel,Mumbai,EdTech,Saurabh Sen,Discovery,35000,2025-12-16,2025-12-18,Script A,Gatekeeper / Follow-up
+LD-FY-00112,Banerjee Enterprises Pvt Ltd,Ritika Banerjee,Pune,Logistics,Neha Kulkarni,New,35000,2026-11-26,2026-12-01,Script A,Interested - Demo Booked
+LD-FY-00113,Gupta Technologies Pvt Ltd,Arjun Bose,Hyderabad,E-Commerce,Neha Kulkarni,Contacted,45000,2026-03-12,2026-03-19,Script A,Budget Freeze
+LD-FY-00114,Patel Commerce Pvt Ltd,Divya Patel,Delhi NCR,Retail Distribution,Saurabh Sen,Closed Won,60000,2025-07-19,2025-07-23,Script A,Callback Scheduled
+LD-FY-00115,Gupta Logistics Pvt Ltd,Ananya Sen,Mumbai,Healthcare,Zoya Naushad,Pitch Sent,35000,2026-03-31,2026-04-05,Script A,Gatekeeper / Follow-up
+LD-FY-00116,Das Solutions Pvt Ltd,Divya Sen,Kolkata,E-Commerce,Neha Kulkarni,Closed Lost,45000,2026-01-27,2026-02-02,Script A,Callback Scheduled
+LD-FY-00117,Patel Enterprises Pvt Ltd,Tanvi Iyer,Kolkata,SaaS,Aman Roy,Contacted,18000,2025-04-03,2025-04-06,Script A,Budget Freeze
+LD-FY-00118,Sharma Commerce Pvt Ltd,Meera Joshi,Kolkata,Logistics,Aman Roy,Discovery,18000,2026-10-02,2026-10-08,Script A,Gatekeeper / Follow-up
+LD-FY-00119,Bose Systems Pvt Ltd,Tanvi Mehta,Hyderabad,Retail Distribution,Saurabh Sen,Closed Lost,18000,2025-07-17,2025-07-19,Script A,Requested Proposal
+LD-FY-00120,Das Solutions Pvt Ltd,Vikram Patel,Delhi NCR,SaaS,Zoya Naushad,Pitch Sent,45000,2026-04-15,2026-04-21,Script A,Callback Scheduled
+LD-FY-00121,Kapoor Enterprises Pvt Ltd,Nikhil Menon,Kolkata,E-Commerce,Saurabh Sen,Contacted,60000,2025-09-16,2025-09-22,Script A,Gatekeeper / Follow-up
+LD-FY-00122,Das Commerce Pvt Ltd,Nikhil Joshi,Kolkata,SaaS,Saurabh Sen,Contacted,25000,2025-08-29,2025-08-31,Script A,Callback Scheduled
+LD-FY-00123,Banerjee Commerce Pvt Ltd,Rahul Gupta,Hyderabad,Logistics,Zoya Naushad,Contacted,18000,2025-09-02,2025-09-05,Script A,Requested Proposal
+LD-FY-00124,Das Logistics Pvt Ltd,Meera Sharma,Kolkata,Logistics,Zoya Naushad,Closed Won,35000,2026-05-06,2026-05-08,Script A,Not Interested
+LD-FY-00125,Bose Technologies Pvt Ltd,Ananya Iyer,Kolkata,EdTech,Zoya Naushad,Discovery,85000,2025-07-05,2025-07-09,Script A,Requested Proposal
+LD-FY-00126,Das Ventures Pvt Ltd,Siddharth Kapoor,Hyderabad,E-Commerce,Saurabh Sen,Discovery,35000,2025-09-01,2025-09-04,Script A,Not Interested
+LD-FY-00127,Joshi Commerce Pvt Ltd,Ananya Bose,Delhi NCR,E-Commerce,Aman Roy,Closed Lost,60000,2025-10-10,2025-10-13,Script A,Callback Scheduled
+LD-FY-00128,Menon Solutions Pvt Ltd,Rahul Sharma,Hyderabad,E-Commerce,Neha Kulkarni,Contacted,25000,2025-11-18,2025-11-25,Script A,Callback Scheduled
+LD-FY-00129,Das Logistics Pvt Ltd,Tanvi Mehta,Hyderabad,Healthcare,Zoya Naushad,New,45000,2025-10-30,2025-11-03,Script A,Callback Scheduled
+LD-FY-00130,Iyer Enterprises Pvt Ltd,Siddharth Banerjee,Delhi NCR,E-Commerce,Aman Roy,Contacted,85000,2025-05-19,2025-05-21,Script A,Requested Proposal
+LD-FY-00131,Menon Solutions Pvt Ltd,Arjun Sharma,Mumbai,E-Commerce,Neha Kulkarni,Discovery,45000,2025-10-24,2025-10-26,Script A,Not Interested
+LD-FY-00132,Patel Ventures Pvt Ltd,Rahul Banerjee,Hyderabad,EdTech,Saurabh Sen,Contacted,85000,2025-11-11,2025-11-13,Script A,Gatekeeper / Follow-up
+LD-FY-00133,Banerjee Logistics Pvt Ltd,Arjun Joshi,Mumbai,EdTech,Neha Kulkarni,Contacted,120000,2026-03-17,2026-03-21,Script A,Gatekeeper / Follow-up
+LD-FY-00134,Menon Systems Pvt Ltd,Nikhil Joshi,Hyderabad,E-Commerce,Zoya Naushad,Discovery,45000,2025-04-22,2025-04-27,Script A,Requested Proposal
+LD-FY-00135,Joshi Commerce Pvt Ltd,Karan Mehta,Bengaluru,Healthcare,Aman Roy,Contacted,85000,2026-03-31,2026-04-02,Script A,Requested Proposal
+LD-FY-00136,Iyer Technologies Pvt Ltd,Pooja Joshi,Pune,Healthcare,Neha Kulkarni,New,25000,2025-04-10,2025-04-12,Script A,Gatekeeper / Follow-up
+LD-FY-00137,Joshi Retail Pvt Ltd,Ritika Banerjee,Delhi NCR,Logistics,Saurabh Sen,Contacted,120000,2026-02-03,2026-02-06,Script A,Gatekeeper / Follow-up
+LD-FY-00138,Menon Logistics Pvt Ltd,Ritika Mehta,Bengaluru,EdTech,Saurabh Sen,Closed Won,35000,2026-05-12,2026-05-17,Script A,Callback Scheduled
+LD-FY-00139,Banerjee Technologies Pvt Ltd,Tanvi Banerjee,Bengaluru,Retail Distribution,Neha Kulkarni,New,25000,2026-03-05,2026-03-11,Script A,Interested - Demo Booked
+LD-FY-00140,Das Retail Pvt Ltd,Ritika Banerjee,Delhi NCR,Healthcare,Zoya Naushad,Discovery,35000,2025-11-17,2025-11-21,Script A,Budget Freeze
+LD-FY-00141,Iyer Systems Pvt Ltd,Nikhil Sen,Kolkata,Healthcare,Saurabh Sen,Contacted,85000,2026-01-08,2026-01-13,Script A,Callback Scheduled
+LD-FY-00142,Patel Systems Pvt Ltd,Meera Banerjee,Pune,SaaS,Aman Roy,Pitch Sent,35000,2026-01-12,2026-01-14,Script A,Not Interested
+LD-FY-00143,Sharma Technologies Pvt Ltd,Vikram Gupta,Bengaluru,EdTech,Neha Kulkarni,Pitch Sent,120000,2026-01-02,2026-01-04,Script A,Gatekeeper / Follow-up
+LD-FY-00144,Iyer Commerce Pvt Ltd,Rahul Banerjee,Mumbai,Healthcare,Zoya Naushad,New,25000,2025-06-16,2025-06-22,Script A,Gatekeeper / Follow-up
+LD-FY-00145,Mehta Ventures Pvt Ltd,Karan Menon,Kolkata,E-Commerce,Zoya Naushad,Discovery,85000,2025-04-08,2025-04-15,Script A,Interested - Demo Booked
+LD-FY-00146,Joshi Ventures Pvt Ltd,Nikhil Kapoor,Kolkata,EdTech,Zoya Naushad,Discovery,45000,2025-04-20,2025-04-22,Script A,Interested - Demo Booked
+LD-FY-00147,Bose Retail Pvt Ltd,Pooja Bose,Kolkata,SaaS,Zoya Naushad,Contacted,35000,2025-11-11,2025-11-13,Script A,Not Interested
+LD-FY-00148,Menon Commerce Pvt Ltd,Pooja Banerjee,Delhi NCR,Retail Distribution,Saurabh Sen,Negotiation,120000,2026-09-24,2026-10-01,Script A,Interested - Demo Booked
+LD-FY-00149,Mehta Enterprises Pvt Ltd,Karan Bose,Bengaluru,E-Commerce,Aman Roy,New,60000,2026-03-31,2026-04-02,Script A,Requested Proposal
+LD-FY-00150,Sen Solutions Pvt Ltd,Vikram Sen,Mumbai,SaaS,Saurabh Sen,Closed Lost,25000,2025-10-29,2025-10-31,Script A,Gatekeeper / Follow-up
+LD-FY-00151,Mehta Logistics Pvt Ltd,Pooja Mehta,Pune,SaaS,Zoya Naushad,New,18000,2026-03-12,2026-03-16,Script A,Requested Proposal
+LD-FY-00152,Patel Commerce Pvt Ltd,Arjun Menon,Delhi NCR,Healthcare,Zoya Naushad,Negotiation,120000,2025-07-05,2025-07-08,Script A,Callback Scheduled
+LD-FY-00153,Das Retail Pvt Ltd,Divya Banerjee,Pune,E-Commerce,Aman Roy,Discovery,25000,2025-09-21,2025-09-24,Script A,Gatekeeper / Follow-up
+LD-FY-00154,Sen Retail Pvt Ltd,Pooja Joshi,Mumbai,EdTech,Zoya Naushad,Contacted,25000,2025-07-13,2025-07-19,Script A,Not Interested
+LD-FY-00155,Gupta Systems Pvt Ltd,Vikram Das,Mumbai,Logistics,Neha Kulkarni,Contacted,60000,2025-04-24,2025-05-01,Script A,Callback Scheduled
+LD-FY-00156,Sen Logistics Pvt Ltd,Karan Bose,Delhi NCR,EdTech,Aman Roy,Contacted,120000,2026-03-04,2026-03-06,Script A,Callback Scheduled
+LD-FY-00157,Gupta Commerce Pvt Ltd,Ritika Iyer,Mumbai,E-Commerce,Saurabh Sen,New,85000,2026-10-14,2026-10-21,Script A,Budget Freeze
+LD-FY-00158,Banerjee Retail Pvt Ltd,Karan Iyer,Delhi NCR,SaaS,Aman Roy,Closed Lost,60000,2025-11-16,2025-11-23,Script A,Interested - Demo Booked
+LD-FY-00159,Joshi Retail Pvt Ltd,Arjun Menon,Bengaluru,Retail Distribution,Aman Roy,Pitch Sent,18000,2025-08-16,2025-08-23,Script A,Budget Freeze
+LD-FY-00160,Iyer Retail Pvt Ltd,Karan Kapoor,Hyderabad,E-Commerce,Neha Kulkarni,Closed Lost,18000,2026-09-17,2026-09-20,Script A,Gatekeeper / Follow-up
+LD-FY-00161,Sen Systems Pvt Ltd,Rahul Menon,Kolkata,Logistics,Zoya Naushad,Discovery,35000,2026-11-24,2026-12-01,Script A,Interested - Demo Booked
+LD-FY-00162,Das Solutions Pvt Ltd,Meera Bose,Mumbai,SaaS,Saurabh Sen,Discovery,60000,2025-11-23,2025-11-30,Script A,Callback Scheduled
+LD-FY-00163,Banerjee Logistics Pvt Ltd,Tanvi Bose,Bengaluru,Healthcare,Saurabh Sen,Closed Lost,85000,2026-07-26,2026-08-01,Script A,Interested - Demo Booked
+LD-FY-00164,Joshi Retail Pvt Ltd,Meera Banerjee,Bengaluru,E-Commerce,Aman Roy,Discovery,60000,2026-11-24,2026-11-29,Script A,Callback Scheduled
+LD-FY-00165,Patel Solutions Pvt Ltd,Pooja Sen,Pune,Healthcare,Saurabh Sen,New,60000,2025-04-21,2025-04-24,Script A,Callback Scheduled
+LD-FY-00166,Bose Enterprises Pvt Ltd,Ritika Kapoor,Mumbai,Logistics,Zoya Naushad,Negotiation,18000,2026-08-16,2026-08-20,Script A,Requested Proposal
+LD-FY-00167,Banerjee Ventures Pvt Ltd,Meera Sen,Hyderabad,Healthcare,Zoya Naushad,Contacted,85000,2025-05-25,2025-05-30,Script A,Budget Freeze
+LD-FY-00168,Das Systems Pvt Ltd,Nikhil Mehta,Hyderabad,Logistics,Zoya Naushad,Contacted,45000,2025-09-21,2025-09-25,Script A,Callback Scheduled
+LD-FY-00169,Menon Ventures Pvt Ltd,Arjun Gupta,Pune,E-Commerce,Zoya Naushad,Contacted,35000,2026-10-22,2026-10-29,Script A,Callback Scheduled
+LD-FY-00170,Bose Systems Pvt Ltd,Karan Mehta,Kolkata,SaaS,Aman Roy,Closed Lost,35000,2025-05-13,2025-05-16,Script A,Interested - Demo Booked
+LD-FY-00171,Kapoor Systems Pvt Ltd,Ananya Kapoor,Kolkata,E-Commerce,Neha Kulkarni,Closed Lost,60000,2025-04-02,2025-04-06,Script A,Requested Proposal
+LD-FY-00172,Gupta Enterprises Pvt Ltd,Meera Menon,Kolkata,EdTech,Aman Roy,New,120000,2025-11-03,2025-11-07,Script A,Requested Proposal
+LD-FY-00173,Menon Logistics Pvt Ltd,Tanvi Joshi,Bengaluru,Retail Distribution,Zoya Naushad,Contacted,85000,2025-06-07,2025-06-10,Script A,Requested Proposal
+LD-FY-00174,Kapoor Retail Pvt Ltd,Ritika Banerjee,Bengaluru,Healthcare,Saurabh Sen,Pitch Sent,45000,2026-09-17,2026-09-24,Script A,Gatekeeper / Follow-up
+LD-FY-00175,Sen Enterprises Pvt Ltd,Tanvi Sen,Mumbai,Healthcare,Neha Kulkarni,Closed Lost,35000,2026-04-04,2026-04-08,Script A,Budget Freeze
+LD-FY-00176,Kapoor Enterprises Pvt Ltd,Siddharth Das,Kolkata,Retail Distribution,Aman Roy,Negotiation,60000,2026-06-15,2026-06-19,Script A,Budget Freeze
+LD-FY-00177,Das Enterprises Pvt Ltd,Vikram Banerjee,Mumbai,Retail Distribution,Saurabh Sen,Contacted,18000,2026-06-30,2026-07-05,Script A,Requested Proposal
+LD-FY-00178,Gupta Technologies Pvt Ltd,Karan Banerjee,Kolkata,Logistics,Saurabh Sen,Contacted,35000,2025-05-23,2025-05-30,Script A,Gatekeeper / Follow-up
+LD-FY-00179,Sen Logistics Pvt Ltd,Arjun Sharma,Bengaluru,SaaS,Saurabh Sen,Pitch Sent,120000,2026-06-12,2026-06-16,Script A,Budget Freeze
+LD-FY-00180,Gupta Retail Pvt Ltd,Karan Menon,Pune,EdTech,Saurabh Sen,New,35000,2026-08-09,2026-08-14,Script A,Callback Scheduled
+LD-FY-00181,Iyer Logistics Pvt Ltd,Divya Iyer,Kolkata,Logistics,Saurabh Sen,Contacted,60000,2025-05-16,2025-05-19,Script A,Requested Proposal
+LD-FY-00182,Kapoor Logistics Pvt Ltd,Karan Joshi,Pune,EdTech,Saurabh Sen,Contacted,35000,2025-04-05,2025-04-10,Script A,Interested - Demo Booked
+LD-FY-00183,Patel Enterprises Pvt Ltd,Rahul Sen,Kolkata,Retail Distribution,Aman Roy,Discovery,60000,2026-08-25,2026-08-31,Script A,Gatekeeper / Follow-up
+LD-FY-00184,Kapoor Retail Pvt Ltd,Arjun Gupta,Mumbai,SaaS,Saurabh Sen,Contacted,18000,2026-09-28,2026-10-03,Script A,Interested - Demo Booked
+LD-FY-00185,Sen Solutions Pvt Ltd,Divya Menon,Kolkata,SaaS,Aman Roy,Pitch Sent,25000,2026-08-25,2026-08-30,Script A,Interested - Demo Booked
+LD-FY-00186,Das Solutions Pvt Ltd,Meera Joshi,Pune,EdTech,Neha Kulkarni,New,35000,2026-06-09,2026-06-15,Script A,Requested Proposal
+LD-FY-00187,Das Retail Pvt Ltd,Arjun Banerjee,Bengaluru,Logistics,Neha Kulkarni,Closed Lost,25000,2026-04-24,2026-05-01,Script A,Interested - Demo Booked
+LD-FY-00188,Das Commerce Pvt Ltd,Vikram Patel,Hyderabad,SaaS,Zoya Naushad,Contacted,45000,2026-04-30,2026-05-04,Script A,Budget Freeze
+LD-FY-00189,Das Commerce Pvt Ltd,Pooja Gupta,Hyderabad,Logistics,Aman Roy,Contacted,120000,2025-09-10,2025-09-12,Script A,Callback Scheduled
+LD-FY-00190,Iyer Commerce Pvt Ltd,Nikhil Gupta,Mumbai,SaaS,Zoya Naushad,New,60000,2026-05-09,2026-05-14,Script A,Not Interested
+LD-FY-00191,Gupta Solutions Pvt Ltd,Ritika Bose,Delhi NCR,Retail Distribution,Saurabh Sen,New,60000,2025-09-20,2025-09-22,Script A,Gatekeeper / Follow-up
+LD-FY-00192,Gupta Retail Pvt Ltd,Siddharth Das,Kolkata,SaaS,Neha Kulkarni,Discovery,85000,2025-07-01,2025-07-04,Script A,Gatekeeper / Follow-up
+LD-FY-00193,Mehta Ventures Pvt Ltd,Nikhil Sen,Pune,Logistics,Aman Roy,Pitch Sent,60000,2025-08-09,2025-08-16,Script A,Requested Proposal
+LD-FY-00194,Sen Commerce Pvt Ltd,Vikram Kapoor,Delhi NCR,EdTech,Aman Roy,Closed Lost,45000,2026-03-11,2026-03-16,Script A,Interested - Demo Booked
+LD-FY-00195,Das Logistics Pvt Ltd,Ritika Iyer,Kolkata,Retail Distribution,Saurabh Sen,Contacted,85000,2026-03-01,2026-03-04,Script A,Callback Scheduled
+LD-FY-00196,Sharma Solutions Pvt Ltd,Meera Mehta,Mumbai,Healthcare,Zoya Naushad,Discovery,120000,2026-01-25,2026-01-29,Script A,Not Interested
+LD-FY-00197,Patel Ventures Pvt Ltd,Nikhil Menon,Kolkata,E-Commerce,Saurabh Sen,Pitch Sent,85000,2026-01-17,2026-01-21,Script A,Callback Scheduled
+LD-FY-00198,Banerjee Ventures Pvt Ltd,Meera Iyer,Kolkata,SaaS,Aman Roy,Closed Lost,18000,2026-10-09,2026-10-11,Script A,Callback Scheduled
+LD-FY-00199,Patel Solutions Pvt Ltd,Vikram Joshi,Bengaluru,Healthcare,Zoya Naushad,Pitch Sent,60000,2025-04-30,2025-05-06,Script A,Callback Scheduled
+LD-FY-00200,Joshi Logistics Pvt Ltd,Meera Sen,Hyderabad,Logistics,Neha Kulkarni,New,35000,2025-06-12,2025-06-14,Script A,Callback Scheduled
+LD-FY-00201,Patel Systems Pvt Ltd,Ananya Mehta,Hyderabad,SaaS,Aman Roy,Contacted,120000,2026-03-30,2026-04-04,Script A,Interested - Demo Booked
+LD-FY-00202,Sen Retail Pvt Ltd,Ananya Iyer,Hyderabad,EdTech,Aman Roy,New,85000,2026-11-07,2026-11-14,Script A,Interested - Demo Booked
+LD-FY-00203,Menon Solutions Pvt Ltd,Vikram Gupta,Mumbai,SaaS,Aman Roy,Closed Won,45000,2026-03-06,2026-03-09,Script A,Budget Freeze
+LD-FY-00204,Bose Technologies Pvt Ltd,Nikhil Patel,Kolkata,Healthcare,Neha Kulkarni,Discovery,35000,2026-11-01,2026-11-06,Script A,Requested Proposal
+LD-FY-00205,Iyer Commerce Pvt Ltd,Vikram Iyer,Mumbai,EdTech,Zoya Naushad,Contacted,85000,2026-09-03,2026-09-05,Script A,Gatekeeper / Follow-up
+LD-FY-00206,Sharma Ventures Pvt Ltd,Rahul Sharma,Bengaluru,Logistics,Aman Roy,Negotiation,60000,2026-06-22,2026-06-29,Script A,Callback Scheduled
+LD-FY-00207,Sharma Logistics Pvt Ltd,Meera Menon,Kolkata,Retail Distribution,Neha Kulkarni,Contacted,45000,2026-06-06,2026-06-13,Script A,Interested - Demo Booked
+LD-FY-00208,Bose Ventures Pvt Ltd,Pooja Sharma,Mumbai,SaaS,Saurabh Sen,Discovery,85000,2025-04-24,2025-04-29,Script A,Gatekeeper / Follow-up
+LD-FY-00209,Joshi Systems Pvt Ltd,Nikhil Iyer,Pune,E-Commerce,Neha Kulkarni,New,25000,2025-11-01,2025-11-04,Script A,Budget Freeze
+LD-FY-00210,Sen Commerce Pvt Ltd,Vikram Das,Hyderabad,EdTech,Saurabh Sen,Contacted,85000,2026-07-06,2026-07-11,Script A,Not Interested
+LD-FY-00211,Mehta Solutions Pvt Ltd,Vikram Banerjee,Kolkata,SaaS,Neha Kulkarni,Discovery,18000,2026-01-04,2026-01-06,Script A,Gatekeeper / Follow-up
+LD-FY-00212,Gupta Ventures Pvt Ltd,Karan Bose,Pune,Retail Distribution,Neha Kulkarni,Contacted,35000,2025-07-17,2025-07-21,Script A,Budget Freeze
+LD-FY-00213,Patel Systems Pvt Ltd,Rahul Sen,Pune,E-Commerce,Saurabh Sen,Contacted,25000,2026-07-02,2026-07-06,Script A,Budget Freeze
+LD-FY-00214,Iyer Logistics Pvt Ltd,Karan Iyer,Kolkata,SaaS,Neha Kulkarni,Closed Won,60000,2025-06-19,2025-06-22,Script A,Callback Scheduled
+LD-FY-00215,Kapoor Ventures Pvt Ltd,Rahul Sen,Hyderabad,Healthcare,Saurabh Sen,Contacted,60000,2025-09-08,2025-09-15,Script A,Interested - Demo Booked
+LD-FY-00216,Das Logistics Pvt Ltd,Rahul Menon,Pune,EdTech,Saurabh Sen,Contacted,120000,2026-08-19,2026-08-25,Script A,Budget Freeze
+LD-FY-00217,Mehta Commerce Pvt Ltd,Divya Das,Delhi NCR,Logistics,Saurabh Sen,Contacted,45000,2026-10-06,2026-10-13,Script A,Interested - Demo Booked
+LD-FY-00218,Banerjee Ventures Pvt Ltd,Ananya Iyer,Hyderabad,Retail Distribution,Saurabh Sen,Closed Lost,45000,2026-09-24,2026-09-27,Script A,Interested - Demo Booked
+LD-FY-00219,Menon Commerce Pvt Ltd,Rahul Sharma,Bengaluru,Logistics,Neha Kulkarni,Contacted,60000,2025-10-10,2025-10-12,Script A,Gatekeeper / Follow-up
+LD-FY-00220,Mehta Commerce Pvt Ltd,Pooja Iyer,Mumbai,E-Commerce,Aman Roy,Contacted,25000,2026-09-16,2026-09-19,Script A,Interested - Demo Booked
+LD-FY-00221,Mehta Systems Pvt Ltd,Pooja Kapoor,Mumbai,Healthcare,Neha Kulkarni,New,18000,2025-08-20,2025-08-26,Script A,Callback Scheduled
+LD-FY-00222,Menon Solutions Pvt Ltd,Pooja Das,Mumbai,Retail Distribution,Neha Kulkarni,Closed Lost,35000,2026-07-23,2026-07-29,Script A,Gatekeeper / Follow-up
+LD-FY-00223,Gupta Systems Pvt Ltd,Arjun Mehta,Bengaluru,EdTech,Aman Roy,Closed Won,85000,2026-04-30,2026-05-06,Script A,Budget Freeze
+LD-FY-00224,Menon Technologies Pvt Ltd,Siddharth Das,Mumbai,Logistics,Zoya Naushad,Closed Won,85000,2025-07-01,2025-07-06,Script A,Callback Scheduled
+LD-FY-00225,Bose Ventures Pvt Ltd,Meera Mehta,Hyderabad,EdTech,Saurabh Sen,Contacted,25000,2026-02-27,2026-03-05,Script A,Gatekeeper / Follow-up
+LD-FY-00226,Patel Commerce Pvt Ltd,Tanvi Iyer,Delhi NCR,SaaS,Aman Roy,Contacted,25000,2026-08-08,2026-08-10,Script A,Interested - Demo Booked
+LD-FY-00227,Kapoor Enterprises Pvt Ltd,Ananya Kapoor,Bengaluru,SaaS,Saurabh Sen,Discovery,35000,2026-10-16,2026-10-21,Script A,Callback Scheduled
+LD-FY-00228,Sen Enterprises Pvt Ltd,Ritika Sen,Pune,SaaS,Neha Kulkarni,Contacted,120000,2026-11-07,2026-11-12,Script A,Requested Proposal
+LD-FY-00229,Mehta Enterprises Pvt Ltd,Ritika Bose,Pune,SaaS,Zoya Naushad,New,85000,2026-03-11,2026-03-17,Script A,Callback Scheduled
+LD-FY-00230,Banerjee Ventures Pvt Ltd,Pooja Iyer,Mumbai,EdTech,Saurabh Sen,Negotiation,45000,2026-01-25,2026-01-27,Script A,Requested Proposal
+LD-FY-00231,Joshi Commerce Pvt Ltd,Meera Kapoor,Kolkata,Retail Distribution,Neha Kulkarni,Closed Lost,85000,2026-04-08,2026-04-15,Script A,Requested Proposal
+LD-FY-00232,Patel Ventures Pvt Ltd,Meera Mehta,Pune,Logistics,Aman Roy,Contacted,35000,2026-05-03,2026-05-06,Script A,Budget Freeze
+LD-FY-00233,Gupta Solutions Pvt Ltd,Siddharth Das,Mumbai,SaaS,Saurabh Sen,Closed Lost,35000,2025-06-16,2025-06-18,Script A,Budget Freeze
+LD-FY-00234,Gupta Enterprises Pvt Ltd,Karan Sen,Hyderabad,EdTech,Aman Roy,New,18000,2026-02-26,2026-03-02,Script A,Interested - Demo Booked
+LD-FY-00235,Joshi Solutions Pvt Ltd,Pooja Mehta,Mumbai,Logistics,Saurabh Sen,Contacted,120000,2026-02-14,2026-02-19,Script A,Requested Proposal
+LD-FY-00236,Banerjee Retail Pvt Ltd,Ritika Iyer,Bengaluru,E-Commerce,Aman Roy,Discovery,25000,2026-09-17,2026-09-23,Script A,Gatekeeper / Follow-up
+LD-FY-00237,Banerjee Ventures Pvt Ltd,Vikram Gupta,Bengaluru,SaaS,Aman Roy,Discovery,60000,2025-05-05,2025-05-11,Script A,Callback Scheduled
+LD-FY-00238,Bose Solutions Pvt Ltd,Ananya Gupta,Pune,SaaS,Aman Roy,Contacted,120000,2025-04-04,2025-04-11,Script A,Gatekeeper / Follow-up
+LD-FY-00239,Sharma Ventures Pvt Ltd,Ritika Sharma,Mumbai,Logistics,Saurabh Sen,Negotiation,35000,2026-02-13,2026-02-19,Script A,Callback Scheduled
+LD-FY-00240,Joshi Ventures Pvt Ltd,Meera Gupta,Hyderabad,Logistics,Aman Roy,Closed Lost,85000,2026-10-31,2026-11-04,Script A,Not Interested
+LD-FY-00241,Kapoor Systems Pvt Ltd,Pooja Sen,Hyderabad,SaaS,Saurabh Sen,Contacted,25000,2025-10-16,2025-10-23,Script A,Interested - Demo Booked
+LD-FY-00242,Joshi Technologies Pvt Ltd,Pooja Sharma,Mumbai,Healthcare,Saurabh Sen,Discovery,18000,2025-08-25,2025-08-30,Script A,Callback Scheduled
+LD-FY-00243,Banerjee Systems Pvt Ltd,Nikhil Joshi,Hyderabad,Healthcare,Saurabh Sen,Negotiation,18000,2026-10-20,2026-10-23,Script A,Requested Proposal
+LD-FY-00244,Sharma Technologies Pvt Ltd,Divya Menon,Hyderabad,SaaS,Saurabh Sen,Discovery,18000,2025-10-07,2025-10-11,Script A,Budget Freeze
+LD-FY-00245,Banerjee Commerce Pvt Ltd,Ritika Sen,Pune,Healthcare,Aman Roy,Discovery,45000,2026-08-26,2026-08-28,Script A,Gatekeeper / Follow-up
+LD-FY-00246,Bose Retail Pvt Ltd,Karan Iyer,Mumbai,SaaS,Saurabh Sen,New,85000,2026-01-10,2026-01-14,Script A,Not Interested
+LD-FY-00247,Sen Enterprises Pvt Ltd,Ritika Mehta,Kolkata,Healthcare,Aman Roy,Pitch Sent,45000,2025-05-17,2025-05-21,Script A,Interested - Demo Booked
+LD-FY-00248,Iyer Retail Pvt Ltd,Siddharth Sharma,Kolkata,Healthcare,Neha Kulkarni,New,45000,2025-07-14,2025-07-18,Script A,Gatekeeper / Follow-up
+LD-FY-00249,Das Ventures Pvt Ltd,Nikhil Kapoor,Hyderabad,Retail Distribution,Zoya Naushad,Contacted,60000,2026-05-22,2026-05-24,Script A,Not Interested
+LD-FY-00250,Banerjee Ventures Pvt Ltd,Rahul Gupta,Bengaluru,EdTech,Zoya Naushad,Contacted,45000,2025-10-17,2025-10-23,Script A,Gatekeeper / Follow-up
+LD-FY-00251,Sen Systems Pvt Ltd,Ritika Mehta,Delhi NCR,E-Commerce,Zoya Naushad,Discovery,45000,2026-07-04,2026-07-08,Script A,Not Interested
+LD-FY-00252,Patel Commerce Pvt Ltd,Karan Iyer,Pune,SaaS,Saurabh Sen,Discovery,45000,2025-12-31,2026-01-05,Script A,Not Interested
+LD-FY-00253,Gupta Systems Pvt Ltd,Pooja Banerjee,Kolkata,SaaS,Neha Kulkarni,Contacted,25000,2026-07-10,2026-07-17,Script A,Requested Proposal
+LD-FY-00254,Patel Ventures Pvt Ltd,Tanvi Gupta,Bengaluru,Healthcare,Aman Roy,Contacted,45000,2026-06-03,2026-06-10,Script A,Callback Scheduled
+LD-FY-00255,Iyer Commerce Pvt Ltd,Vikram Mehta,Hyderabad,SaaS,Aman Roy,Discovery,85000,2026-03-04,2026-03-08,Script A,Requested Proposal
+LD-FY-00256,Das Enterprises Pvt Ltd,Nikhil Bose,Bengaluru,E-Commerce,Neha Kulkarni,Contacted,35000,2026-06-07,2026-06-14,Script A,Gatekeeper / Follow-up
+LD-FY-00257,Mehta Systems Pvt Ltd,Meera Menon,Pune,SaaS,Zoya Naushad,New,35000,2025-11-27,2025-11-30,Script A,Callback Scheduled
+LD-FY-00258,Sen Enterprises Pvt Ltd,Divya Mehta,Delhi NCR,Retail Distribution,Saurabh Sen,Contacted,18000,2026-04-17,2026-04-20,Script A,Gatekeeper / Follow-up
+LD-FY-00259,Menon Enterprises Pvt Ltd,Vikram Banerjee,Delhi NCR,SaaS,Saurabh Sen,Pitch Sent,120000,2025-10-23,2025-10-30,Script A,Gatekeeper / Follow-up
+LD-FY-00260,Sharma Systems Pvt Ltd,Siddharth Das,Mumbai,Retail Distribution,Saurabh Sen,Contacted,35000,2025-09-10,2025-09-14,Script A,Interested - Demo Booked
+LD-FY-00261,Das Enterprises Pvt Ltd,Pooja Kapoor,Kolkata,SaaS,Zoya Naushad,New,85000,2026-05-31,2026-06-02,Script A,Requested Proposal
+LD-FY-00262,Patel Logistics Pvt Ltd,Siddharth Das,Hyderabad,Healthcare,Saurabh Sen,Contacted,45000,2026-07-18,2026-07-21,Script A,Not Interested
+LD-FY-00263,Das Systems Pvt Ltd,Karan Gupta,Mumbai,EdTech,Zoya Naushad,New,60000,2026-08-09,2026-08-12,Script A,Not Interested
+LD-FY-00264,Joshi Enterprises Pvt Ltd,Arjun Gupta,Delhi NCR,EdTech,Saurabh Sen,Closed Lost,35000,2025-11-02,2025-11-09,Script A,Not Interested
+LD-FY-00265,Patel Retail Pvt Ltd,Siddharth Iyer,Kolkata,E-Commerce,Neha Kulkarni,Pitch Sent,45000,2026-04-02,2026-04-09,Script A,Interested - Demo Booked
+LD-FY-00266,Menon Enterprises Pvt Ltd,Nikhil Banerjee,Pune,SaaS,Saurabh Sen,Discovery,120000,2026-10-14,2026-10-16,Script A,Not Interested
+LD-FY-00267,Sharma Ventures Pvt Ltd,Arjun Iyer,Delhi NCR,Logistics,Neha Kulkarni,Negotiation,18000,2025-11-08,2025-11-14,Script A,Requested Proposal
+LD-FY-00268,Sharma Retail Pvt Ltd,Meera Gupta,Bengaluru,EdTech,Saurabh Sen,Discovery,35000,2026-06-08,2026-06-10,Script A,Requested Proposal
+LD-FY-00269,Sharma Systems Pvt Ltd,Tanvi Gupta,Pune,Healthcare,Saurabh Sen,Discovery,120000,2025-05-18,2025-05-22,Script A,Interested - Demo Booked
+LD-FY-00270,Banerjee Technologies Pvt Ltd,Pooja Sharma,Pune,Retail Distribution,Saurabh Sen,Closed Lost,85000,2025-05-16,2025-05-20,Script A,Not Interested
+LD-FY-00271,Mehta Logistics Pvt Ltd,Siddharth Joshi,Mumbai,EdTech,Aman Roy,Pitch Sent,18000,2025-08-16,2025-08-21,Script A,Budget Freeze
+LD-FY-00272,Das Solutions Pvt Ltd,Pooja Menon,Mumbai,Retail Distribution,Neha Kulkarni,Discovery,60000,2026-08-31,2026-09-07,Script A,Budget Freeze
+LD-FY-00273,Kapoor Enterprises Pvt Ltd,Tanvi Sharma,Hyderabad,Logistics,Zoya Naushad,New,85000,2025-08-09,2025-08-12,Script A,Callback Scheduled
+LD-FY-00274,Bose Ventures Pvt Ltd,Meera Gupta,Mumbai,SaaS,Neha Kulkarni,Negotiation,25000,2026-06-23,2026-06-28,Script A,Not Interested
+LD-FY-00275,Mehta Commerce Pvt Ltd,Siddharth Mehta,Pune,Logistics,Saurabh Sen,Contacted,60000,2026-05-21,2026-05-27,Script A,Interested - Demo Booked
+LD-FY-00276,Banerjee Logistics Pvt Ltd,Siddharth Mehta,Kolkata,SaaS,Neha Kulkarni,Discovery,120000,2025-04-17,2025-04-21,Script A,Requested Proposal
+LD-FY-00277,Iyer Commerce Pvt Ltd,Rahul Das,Mumbai,E-Commerce,Aman Roy,New,120000,2026-04-11,2026-04-14,Script A,Budget Freeze
+LD-FY-00278,Gupta Commerce Pvt Ltd,Nikhil Banerjee,Pune,EdTech,Saurabh Sen,Contacted,60000,2026-07-09,2026-07-13,Script A,Interested - Demo Booked
+LD-FY-00279,Sen Systems Pvt Ltd,Arjun Menon,Bengaluru,SaaS,Zoya Naushad,New,60000,2025-07-12,2025-07-14,Script A,Budget Freeze
+LD-FY-00280,Bose Solutions Pvt Ltd,Karan Sharma,Delhi NCR,E-Commerce,Aman Roy,Closed Won,25000,2025-12-31,2026-01-05,Script A,Gatekeeper / Follow-up
+LD-FY-00281,Patel Retail Pvt Ltd,Rahul Banerjee,Bengaluru,E-Commerce,Neha Kulkarni,Closed Lost,35000,2026-08-14,2026-08-21,Script A,Requested Proposal
+LD-FY-00282,Bose Systems Pvt Ltd,Karan Mehta,Mumbai,SaaS,Aman Roy,New,45000,2026-09-24,2026-09-30,Script A,Gatekeeper / Follow-up
+LD-FY-00283,Sen Solutions Pvt Ltd,Meera Kapoor,Kolkata,Retail Distribution,Saurabh Sen,Closed Lost,45000,2025-06-24,2025-06-27,Script A,Gatekeeper / Follow-up
+LD-FY-00284,Mehta Retail Pvt Ltd,Arjun Joshi,Hyderabad,SaaS,Aman Roy,Closed Lost,60000,2026-02-28,2026-03-04,Script A,Requested Proposal
+LD-FY-00285,Sharma Solutions Pvt Ltd,Pooja Joshi,Mumbai,Healthcare,Saurabh Sen,Contacted,18000,2025-05-19,2025-05-21,Script A,Requested Proposal
+LD-FY-00286,Patel Ventures Pvt Ltd,Tanvi Kapoor,Hyderabad,Retail Distribution,Zoya Naushad,New,18000,2025-12-13,2025-12-19,Script A,Callback Scheduled
+LD-FY-00287,Banerjee Logistics Pvt Ltd,Nikhil Kapoor,Mumbai,Retail Distribution,Aman Roy,New,85000,2025-05-16,2025-05-19,Script A,Requested Proposal
+LD-FY-00288,Das Systems Pvt Ltd,Karan Banerjee,Bengaluru,EdTech,Neha Kulkarni,Closed Won,18000,2025-10-10,2025-10-13,Script A,Interested - Demo Booked
+LD-FY-00289,Sen Retail Pvt Ltd,Divya Iyer,Kolkata,Logistics,Aman Roy,Contacted,18000,2025-10-07,2025-10-11,Script A,Requested Proposal
+LD-FY-00290,Sharma Commerce Pvt Ltd,Tanvi Das,Pune,SaaS,Neha Kulkarni,New,45000,2025-09-04,2025-09-06,Script A,Budget Freeze
+LD-FY-00291,Gupta Logistics Pvt Ltd,Meera Gupta,Mumbai,Logistics,Aman Roy,New,18000,2026-02-27,2026-03-02,Script A,Budget Freeze
+LD-FY-00292,Mehta Systems Pvt Ltd,Meera Patel,Pune,Retail Distribution,Neha Kulkarni,Pitch Sent,35000,2026-09-04,2026-09-09,Script A,Interested - Demo Booked
+LD-FY-00293,Mehta Ventures Pvt Ltd,Karan Das,Kolkata,E-Commerce,Aman Roy,Closed Won,85000,2025-10-05,2025-10-07,Script A,Interested - Demo Booked
+LD-FY-00294,Banerjee Systems Pvt Ltd,Karan Menon,Pune,Retail Distribution,Neha Kulkarni,Contacted,85000,2025-12-28,2026-01-01,Script A,Interested - Demo Booked
+LD-FY-00295,Gupta Ventures Pvt Ltd,Pooja Sen,Kolkata,EdTech,Aman Roy,Contacted,85000,2026-09-16,2026-09-19,Script A,Not Interested
+LD-FY-00296,Iyer Technologies Pvt Ltd,Nikhil Gupta,Hyderabad,E-Commerce,Zoya Naushad,New,45000,2026-02-10,2026-02-16,Script A,Interested - Demo Booked
+LD-FY-00297,Mehta Enterprises Pvt Ltd,Pooja Menon,Hyderabad,SaaS,Zoya Naushad,Negotiation,120000,2025-12-25,2025-12-31,Script A,Callback Scheduled
+LD-FY-00298,Sen Enterprises Pvt Ltd,Tanvi Banerjee,Kolkata,Logistics,Aman Roy,Closed Lost,35000,2026-11-26,2026-11-28,Script A,Budget Freeze
+LD-FY-00299,Sen Systems Pvt Ltd,Divya Mehta,Kolkata,E-Commerce,Aman Roy,Contacted,85000,2026-11-21,2026-11-26,Script A,Callback Scheduled
+LD-FY-00300,Patel Enterprises Pvt Ltd,Siddharth Sen,Delhi NCR,Healthcare,Neha Kulkarni,New,18000,2025-10-24,2025-10-28,Script A,Callback Scheduled
+LD-FY-00301,Kapoor Enterprises Pvt Ltd,Divya Das,Bengaluru,Healthcare,Neha Kulkarni,Contacted,45000,2026-07-09,2026-07-11,Script A,Requested Proposal
+LD-FY-00302,Joshi Solutions Pvt Ltd,Arjun Mehta,Delhi NCR,Logistics,Aman Roy,Discovery,18000,2025-07-08,2025-07-10,Script A,Gatekeeper / Follow-up
+LD-FY-00303,Sen Solutions Pvt Ltd,Tanvi Joshi,Delhi NCR,EdTech,Zoya Naushad,Pitch Sent,18000,2025-07-26,2025-07-30,Script A,Interested - Demo Booked
+LD-FY-00304,Das Retail Pvt Ltd,Pooja Mehta,Hyderabad,Logistics,Neha Kulkarni,New,60000,2026-07-24,2026-07-27,Script A,Interested - Demo Booked
+LD-FY-00305,Iyer Ventures Pvt Ltd,Siddharth Gupta,Bengaluru,E-Commerce,Aman Roy,New,60000,2025-12-08,2025-12-15,Script A,Interested - Demo Booked
+LD-FY-00306,Sen Retail Pvt Ltd,Karan Iyer,Kolkata,EdTech,Saurabh Sen,Discovery,60000,2025-12-31,2026-01-02,Script A,Callback Scheduled
+LD-FY-00307,Joshi Technologies Pvt Ltd,Karan Sen,Kolkata,SaaS,Aman Roy,Negotiation,120000,2026-04-25,2026-04-30,Script A,Callback Scheduled
+LD-FY-00308,Gupta Logistics Pvt Ltd,Nikhil Sharma,Delhi NCR,EdTech,Neha Kulkarni,Pitch Sent,85000,2026-06-01,2026-06-08,Script A,Interested - Demo Booked
+LD-FY-00309,Das Enterprises Pvt Ltd,Karan Iyer,Kolkata,Healthcare,Saurabh Sen,New,25000,2025-12-06,2025-12-09,Script A,Budget Freeze
+LD-FY-00310,Sharma Commerce Pvt Ltd,Ananya Sharma,Pune,SaaS,Zoya Naushad,New,25000,2025-05-18,2025-05-24,Script A,Callback Scheduled
+LD-FY-00311,Sharma Enterprises Pvt Ltd,Divya Bose,Delhi NCR,Logistics,Zoya Naushad,Discovery,45000,2026-03-04,2026-03-07,Script A,Gatekeeper / Follow-up
+LD-FY-00312,Das Technologies Pvt Ltd,Divya Iyer,Mumbai,Retail Distribution,Aman Roy,Contacted,60000,2026-01-07,2026-01-09,Script A,Interested - Demo Booked
+LD-FY-00313,Sharma Logistics Pvt Ltd,Vikram Banerjee,Mumbai,Retail Distribution,Zoya Naushad,Contacted,45000,2025-06-17,2025-06-19,Script A,Callback Scheduled
+LD-FY-00314,Mehta Retail Pvt Ltd,Siddharth Menon,Delhi NCR,Retail Distribution,Zoya Naushad,Pitch Sent,25000,2025-04-28,2025-05-04,Script A,Gatekeeper / Follow-up
+LD-FY-00315,Bose Enterprises Pvt Ltd,Ananya Iyer,Pune,Logistics,Saurabh Sen,Pitch Sent,25000,2026-06-16,2026-06-19,Script A,Interested - Demo Booked
+LD-FY-00316,Bose Solutions Pvt Ltd,Ananya Mehta,Delhi NCR,Healthcare,Saurabh Sen,Pitch Sent,120000,2026-06-13,2026-06-20,Script A,Callback Scheduled
+LD-FY-00317,Sen Ventures Pvt Ltd,Tanvi Kapoor,Hyderabad,Healthcare,Zoya Naushad,Closed Lost,25000,2026-05-23,2026-05-27,Script A,Requested Proposal
+LD-FY-00318,Joshi Logistics Pvt Ltd,Divya Joshi,Delhi NCR,Logistics,Aman Roy,Contacted,25000,2026-05-07,2026-05-11,Script A,Gatekeeper / Follow-up
+LD-FY-00319,Patel Ventures Pvt Ltd,Rahul Banerjee,Delhi NCR,Logistics,Neha Kulkarni,Closed Won,45000,2025-11-07,2025-11-11,Script A,Interested - Demo Booked
+LD-FY-00320,Joshi Technologies Pvt Ltd,Vikram Gupta,Bengaluru,SaaS,Saurabh Sen,New,25000,2026-05-31,2026-06-07,Script A,Budget Freeze
+LD-FY-00321,Banerjee Logistics Pvt Ltd,Nikhil Mehta,Mumbai,Retail Distribution,Saurabh Sen,Discovery,18000,2025-11-28,2025-11-30,Script A,Interested - Demo Booked
+LD-FY-00322,Iyer Retail Pvt Ltd,Vikram Gupta,Delhi NCR,EdTech,Neha Kulkarni,Discovery,35000,2025-07-31,2025-08-06,Script A,Budget Freeze
+LD-FY-00323,Kapoor Retail Pvt Ltd,Rahul Sharma,Pune,EdTech,Aman Roy,Contacted,85000,2025-10-10,2025-10-16,Script A,Requested Proposal
+LD-FY-00324,Kapoor Logistics Pvt Ltd,Divya Bose,Kolkata,Retail Distribution,Zoya Naushad,Discovery,45000,2025-07-16,2025-07-18,Script A,Not Interested
+LD-FY-00325,Sen Retail Pvt Ltd,Pooja Das,Delhi NCR,SaaS,Zoya Naushad,New,35000,2026-03-24,2026-03-27,Script A,Callback Scheduled
+LD-FY-00326,Banerjee Logistics Pvt Ltd,Meera Bose,Hyderabad,Retail Distribution,Neha Kulkarni,Pitch Sent,85000,2026-01-13,2026-01-16,Script A,Not Interested
+LD-FY-00327,Patel Ventures Pvt Ltd,Vikram Joshi,Kolkata,Logistics,Neha Kulkarni,Closed Lost,35000,2026-06-04,2026-06-07,Script A,Not Interested
+LD-FY-00328,Gupta Ventures Pvt Ltd,Rahul Patel,Bengaluru,Retail Distribution,Saurabh Sen,New,18000,2025-12-30,2026-01-06,Script A,Gatekeeper / Follow-up
+LD-FY-00329,Joshi Retail Pvt Ltd,Ananya Menon,Mumbai,Retail Distribution,Neha Kulkarni,Pitch Sent,120000,2026-11-08,2026-11-13,Script A,Interested - Demo Booked
+LD-FY-00330,Das Systems Pvt Ltd,Ritika Sharma,Pune,SaaS,Saurabh Sen,Closed Lost,120000,2025-12-03,2025-12-10,Script A,Not Interested
+LD-FY-00331,Patel Technologies Pvt Ltd,Karan Banerjee,Kolkata,E-Commerce,Saurabh Sen,Closed Lost,35000,2026-07-11,2026-07-18,Script A,Interested - Demo Booked
+LD-FY-00332,Das Technologies Pvt Ltd,Nikhil Sharma,Mumbai,SaaS,Saurabh Sen,Contacted,120000,2026-11-01,2026-11-06,Script A,Budget Freeze
+LD-FY-00333,Menon Systems Pvt Ltd,Nikhil Menon,Kolkata,Healthcare,Neha Kulkarni,New,18000,2026-10-17,2026-10-24,Script A,Not Interested
+LD-FY-00334,Das Systems Pvt Ltd,Meera Sen,Mumbai,EdTech,Zoya Naushad,Pitch Sent,18000,2025-04-14,2025-04-18,Script A,Gatekeeper / Follow-up
+LD-FY-00335,Sharma Systems Pvt Ltd,Vikram Banerjee,Hyderabad,EdTech,Aman Roy,Contacted,35000,2025-09-07,2025-09-13,Script A,Interested - Demo Booked
+LD-FY-00336,Sen Solutions Pvt Ltd,Vikram Sen,Mumbai,Logistics,Saurabh Sen,Pitch Sent,18000,2026-02-27,2026-03-04,Script A,Gatekeeper / Follow-up
+LD-FY-00337,Mehta Logistics Pvt Ltd,Vikram Patel,Kolkata,EdTech,Neha Kulkarni,Negotiation,35000,2026-07-09,2026-07-15,Script A,Requested Proposal
+LD-FY-00338,Banerjee Systems Pvt Ltd,Vikram Sharma,Mumbai,Logistics,Zoya Naushad,New,85000,2025-11-19,2025-11-21,Script A,Requested Proposal
+LD-FY-00339,Mehta Systems Pvt Ltd,Pooja Joshi,Mumbai,Logistics,Aman Roy,Contacted,120000,2026-01-14,2026-01-16,Script A,Interested - Demo Booked
+LD-FY-00340,Iyer Retail Pvt Ltd,Nikhil Sen,Pune,Retail Distribution,Zoya Naushad,Discovery,18000,2026-01-03,2026-01-08,Script A,Budget Freeze
+LD-FY-00341,Mehta Retail Pvt Ltd,Ananya Mehta,Pune,EdTech,Saurabh Sen,Closed Lost,85000,2026-03-14,2026-03-19,Script A,Budget Freeze
+LD-FY-00342,Gupta Enterprises Pvt Ltd,Rahul Patel,Delhi NCR,Healthcare,Zoya Naushad,New,60000,2025-12-22,2025-12-24,Script A,Budget Freeze
+LD-FY-00343,Patel Enterprises Pvt Ltd,Meera Joshi,Mumbai,EdTech,Saurabh Sen,Closed Lost,60000,2026-06-10,2026-06-16,Script A,Budget Freeze
+LD-FY-00344,Banerjee Solutions Pvt Ltd,Ritika Sen,Pune,E-Commerce,Saurabh Sen,Discovery,60000,2026-07-22,2026-07-26,Script A,Callback Scheduled
+LD-FY-00345,Mehta Solutions Pvt Ltd,Arjun Banerjee,Pune,EdTech,Saurabh Sen,Contacted,35000,2026-04-01,2026-04-05,Script A,Not Interested
+LD-FY-00346,Iyer Logistics Pvt Ltd,Meera Gupta,Mumbai,EdTech,Zoya Naushad,Contacted,25000,2026-03-20,2026-03-25,Script A,Requested Proposal
+LD-FY-00347,Das Ventures Pvt Ltd,Ritika Menon,Bengaluru,Logistics,Saurabh Sen,Discovery,45000,2025-07-27,2025-07-30,Script A,Budget Freeze
+LD-FY-00348,Gupta Logistics Pvt Ltd,Arjun Iyer,Kolkata,Logistics,Saurabh Sen,Pitch Sent,85000,2025-06-01,2025-06-08,Script A,Interested - Demo Booked
+LD-FY-00349,Joshi Retail Pvt Ltd,Vikram Mehta,Pune,Retail Distribution,Zoya Naushad,Contacted,25000,2026-04-08,2026-04-13,Script A,Requested Proposal
+LD-FY-00350,Das Solutions Pvt Ltd,Karan Gupta,Kolkata,EdTech,Zoya Naushad,Contacted,25000,2026-08-26,2026-08-29,Script A,Budget Freeze
+LD-FY-00351,Kapoor Commerce Pvt Ltd,Meera Gupta,Mumbai,SaaS,Aman Roy,New,60000,2025-08-28,2025-09-02,Script A,Not Interested
+LD-FY-00352,Banerjee Logistics Pvt Ltd,Nikhil Joshi,Bengaluru,Retail Distribution,Saurabh Sen,Discovery,35000,2026-09-26,2026-10-01,Script A,Requested Proposal
+LD-FY-00353,Banerjee Commerce Pvt Ltd,Arjun Sharma,Kolkata,EdTech,Zoya Naushad,Contacted,60000,2026-08-15,2026-08-19,Script A,Budget Freeze
+LD-FY-00354,Sharma Solutions Pvt Ltd,Pooja Bose,Bengaluru,SaaS,Zoya Naushad,Negotiation,18000,2025-09-26,2025-10-02,Script A,Requested Proposal
+LD-FY-00355,Mehta Commerce Pvt Ltd,Arjun Gupta,Mumbai,Retail Distribution,Saurabh Sen,Contacted,120000,2025-05-20,2025-05-27,Script A,Interested - Demo Booked
+LD-FY-00356,Gupta Logistics Pvt Ltd,Nikhil Patel,Pune,Retail Distribution,Neha Kulkarni,New,18000,2026-10-15,2026-10-18,Script A,Not Interested
+LD-FY-00357,Bose Enterprises Pvt Ltd,Nikhil Kapoor,Mumbai,Logistics,Zoya Naushad,Contacted,60000,2025-11-07,2025-11-09,Script A,Gatekeeper / Follow-up
+LD-FY-00358,Joshi Technologies Pvt Ltd,Ananya Gupta,Mumbai,Healthcare,Aman Roy,Closed Lost,18000,2025-09-20,2025-09-26,Script A,Requested Proposal
+LD-FY-00359,Mehta Retail Pvt Ltd,Pooja Joshi,Bengaluru,Healthcare,Zoya Naushad,New,18000,2026-08-07,2026-08-13,Script A,Interested - Demo Booked
+LD-FY-00360,Das Commerce Pvt Ltd,Tanvi Joshi,Mumbai,E-Commerce,Aman Roy,Contacted,85000,2026-01-08,2026-01-12,Script A,Requested Proposal
+LD-FY-00361,Gupta Retail Pvt Ltd,Ananya Banerjee,Kolkata,Healthcare,Aman Roy,New,120000,2026-08-15,2026-08-21,Script A,Gatekeeper / Follow-up
+LD-FY-00362,Kapoor Systems Pvt Ltd,Rahul Iyer,Mumbai,Logistics,Saurabh Sen,Negotiation,18000,2025-07-11,2025-07-15,Script A,Budget Freeze
+LD-FY-00363,Menon Solutions Pvt Ltd,Nikhil Joshi,Hyderabad,Retail Distribution,Aman Roy,New,25000,2025-09-01,2025-09-08,Script A,Requested Proposal
+LD-FY-00364,Banerjee Enterprises Pvt Ltd,Ananya Patel,Bengaluru,Retail Distribution,Neha Kulkarni,Contacted,35000,2026-02-27,2026-03-01,Script A,Requested Proposal
+LD-FY-00365,Sharma Technologies Pvt Ltd,Meera Kapoor,Hyderabad,Logistics,Zoya Naushad,Closed Lost,25000,2025-04-08,2025-04-10,Script A,Not Interested
+LD-FY-00366,Iyer Technologies Pvt Ltd,Siddharth Banerjee,Delhi NCR,Logistics,Aman Roy,Contacted,120000,2025-07-04,2025-07-08,Script A,Budget Freeze
+LD-FY-00367,Bose Retail Pvt Ltd,Ritika Joshi,Bengaluru,Healthcare,Saurabh Sen,Closed Lost,35000,2025-09-13,2025-09-19,Script A,Not Interested
+LD-FY-00368,Sharma Solutions Pvt Ltd,Meera Kapoor,Bengaluru,EdTech,Neha Kulkarni,New,60000,2025-10-01,2025-10-07,Script A,Not Interested
+LD-FY-00369,Sen Commerce Pvt Ltd,Nikhil Bose,Hyderabad,Logistics,Aman Roy,Closed Won,25000,2025-04-19,2025-04-23,Script A,Not Interested
+LD-FY-00370,Sen Technologies Pvt Ltd,Ananya Gupta,Hyderabad,Logistics,Saurabh Sen,Contacted,60000,2025-04-13,2025-04-19,Script A,Interested - Demo Booked
+LD-FY-00371,Menon Enterprises Pvt Ltd,Ananya Iyer,Bengaluru,EdTech,Zoya Naushad,Discovery,60000,2025-12-07,2025-12-10,Script A,Callback Scheduled
+LD-FY-00372,Mehta Logistics Pvt Ltd,Vikram Iyer,Bengaluru,E-Commerce,Saurabh Sen,Contacted,45000,2025-06-12,2025-06-19,Script A,Callback Scheduled
+LD-FY-00373,Joshi Technologies Pvt Ltd,Karan Iyer,Pune,EdTech,Saurabh Sen,Contacted,120000,2026-05-08,2026-05-10,Script A,Interested - Demo Booked
+LD-FY-00374,Das Enterprises Pvt Ltd,Arjun Iyer,Delhi NCR,E-Commerce,Saurabh Sen,Closed Lost,35000,2025-06-20,2025-06-26,Script A,Callback Scheduled
+LD-FY-00375,Kapoor Logistics Pvt Ltd,Rahul Mehta,Kolkata,Healthcare,Zoya Naushad,Contacted,120000,2026-08-21,2026-08-24,Script A,Gatekeeper / Follow-up
+LD-FY-00376,Sharma Systems Pvt Ltd,Meera Sharma,Kolkata,SaaS,Zoya Naushad,Negotiation,25000,2025-05-24,2025-05-31,Script A,Requested Proposal
+LD-FY-00377,Mehta Systems Pvt Ltd,Meera Iyer,Mumbai,Logistics,Saurabh Sen,Discovery,18000,2026-03-27,2026-03-31,Script A,Not Interested
+LD-FY-00378,Mehta Logistics Pvt Ltd,Vikram Das,Pune,Healthcare,Neha Kulkarni,New,25000,2025-10-29,2025-11-01,Script A,Requested Proposal
+LD-FY-00379,Gupta Enterprises Pvt Ltd,Vikram Iyer,Bengaluru,Healthcare,Zoya Naushad,Discovery,35000,2026-04-25,2026-04-29,Script A,Interested - Demo Booked
+LD-FY-00380,Sen Logistics Pvt Ltd,Siddharth Sen,Kolkata,Logistics,Zoya Naushad,Discovery,25000,2025-07-06,2025-07-09,Script A,Requested Proposal
+LD-FY-00381,Kapoor Ventures Pvt Ltd,Arjun Mehta,Bengaluru,Healthcare,Aman Roy,Contacted,25000,2026-07-25,2026-07-31,Script A,Budget Freeze
+LD-FY-00382,Banerjee Logistics Pvt Ltd,Rahul Das,Pune,E-Commerce,Saurabh Sen,Contacted,120000,2026-05-08,2026-05-15,Script A,Gatekeeper / Follow-up
+LD-FY-00383,Banerjee Systems Pvt Ltd,Ritika Iyer,Delhi NCR,Retail Distribution,Neha Kulkarni,Discovery,18000,2025-09-10,2025-09-12,Script A,Budget Freeze
+LD-FY-00384,Patel Ventures Pvt Ltd,Ananya Das,Mumbai,Healthcare,Saurabh Sen,Contacted,85000,2025-08-11,2025-08-17,Script A,Gatekeeper / Follow-up
+LD-FY-00385,Joshi Commerce Pvt Ltd,Pooja Patel,Mumbai,EdTech,Zoya Naushad,Closed Lost,18000,2025-11-25,2025-11-29,Script A,Requested Proposal
+LD-FY-00386,Banerjee Technologies Pvt Ltd,Divya Bose,Hyderabad,EdTech,Saurabh Sen,Pitch Sent,25000,2026-03-24,2026-03-31,Script A,Callback Scheduled
+LD-FY-00387,Iyer Enterprises Pvt Ltd,Karan Iyer,Bengaluru,EdTech,Neha Kulkarni,Contacted,85000,2026-01-13,2026-01-16,Script A,Requested Proposal
+LD-FY-00388,Banerjee Solutions Pvt Ltd,Ritika Sen,Mumbai,E-Commerce,Saurabh Sen,Closed Lost,25000,2025-12-24,2025-12-30,Script A,Callback Scheduled
+LD-FY-00389,Das Retail Pvt Ltd,Arjun Das,Bengaluru,Healthcare,Aman Roy,New,45000,2025-08-05,2025-08-07,Script A,Interested - Demo Booked
+LD-FY-00390,Bose Solutions Pvt Ltd,Tanvi Iyer,Hyderabad,EdTech,Saurabh Sen,Pitch Sent,45000,2026-04-24,2026-04-26,Script A,Not Interested
+LD-FY-00391,Iyer Systems Pvt Ltd,Ananya Sharma,Delhi NCR,Retail Distribution,Aman Roy,Pitch Sent,35000,2025-10-20,2025-10-27,Script A,Callback Scheduled
+LD-FY-00392,Gupta Retail Pvt Ltd,Karan Iyer,Delhi NCR,SaaS,Zoya Naushad,Discovery,85000,2025-05-07,2025-05-13,Script A,Callback Scheduled
+LD-FY-00393,Iyer Commerce Pvt Ltd,Pooja Banerjee,Hyderabad,Retail Distribution,Neha Kulkarni,Discovery,45000,2025-07-10,2025-07-13,Script A,Requested Proposal
+LD-FY-00394,Kapoor Systems Pvt Ltd,Arjun Kapoor,Mumbai,EdTech,Neha Kulkarni,Negotiation,18000,2025-08-10,2025-08-16,Script A,Interested - Demo Booked
+LD-FY-00395,Menon Retail Pvt Ltd,Rahul Bose,Mumbai,Retail Distribution,Aman Roy,Negotiation,85000,2025-09-01,2025-09-05,Script A,Callback Scheduled
+LD-FY-00396,Iyer Systems Pvt Ltd,Vikram Patel,Pune,SaaS,Aman Roy,Contacted,35000,2026-04-18,2026-04-21,Script A,Requested Proposal
+LD-FY-00397,Patel Technologies Pvt Ltd,Meera Menon,Delhi NCR,Retail Distribution,Neha Kulkarni,Discovery,25000,2026-02-08,2026-02-15,Script A,Callback Scheduled
+LD-FY-00398,Gupta Systems Pvt Ltd,Ananya Menon,Pune,E-Commerce,Zoya Naushad,New,85000,2026-09-17,2026-09-24,Script A,Gatekeeper / Follow-up
+LD-FY-00399,Bose Commerce Pvt Ltd,Nikhil Das,Pune,Retail Distribution,Neha Kulkarni,Discovery,25000,2025-07-29,2025-07-31,Script A,Callback Scheduled
+LD-FY-00400,Patel Enterprises Pvt Ltd,Divya Bose,Mumbai,Logistics,Saurabh Sen,Closed Lost,25000,2025-10-13,2025-10-17,Script A,Interested - Demo Booked
+LD-FY-00401,Das Technologies Pvt Ltd,Ritika Das,Bengaluru,Healthcare,Zoya Naushad,Negotiation,25000,2025-12-18,2025-12-22,Script A,Not Interested
+LD-FY-00402,Bose Retail Pvt Ltd,Ananya Menon,Kolkata,Logistics,Aman Roy,Closed Won,35000,2025-10-21,2025-10-27,Script A,Not Interested
+LD-FY-00403,Joshi Retail Pvt Ltd,Rahul Patel,Bengaluru,Retail Distribution,Neha Kulkarni,Contacted,25000,2025-12-30,2026-01-06,Script A,Not Interested
+LD-FY-00404,Menon Commerce Pvt Ltd,Ritika Bose,Bengaluru,Retail Distribution,Zoya Naushad,Contacted,120000,2026-10-24,2026-10-27,Script A,Requested Proposal
+LD-FY-00405,Kapoor Retail Pvt Ltd,Tanvi Sen,Pune,Healthcare,Zoya Naushad,New,35000,2025-05-07,2025-05-14,Script A,Callback Scheduled
+LD-FY-00406,Das Ventures Pvt Ltd,Arjun Banerjee,Kolkata,SaaS,Saurabh Sen,New,45000,2026-01-26,2026-01-29,Script A,Not Interested
+LD-FY-00407,Sharma Commerce Pvt Ltd,Ritika Gupta,Kolkata,E-Commerce,Zoya Naushad,Closed Won,85000,2025-08-25,2025-09-01,Script A,Interested - Demo Booked
+LD-FY-00408,Joshi Commerce Pvt Ltd,Meera Sharma,Delhi NCR,EdTech,Aman Roy,Pitch Sent,35000,2026-10-10,2026-10-14,Script A,Budget Freeze
+LD-FY-00409,Sen Enterprises Pvt Ltd,Arjun Joshi,Delhi NCR,SaaS,Neha Kulkarni,Closed Lost,25000,2026-05-25,2026-05-27,Script A,Callback Scheduled
+LD-FY-00410,Sen Logistics Pvt Ltd,Tanvi Menon,Bengaluru,Healthcare,Neha Kulkarni,Pitch Sent,85000,2026-06-06,2026-06-09,Script A,Not Interested
+LD-FY-00411,Iyer Ventures Pvt Ltd,Ritika Menon,Pune,E-Commerce,Aman Roy,Contacted,35000,2025-06-26,2025-06-28,Script A,Interested - Demo Booked
+LD-FY-00412,Das Solutions Pvt Ltd,Ritika Mehta,Bengaluru,Logistics,Aman Roy,Closed Won,25000,2025-11-09,2025-11-14,Script A,Gatekeeper / Follow-up
+LD-FY-00413,Gupta Logistics Pvt Ltd,Arjun Bose,Hyderabad,Logistics,Saurabh Sen,Pitch Sent,45000,2025-05-26,2025-06-01,Script A,Requested Proposal
+LD-FY-00414,Bose Commerce Pvt Ltd,Ananya Sharma,Delhi NCR,E-Commerce,Aman Roy,Closed Won,60000,2026-08-24,2026-08-30,Script A,Callback Scheduled
+LD-FY-00415,Joshi Retail Pvt Ltd,Vikram Banerjee,Mumbai,EdTech,Aman Roy,New,120000,2025-06-28,2025-07-01,Script A,Callback Scheduled
+LD-FY-00416,Sen Commerce Pvt Ltd,Rahul Bose,Mumbai,Logistics,Saurabh Sen,Contacted,60000,2026-01-28,2026-01-31,Script A,Requested Proposal
+LD-FY-00417,Das Retail Pvt Ltd,Ananya Sharma,Delhi NCR,SaaS,Saurabh Sen,Contacted,120000,2026-01-21,2026-01-23,Script A,Callback Scheduled
+LD-FY-00418,Sen Solutions Pvt Ltd,Siddharth Iyer,Mumbai,Retail Distribution,Neha Kulkarni,Closed Lost,18000,2025-05-04,2025-05-10,Script A,Budget Freeze
+LD-FY-00419,Joshi Commerce Pvt Ltd,Vikram Mehta,Mumbai,E-Commerce,Neha Kulkarni,Discovery,120000,2025-07-03,2025-07-06,Script A,Interested - Demo Booked
+LD-FY-00420,Joshi Ventures Pvt Ltd,Arjun Mehta,Kolkata,Retail Distribution,Saurabh Sen,New,45000,2026-08-25,2026-09-01,Script A,Callback Scheduled
+LD-FY-00421,Banerjee Solutions Pvt Ltd,Meera Iyer,Mumbai,Logistics,Aman Roy,Discovery,85000,2025-12-22,2025-12-28,Script B,Budget Freeze
+LD-FY-00422,Patel Enterprises Pvt Ltd,Meera Patel,Kolkata,Retail Distribution,Aman Roy,Negotiation,60000,2026-10-08,2026-10-11,Script B,Gatekeeper / Follow-up
+LD-FY-00423,Iyer Retail Pvt Ltd,Rahul Sharma,Pune,Logistics,Neha Kulkarni,Pitch Sent,120000,2026-06-25,2026-06-28,Script B,Gatekeeper / Follow-up
+LD-FY-00424,Joshi Solutions Pvt Ltd,Siddharth Patel,Bengaluru,Logistics,Neha Kulkarni,Contacted,85000,2026-03-07,2026-03-11,Script B,Interested - Demo Booked
+LD-FY-00425,Sharma Ventures Pvt Ltd,Pooja Patel,Pune,Healthcare,Neha Kulkarni,Closed Won,120000,2025-06-01,2025-06-05,Script B,Requested Proposal
+LD-FY-00426,Joshi Commerce Pvt Ltd,Pooja Banerjee,Pune,Retail Distribution,Saurabh Sen,Discovery,85000,2026-03-22,2026-03-24,Script B,Callback Scheduled
+LD-FY-00427,Das Retail Pvt Ltd,Pooja Das,Pune,SaaS,Aman Roy,Negotiation,25000,2026-09-22,2026-09-26,Script B,Budget Freeze
+LD-FY-00428,Patel Ventures Pvt Ltd,Meera Joshi,Pune,Logistics,Saurabh Sen,Discovery,120000,2026-10-06,2026-10-09,Script B,Requested Proposal
+LD-FY-00429,Bose Commerce Pvt Ltd,Ritika Joshi,Mumbai,SaaS,Neha Kulkarni,Closed Won,25000,2025-10-11,2025-10-18,Script B,Interested - Demo Booked
+LD-FY-00430,Kapoor Ventures Pvt Ltd,Ananya Joshi,Bengaluru,EdTech,Saurabh Sen,Negotiation,45000,2025-05-18,2025-05-21,Script B,Budget Freeze
+LD-FY-00431,Das Commerce Pvt Ltd,Karan Sharma,Mumbai,Healthcare,Aman Roy,Negotiation,25000,2026-05-21,2026-05-25,Script B,Budget Freeze
+LD-FY-00432,Sharma Logistics Pvt Ltd,Tanvi Das,Pune,Retail Distribution,Saurabh Sen,Pitch Sent,120000,2025-08-15,2025-08-17,Script B,Interested - Demo Booked
+LD-FY-00433,Mehta Retail Pvt Ltd,Ananya Sen,Hyderabad,Retail Distribution,Aman Roy,Pitch Sent,35000,2025-09-06,2025-09-12,Script B,Interested - Demo Booked
+LD-FY-00434,Das Commerce Pvt Ltd,Karan Menon,Delhi NCR,Logistics,Zoya Naushad,Discovery,18000,2026-07-01,2026-07-05,Script B,Interested - Demo Booked
+LD-FY-00435,Menon Ventures Pvt Ltd,Ritika Gupta,Pune,EdTech,Zoya Naushad,Pitch Sent,85000,2026-08-05,2026-08-10,Script B,Budget Freeze
+LD-FY-00436,Mehta Systems Pvt Ltd,Nikhil Mehta,Bengaluru,E-Commerce,Neha Kulkarni,Pitch Sent,25000,2025-10-01,2025-10-06,Script B,Interested - Demo Booked
+LD-FY-00437,Mehta Technologies Pvt Ltd,Arjun Sharma,Delhi NCR,Logistics,Saurabh Sen,Discovery,18000,2026-07-23,2026-07-25,Script B,Interested - Demo Booked
+LD-FY-00438,Sen Logistics Pvt Ltd,Karan Kapoor,Mumbai,Logistics,Zoya Naushad,Closed Won,120000,2025-10-21,2025-10-24,Script B,Requested Proposal
+LD-FY-00439,Joshi Commerce Pvt Ltd,Siddharth Sen,Bengaluru,SaaS,Neha Kulkarni,Closed Won,120000,2025-10-14,2025-10-16,Script B,Gatekeeper / Follow-up
+LD-FY-00440,Sen Commerce Pvt Ltd,Vikram Sen,Pune,Retail Distribution,Saurabh Sen,New,25000,2026-07-27,2026-07-31,Script B,Not Interested
+LD-FY-00441,Kapoor Ventures Pvt Ltd,Pooja Kapoor,Bengaluru,E-Commerce,Aman Roy,Discovery,18000,2025-10-28,2025-11-03,Script B,Not Interested
+LD-FY-00442,Patel Solutions Pvt Ltd,Meera Bose,Mumbai,Healthcare,Saurabh Sen,Discovery,35000,2026-01-03,2026-01-05,Script B,Gatekeeper / Follow-up
+LD-FY-00443,Menon Ventures Pvt Ltd,Vikram Banerjee,Delhi NCR,Healthcare,Zoya Naushad,Pitch Sent,35000,2026-08-23,2026-08-25,Script B,Gatekeeper / Follow-up
+LD-FY-00444,Patel Enterprises Pvt Ltd,Meera Menon,Pune,EdTech,Saurabh Sen,Contacted,45000,2025-05-17,2025-05-19,Script B,Budget Freeze
+LD-FY-00445,Kapoor Ventures Pvt Ltd,Karan Joshi,Mumbai,E-Commerce,Saurabh Sen,New,35000,2025-07-29,2025-08-02,Script B,Gatekeeper / Follow-up
+LD-FY-00446,Kapoor Systems Pvt Ltd,Karan Kapoor,Hyderabad,Healthcare,Saurabh Sen,Negotiation,35000,2026-01-23,2026-01-26,Script B,Callback Scheduled
+LD-FY-00447,Bose Commerce Pvt Ltd,Arjun Joshi,Pune,SaaS,Zoya Naushad,Discovery,35000,2026-10-20,2026-10-25,Script B,Gatekeeper / Follow-up
+LD-FY-00448,Kapoor Systems Pvt Ltd,Pooja Das,Pune,EdTech,Saurabh Sen,New,25000,2026-05-28,2026-06-04,Script B,Callback Scheduled
+LD-FY-00449,Joshi Logistics Pvt Ltd,Ritika Das,Hyderabad,EdTech,Neha Kulkarni,Contacted,25000,2026-06-19,2026-06-24,Script B,Interested - Demo Booked
+LD-FY-00450,Iyer Retail Pvt Ltd,Pooja Das,Bengaluru,SaaS,Saurabh Sen,Pitch Sent,85000,2025-08-24,2025-08-26,Script B,Callback Scheduled
+LD-FY-00451,Mehta Solutions Pvt Ltd,Ritika Joshi,Kolkata,Logistics,Aman Roy,Discovery,35000,2026-03-04,2026-03-06,Script B,Callback Scheduled
+LD-FY-00452,Patel Technologies Pvt Ltd,Rahul Kapoor,Hyderabad,E-Commerce,Aman Roy,New,35000,2025-04-17,2025-04-23,Script B,Interested - Demo Booked
+LD-FY-00453,Sen Logistics Pvt Ltd,Tanvi Sharma,Pune,SaaS,Zoya Naushad,New,60000,2025-12-10,2025-12-17,Script B,Not Interested
+LD-FY-00454,Patel Enterprises Pvt Ltd,Siddharth Mehta,Delhi NCR,SaaS,Neha Kulkarni,Contacted,120000,2025-07-09,2025-07-13,Script B,Requested Proposal
+LD-FY-00455,Banerjee Technologies Pvt Ltd,Meera Menon,Pune,Logistics,Zoya Naushad,Pitch Sent,45000,2025-06-01,2025-06-06,Script B,Requested Proposal
+LD-FY-00456,Das Enterprises Pvt Ltd,Siddharth Sen,Delhi NCR,Healthcare,Neha Kulkarni,Discovery,25000,2026-05-12,2026-05-14,Script B,Budget Freeze
+LD-FY-00457,Sharma Solutions Pvt Ltd,Karan Mehta,Hyderabad,E-Commerce,Zoya Naushad,Discovery,120000,2026-08-22,2026-08-29,Script B,Callback Scheduled
+LD-FY-00458,Das Commerce Pvt Ltd,Karan Bose,Mumbai,Retail Distribution,Zoya Naushad,Negotiation,25000,2025-07-09,2025-07-11,Script B,Budget Freeze
+LD-FY-00459,Patel Retail Pvt Ltd,Tanvi Gupta,Bengaluru,SaaS,Saurabh Sen,Discovery,60000,2025-12-24,2025-12-29,Script B,Callback Scheduled
+LD-FY-00460,Kapoor Retail Pvt Ltd,Divya Sen,Delhi NCR,SaaS,Neha Kulkarni,Discovery,25000,2026-07-28,2026-08-02,Script B,Interested - Demo Booked
+LD-FY-00461,Patel Retail Pvt Ltd,Arjun Sharma,Mumbai,Healthcare,Zoya Naushad,Discovery,85000,2025-12-09,2025-12-13,Script B,Interested - Demo Booked
+LD-FY-00462,Mehta Systems Pvt Ltd,Siddharth Sharma,Kolkata,Healthcare,Aman Roy,Closed Won,120000,2026-06-29,2026-07-02,Script B,Callback Scheduled
+LD-FY-00463,Iyer Retail Pvt Ltd,Meera Kapoor,Pune,SaaS,Aman Roy,New,120000,2025-04-09,2025-04-15,Script B,Requested Proposal
+LD-FY-00464,Kapoor Technologies Pvt Ltd,Meera Gupta,Hyderabad,Logistics,Neha Kulkarni,New,120000,2026-04-23,2026-04-28,Script B,Interested - Demo Booked
+LD-FY-00465,Mehta Commerce Pvt Ltd,Rahul Sharma,Bengaluru,Retail Distribution,Neha Kulkarni,New,18000,2026-11-23,2026-11-28,Script B,Interested - Demo Booked
+LD-FY-00466,Joshi Enterprises Pvt Ltd,Divya Kapoor,Pune,EdTech,Saurabh Sen,Pitch Sent,120000,2025-11-19,2025-11-26,Script B,Gatekeeper / Follow-up
+LD-FY-00467,Das Logistics Pvt Ltd,Ritika Iyer,Kolkata,Healthcare,Neha Kulkarni,New,60000,2025-06-01,2025-06-06,Script B,Gatekeeper / Follow-up
+LD-FY-00468,Joshi Retail Pvt Ltd,Rahul Das,Bengaluru,Logistics,Saurabh Sen,Discovery,35000,2025-04-21,2025-04-23,Script B,Gatekeeper / Follow-up
+LD-FY-00469,Sen Ventures Pvt Ltd,Siddharth Gupta,Hyderabad,E-Commerce,Neha Kulkarni,Discovery,25000,2026-03-04,2026-03-11,Script B,Budget Freeze
+LD-FY-00470,Das Enterprises Pvt Ltd,Meera Menon,Kolkata,SaaS,Aman Roy,New,85000,2025-12-06,2025-12-11,Script B,Not Interested
+LD-FY-00471,Bose Retail Pvt Ltd,Arjun Das,Delhi NCR,Healthcare,Neha Kulkarni,Closed Lost,85000,2025-08-04,2025-08-06,Script B,Callback Scheduled
+LD-FY-00472,Das Retail Pvt Ltd,Karan Patel,Hyderabad,E-Commerce,Saurabh Sen,Pitch Sent,18000,2025-04-30,2025-05-03,Script B,Not Interested
+LD-FY-00473,Sen Enterprises Pvt Ltd,Nikhil Joshi,Bengaluru,SaaS,Neha Kulkarni,Pitch Sent,85000,2025-06-05,2025-06-12,Script B,Not Interested
+LD-FY-00474,Kapoor Commerce Pvt Ltd,Ananya Menon,Pune,SaaS,Neha Kulkarni,Discovery,25000,2025-07-02,2025-07-06,Script B,Callback Scheduled
+LD-FY-00475,Joshi Logistics Pvt Ltd,Pooja Das,Bengaluru,Retail Distribution,Neha Kulkarni,Discovery,18000,2026-04-27,2026-05-03,Script B,Budget Freeze
+LD-FY-00476,Joshi Technologies Pvt Ltd,Ananya Banerjee,Hyderabad,Retail Distribution,Zoya Naushad,Pitch Sent,85000,2025-06-04,2025-06-09,Script B,Interested - Demo Booked
+LD-FY-00477,Banerjee Ventures Pvt Ltd,Nikhil Menon,Kolkata,Logistics,Neha Kulkarni,Negotiation,85000,2026-08-21,2026-08-27,Script B,Gatekeeper / Follow-up
+LD-FY-00478,Sen Ventures Pvt Ltd,Siddharth Kapoor,Kolkata,Logistics,Zoya Naushad,Discovery,25000,2026-04-04,2026-04-07,Script B,Gatekeeper / Follow-up
+LD-FY-00479,Joshi Enterprises Pvt Ltd,Vikram Gupta,Kolkata,Logistics,Neha Kulkarni,Closed Won,18000,2026-03-05,2026-03-09,Script B,Callback Scheduled
+LD-FY-00480,Iyer Technologies Pvt Ltd,Arjun Bose,Hyderabad,SaaS,Aman Roy,Negotiation,60000,2025-10-14,2025-10-16,Script B,Requested Proposal
+LD-FY-00481,Kapoor Logistics Pvt Ltd,Tanvi Joshi,Mumbai,Healthcare,Saurabh Sen,Pitch Sent,85000,2026-05-12,2026-05-19,Script B,Requested Proposal
+LD-FY-00482,Das Systems Pvt Ltd,Meera Kapoor,Kolkata,Healthcare,Zoya Naushad,Discovery,120000,2025-11-05,2025-11-12,Script B,Gatekeeper / Follow-up
+LD-FY-00483,Sharma Logistics Pvt Ltd,Nikhil Iyer,Pune,E-Commerce,Neha Kulkarni,Pitch Sent,85000,2026-02-07,2026-02-14,Script B,Not Interested
+LD-FY-00484,Patel Systems Pvt Ltd,Ananya Menon,Delhi NCR,Healthcare,Aman Roy,Closed Won,85000,2025-11-07,2025-11-12,Script B,Requested Proposal
+LD-FY-00485,Iyer Commerce Pvt Ltd,Vikram Sen,Kolkata,E-Commerce,Aman Roy,Pitch Sent,18000,2026-07-25,2026-07-27,Script B,Not Interested
+LD-FY-00486,Bose Systems Pvt Ltd,Meera Iyer,Bengaluru,SaaS,Saurabh Sen,Pitch Sent,18000,2025-05-08,2025-05-12,Script B,Budget Freeze
+LD-FY-00487,Patel Enterprises Pvt Ltd,Vikram Das,Bengaluru,Retail Distribution,Aman Roy,Contacted,45000,2025-06-23,2025-06-27,Script B,Not Interested
+LD-FY-00488,Iyer Commerce Pvt Ltd,Vikram Iyer,Delhi NCR,Retail Distribution,Zoya Naushad,Pitch Sent,85000,2026-02-22,2026-02-27,Script B,Not Interested
+LD-FY-00489,Iyer Logistics Pvt Ltd,Siddharth Gupta,Hyderabad,Logistics,Aman Roy,New,85000,2026-07-21,2026-07-24,Script B,Not Interested
+LD-FY-00490,Patel Systems Pvt Ltd,Ananya Sen,Bengaluru,E-Commerce,Neha Kulkarni,Contacted,85000,2026-08-29,2026-09-03,Script B,Not Interested
+LD-FY-00491,Patel Ventures Pvt Ltd,Vikram Sen,Bengaluru,E-Commerce,Zoya Naushad,Negotiation,120000,2026-07-17,2026-07-24,Script B,Requested Proposal
+LD-FY-00492,Banerjee Ventures Pvt Ltd,Divya Mehta,Kolkata,Retail Distribution,Zoya Naushad,Pitch Sent,18000,2025-11-26,2025-12-02,Script B,Requested Proposal
+LD-FY-00493,Sharma Technologies Pvt Ltd,Vikram Menon,Hyderabad,E-Commerce,Neha Kulkarni,New,120000,2026-09-13,2026-09-17,Script B,Gatekeeper / Follow-up
+LD-FY-00494,Kapoor Ventures Pvt Ltd,Nikhil Das,Kolkata,E-Commerce,Saurabh Sen,Contacted,85000,2025-05-02,2025-05-09,Script B,Budget Freeze
+LD-FY-00495,Banerjee Enterprises Pvt Ltd,Divya Banerjee,Mumbai,Logistics,Neha Kulkarni,Contacted,45000,2026-06-09,2026-06-16,Script B,Callback Scheduled
+LD-FY-00496,Menon Enterprises Pvt Ltd,Karan Iyer,Mumbai,Logistics,Neha Kulkarni,Closed Won,120000,2025-05-21,2025-05-24,Script B,Not Interested
+LD-FY-00497,Patel Retail Pvt Ltd,Tanvi Sharma,Bengaluru,SaaS,Zoya Naushad,Discovery,35000,2025-08-28,2025-09-01,Script B,Gatekeeper / Follow-up
+LD-FY-00498,Sharma Ventures Pvt Ltd,Ritika Mehta,Pune,Retail Distribution,Saurabh Sen,Pitch Sent,18000,2025-11-18,2025-11-20,Script B,Requested Proposal
+LD-FY-00499,Mehta Systems Pvt Ltd,Ritika Joshi,Pune,Healthcare,Zoya Naushad,Contacted,25000,2025-07-25,2025-07-30,Script B,Not Interested
+LD-FY-00500,Patel Enterprises Pvt Ltd,Meera Bose,Delhi NCR,Retail Distribution,Neha Kulkarni,Negotiation,18000,2026-01-21,2026-01-23,Script B,Callback Scheduled
+LD-FY-00501,Sen Systems Pvt Ltd,Meera Patel,Bengaluru,Logistics,Neha Kulkarni,Closed Won,18000,2026-03-21,2026-03-27,Script B,Not Interested
+LD-FY-00502,Banerjee Ventures Pvt Ltd,Arjun Kapoor,Mumbai,Healthcare,Neha Kulkarni,Negotiation,35000,2026-02-25,2026-03-03,Script B,Interested - Demo Booked
+LD-FY-00503,Joshi Ventures Pvt Ltd,Ananya Iyer,Bengaluru,SaaS,Neha Kulkarni,Discovery,35000,2026-07-22,2026-07-29,Script B,Not Interested
+LD-FY-00504,Menon Technologies Pvt Ltd,Ananya Mehta,Mumbai,Healthcare,Neha Kulkarni,Closed Lost,25000,2025-05-05,2025-05-09,Script B,Budget Freeze
+LD-FY-00505,Bose Technologies Pvt Ltd,Siddharth Sharma,Kolkata,Logistics,Aman Roy,New,18000,2026-05-06,2026-05-11,Script B,Not Interested
+LD-FY-00506,Sen Ventures Pvt Ltd,Siddharth Das,Mumbai,SaaS,Neha Kulkarni,Pitch Sent,60000,2025-07-25,2025-07-30,Script B,Gatekeeper / Follow-up
+LD-FY-00507,Mehta Enterprises Pvt Ltd,Ananya Das,Kolkata,EdTech,Saurabh Sen,Closed Won,25000,2026-08-02,2026-08-07,Script B,Budget Freeze
+LD-FY-00508,Banerjee Solutions Pvt Ltd,Tanvi Kapoor,Delhi NCR,EdTech,Saurabh Sen,Discovery,18000,2025-07-30,2025-08-04,Script B,Callback Scheduled
+LD-FY-00509,Kapoor Solutions Pvt Ltd,Arjun Kapoor,Kolkata,Logistics,Neha Kulkarni,Contacted,18000,2026-01-26,2026-02-02,Script B,Budget Freeze
+LD-FY-00510,Bose Enterprises Pvt Ltd,Tanvi Sharma,Mumbai,SaaS,Aman Roy,Discovery,120000,2026-01-06,2026-01-08,Script B,Not Interested
+LD-FY-00511,Bose Enterprises Pvt Ltd,Rahul Gupta,Pune,EdTech,Neha Kulkarni,Discovery,120000,2026-11-20,2026-11-23,Script B,Interested - Demo Booked
+LD-FY-00512,Kapoor Retail Pvt Ltd,Siddharth Joshi,Hyderabad,Retail Distribution,Saurabh Sen,Contacted,85000,2025-07-17,2025-07-19,Script B,Budget Freeze
+LD-FY-00513,Gupta Solutions Pvt Ltd,Ananya Das,Mumbai,Healthcare,Zoya Naushad,Closed Won,18000,2025-12-10,2025-12-15,Script B,Requested Proposal
+LD-FY-00514,Iyer Commerce Pvt Ltd,Nikhil Mehta,Kolkata,E-Commerce,Zoya Naushad,Contacted,120000,2025-05-06,2025-05-11,Script B,Interested - Demo Booked
+LD-FY-00515,Joshi Solutions Pvt Ltd,Tanvi Patel,Bengaluru,SaaS,Zoya Naushad,Pitch Sent,25000,2025-11-29,2025-12-01,Script B,Not Interested
+LD-FY-00516,Iyer Enterprises Pvt Ltd,Siddharth Joshi,Mumbai,E-Commerce,Saurabh Sen,Closed Lost,120000,2025-11-22,2025-11-27,Script B,Interested - Demo Booked
+LD-FY-00517,Das Systems Pvt Ltd,Rahul Patel,Hyderabad,E-Commerce,Neha Kulkarni,Discovery,60000,2025-07-08,2025-07-15,Script B,Budget Freeze
+LD-FY-00518,Das Enterprises Pvt Ltd,Ananya Gupta,Kolkata,E-Commerce,Zoya Naushad,Discovery,60000,2026-02-22,2026-02-24,Script B,Interested - Demo Booked
+LD-FY-00519,Menon Commerce Pvt Ltd,Siddharth Kapoor,Bengaluru,Retail Distribution,Neha Kulkarni,Discovery,85000,2025-08-25,2025-08-30,Script B,Interested - Demo Booked
+LD-FY-00520,Banerjee Technologies Pvt Ltd,Nikhil Gupta,Delhi NCR,EdTech,Neha Kulkarni,Discovery,25000,2025-11-05,2025-11-10,Script B,Gatekeeper / Follow-up
+LD-FY-00521,Sharma Systems Pvt Ltd,Vikram Bose,Hyderabad,SaaS,Zoya Naushad,Closed Lost,60000,2026-01-18,2026-01-23,Script B,Gatekeeper / Follow-up
+LD-FY-00522,Bose Logistics Pvt Ltd,Siddharth Das,Pune,E-Commerce,Saurabh Sen,New,25000,2026-08-07,2026-08-09,Script B,Not Interested
+LD-FY-00523,Patel Systems Pvt Ltd,Pooja Menon,Pune,Retail Distribution,Neha Kulkarni,Discovery,85000,2025-07-08,2025-07-13,Script B,Budget Freeze
+LD-FY-00524,Menon Logistics Pvt Ltd,Arjun Das,Kolkata,Retail Distribution,Neha Kulkarni,Discovery,60000,2025-04-14,2025-04-18,Script B,Budget Freeze
+LD-FY-00525,Gupta Solutions Pvt Ltd,Rahul Bose,Mumbai,SaaS,Saurabh Sen,Contacted,120000,2026-03-13,2026-03-16,Script B,Callback Scheduled
+LD-FY-00526,Bose Logistics Pvt Ltd,Divya Sharma,Delhi NCR,E-Commerce,Zoya Naushad,Contacted,60000,2025-12-13,2025-12-15,Script B,Budget Freeze
+LD-FY-00527,Sharma Retail Pvt Ltd,Divya Sharma,Bengaluru,Logistics,Zoya Naushad,Contacted,120000,2025-07-25,2025-08-01,Script B,Budget Freeze
+LD-FY-00528,Sen Ventures Pvt Ltd,Divya Das,Hyderabad,Logistics,Aman Roy,Closed Lost,25000,2026-11-22,2026-11-28,Script B,Not Interested
+LD-FY-00529,Das Commerce Pvt Ltd,Vikram Banerjee,Pune,SaaS,Neha Kulkarni,Pitch Sent,45000,2025-11-29,2025-12-02,Script B,Requested Proposal
+LD-FY-00530,Kapoor Solutions Pvt Ltd,Nikhil Bose,Mumbai,Retail Distribution,Zoya Naushad,Negotiation,120000,2026-05-15,2026-05-18,Script B,Gatekeeper / Follow-up
+LD-FY-00531,Bose Logistics Pvt Ltd,Nikhil Banerjee,Hyderabad,Healthcare,Aman Roy,Closed Won,35000,2026-05-13,2026-05-16,Script B,Interested - Demo Booked
+LD-FY-00532,Mehta Logistics Pvt Ltd,Pooja Mehta,Kolkata,Healthcare,Saurabh Sen,New,120000,2026-11-03,2026-11-05,Script B,Budget Freeze
+LD-FY-00533,Banerjee Retail Pvt Ltd,Meera Menon,Kolkata,SaaS,Saurabh Sen,Contacted,45000,2026-04-18,2026-04-21,Script B,Budget Freeze
+LD-FY-00534,Patel Ventures Pvt Ltd,Meera Mehta,Kolkata,EdTech,Neha Kulkarni,Closed Lost,35000,2026-09-28,2026-10-02,Script B,Interested - Demo Booked
+LD-FY-00535,Iyer Ventures Pvt Ltd,Arjun Gupta,Hyderabad,Retail Distribution,Neha Kulkarni,Contacted,60000,2025-06-07,2025-06-11,Script B,Interested - Demo Booked
+LD-FY-00536,Kapoor Solutions Pvt Ltd,Tanvi Sen,Kolkata,SaaS,Aman Roy,Contacted,35000,2026-09-21,2026-09-26,Script B,Requested Proposal
+LD-FY-00537,Iyer Retail Pvt Ltd,Karan Gupta,Kolkata,E-Commerce,Aman Roy,Closed Won,35000,2025-11-12,2025-11-14,Script B,Gatekeeper / Follow-up
+LD-FY-00538,Sharma Ventures Pvt Ltd,Tanvi Kapoor,Delhi NCR,E-Commerce,Saurabh Sen,Closed Won,45000,2026-09-06,2026-09-11,Script B,Requested Proposal
+LD-FY-00539,Mehta Systems Pvt Ltd,Arjun Sharma,Bengaluru,E-Commerce,Zoya Naushad,New,60000,2025-11-02,2025-11-08,Script B,Budget Freeze
+LD-FY-00540,Bose Solutions Pvt Ltd,Vikram Sen,Delhi NCR,E-Commerce,Zoya Naushad,Contacted,120000,2026-07-24,2026-07-31,Script B,Budget Freeze
+LD-FY-00541,Bose Retail Pvt Ltd,Ananya Bose,Delhi NCR,SaaS,Aman Roy,Closed Won,85000,2026-04-15,2026-04-21,Script B,Not Interested
+LD-FY-00542,Patel Logistics Pvt Ltd,Meera Das,Hyderabad,Logistics,Zoya Naushad,Discovery,35000,2026-09-06,2026-09-11,Script B,Not Interested
+LD-FY-00543,Patel Ventures Pvt Ltd,Siddharth Mehta,Hyderabad,E-Commerce,Saurabh Sen,Discovery,25000,2025-08-09,2025-08-14,Script B,Not Interested
+LD-FY-00544,Banerjee Ventures Pvt Ltd,Vikram Bose,Mumbai,EdTech,Neha Kulkarni,Negotiation,120000,2026-08-18,2026-08-22,Script B,Not Interested
+LD-FY-00545,Kapoor Systems Pvt Ltd,Siddharth Gupta,Delhi NCR,Retail Distribution,Aman Roy,Contacted,35000,2026-05-28,2026-06-03,Script B,Interested - Demo Booked
+LD-FY-00546,Menon Logistics Pvt Ltd,Arjun Kapoor,Bengaluru,SaaS,Aman Roy,Pitch Sent,25000,2025-12-08,2025-12-15,Script B,Callback Scheduled
+LD-FY-00547,Sen Technologies Pvt Ltd,Siddharth Das,Delhi NCR,SaaS,Saurabh Sen,Closed Won,18000,2025-05-04,2025-05-10,Script B,Requested Proposal
+LD-FY-00548,Sharma Retail Pvt Ltd,Tanvi Banerjee,Kolkata,Healthcare,Aman Roy,Pitch Sent,35000,2026-09-08,2026-09-15,Script B,Gatekeeper / Follow-up
+LD-FY-00549,Kapoor Ventures Pvt Ltd,Siddharth Sen,Bengaluru,Healthcare,Zoya Naushad,Pitch Sent,18000,2025-05-24,2025-05-31,Script B,Callback Scheduled
+LD-FY-00550,Gupta Solutions Pvt Ltd,Ritika Banerjee,Bengaluru,Logistics,Neha Kulkarni,Pitch Sent,45000,2025-07-18,2025-07-20,Script B,Callback Scheduled
+LD-FY-00551,Sharma Logistics Pvt Ltd,Karan Sharma,Kolkata,Healthcare,Saurabh Sen,Closed Won,18000,2026-09-08,2026-09-13,Script B,Callback Scheduled
+LD-FY-00552,Sen Solutions Pvt Ltd,Rahul Das,Delhi NCR,SaaS,Zoya Naushad,Discovery,18000,2025-11-20,2025-11-23,Script B,Budget Freeze
+LD-FY-00553,Patel Enterprises Pvt Ltd,Rahul Das,Kolkata,EdTech,Neha Kulkarni,New,25000,2025-12-16,2025-12-23,Script B,Not Interested
+LD-FY-00554,Sharma Retail Pvt Ltd,Siddharth Joshi,Bengaluru,Retail Distribution,Aman Roy,Pitch Sent,45000,2026-02-27,2026-03-01,Script B,Interested - Demo Booked
+LD-FY-00555,Sen Technologies Pvt Ltd,Vikram Das,Kolkata,Healthcare,Zoya Naushad,Contacted,45000,2025-06-11,2025-06-14,Script B,Callback Scheduled
+LD-FY-00556,Patel Retail Pvt Ltd,Arjun Gupta,Pune,Healthcare,Neha Kulkarni,Contacted,120000,2026-05-30,2026-06-05,Script B,Interested - Demo Booked
+LD-FY-00557,Iyer Logistics Pvt Ltd,Ritika Banerjee,Delhi NCR,Retail Distribution,Zoya Naushad,Closed Lost,25000,2026-03-02,2026-03-09,Script B,Interested - Demo Booked
+LD-FY-00558,Banerjee Logistics Pvt Ltd,Pooja Bose,Pune,EdTech,Neha Kulkarni,Negotiation,45000,2025-04-26,2025-05-02,Script B,Callback Scheduled
+LD-FY-00559,Das Enterprises Pvt Ltd,Divya Sen,Delhi NCR,EdTech,Neha Kulkarni,Closed Won,35000,2026-06-13,2026-06-19,Script B,Requested Proposal
+LD-FY-00560,Kapoor Solutions Pvt Ltd,Ananya Bose,Kolkata,Logistics,Neha Kulkarni,Pitch Sent,45000,2026-11-07,2026-11-09,Script B,Callback Scheduled
+LD-FY-00561,Sharma Logistics Pvt Ltd,Arjun Das,Bengaluru,E-Commerce,Zoya Naushad,New,25000,2026-03-31,2026-04-04,Script B,Gatekeeper / Follow-up
+LD-FY-00562,Iyer Technologies Pvt Ltd,Ananya Iyer,Bengaluru,Retail Distribution,Zoya Naushad,Discovery,85000,2026-01-20,2026-01-22,Script B,Budget Freeze
+LD-FY-00563,Gupta Systems Pvt Ltd,Siddharth Sharma,Hyderabad,SaaS,Aman Roy,Discovery,35000,2025-07-27,2025-07-29,Script B,Interested - Demo Booked
+LD-FY-00564,Patel Commerce Pvt Ltd,Pooja Gupta,Bengaluru,Healthcare,Neha Kulkarni,Pitch Sent,85000,2026-05-24,2026-05-31,Script B,Interested - Demo Booked
+LD-FY-00565,Patel Systems Pvt Ltd,Ritika Kapoor,Kolkata,Healthcare,Aman Roy,Discovery,85000,2025-05-28,2025-06-02,Script B,Not Interested
+LD-FY-00566,Bose Systems Pvt Ltd,Ananya Iyer,Delhi NCR,Logistics,Saurabh Sen,Negotiation,45000,2026-05-26,2026-05-29,Script B,Gatekeeper / Follow-up
+LD-FY-00567,Sharma Systems Pvt Ltd,Nikhil Gupta,Bengaluru,Healthcare,Aman Roy,Negotiation,85000,2026-02-09,2026-02-12,Script B,Budget Freeze
+LD-FY-00568,Sen Ventures Pvt Ltd,Rahul Menon,Delhi NCR,EdTech,Saurabh Sen,Negotiation,45000,2025-10-02,2025-10-08,Script B,Gatekeeper / Follow-up
+LD-FY-00569,Bose Logistics Pvt Ltd,Nikhil Iyer,Hyderabad,Retail Distribution,Zoya Naushad,Closed Won,45000,2026-04-30,2026-05-06,Script B,Interested - Demo Booked
+LD-FY-00570,Iyer Commerce Pvt Ltd,Vikram Mehta,Pune,E-Commerce,Saurabh Sen,Discovery,85000,2026-09-20,2026-09-23,Script B,Budget Freeze
+LD-FY-00571,Sen Retail Pvt Ltd,Karan Kapoor,Bengaluru,Healthcare,Neha Kulkarni,Negotiation,85000,2026-07-20,2026-07-27,Script B,Callback Scheduled
+LD-FY-00572,Sen Enterprises Pvt Ltd,Nikhil Joshi,Mumbai,E-Commerce,Saurabh Sen,Discovery,35000,2026-09-04,2026-09-08,Script B,Callback Scheduled
+LD-FY-00573,Gupta Solutions Pvt Ltd,Ritika Menon,Pune,Logistics,Neha Kulkarni,Closed Won,35000,2026-03-21,2026-03-24,Script B,Requested Proposal
+LD-FY-00574,Bose Systems Pvt Ltd,Ananya Kapoor,Bengaluru,Retail Distribution,Aman Roy,Closed Lost,120000,2025-10-08,2025-10-13,Script B,Interested - Demo Booked
+LD-FY-00575,Sharma Systems Pvt Ltd,Divya Das,Bengaluru,SaaS,Zoya Naushad,Contacted,35000,2026-04-04,2026-04-08,Script B,Budget Freeze
+LD-FY-00576,Sharma Technologies Pvt Ltd,Tanvi Patel,Kolkata,Logistics,Zoya Naushad,Pitch Sent,25000,2025-08-15,2025-08-17,Script B,Gatekeeper / Follow-up
+LD-FY-00577,Das Technologies Pvt Ltd,Arjun Das,Kolkata,Logistics,Saurabh Sen,Discovery,120000,2025-10-12,2025-10-16,Script B,Gatekeeper / Follow-up
+LD-FY-00578,Kapoor Enterprises Pvt Ltd,Nikhil Menon,Hyderabad,Retail Distribution,Zoya Naushad,Closed Won,25000,2026-04-22,2026-04-25,Script B,Requested Proposal
+LD-FY-00579,Sen Commerce Pvt Ltd,Nikhil Iyer,Delhi NCR,EdTech,Aman Roy,New,18000,2026-07-10,2026-07-12,Script B,Not Interested
+LD-FY-00580,Gupta Logistics Pvt Ltd,Arjun Das,Mumbai,Healthcare,Aman Roy,Discovery,85000,2025-12-15,2025-12-17,Script B,Callback Scheduled
+LD-FY-00581,Sen Logistics Pvt Ltd,Tanvi Sharma,Kolkata,SaaS,Neha Kulkarni,Closed Lost,120000,2025-06-12,2025-06-19,Script B,Requested Proposal
+LD-FY-00582,Menon Retail Pvt Ltd,Karan Mehta,Delhi NCR,Logistics,Aman Roy,New,85000,2026-10-01,2026-10-07,Script B,Gatekeeper / Follow-up
+LD-FY-00583,Bose Ventures Pvt Ltd,Karan Joshi,Mumbai,SaaS,Aman Roy,Negotiation,35000,2025-08-08,2025-08-14,Script B,Interested - Demo Booked
+LD-FY-00584,Mehta Commerce Pvt Ltd,Karan Banerjee,Hyderabad,SaaS,Zoya Naushad,Contacted,35000,2026-04-12,2026-04-17,Script B,Gatekeeper / Follow-up
+LD-FY-00585,Kapoor Ventures Pvt Ltd,Ananya Kapoor,Pune,EdTech,Neha Kulkarni,Pitch Sent,60000,2025-12-25,2025-12-27,Script B,Not Interested
+LD-FY-00586,Sharma Ventures Pvt Ltd,Rahul Das,Hyderabad,E-Commerce,Zoya Naushad,Contacted,60000,2026-01-25,2026-01-31,Script B,Budget Freeze
+LD-FY-00587,Das Enterprises Pvt Ltd,Siddharth Iyer,Hyderabad,EdTech,Neha Kulkarni,Discovery,25000,2025-09-07,2025-09-11,Script B,Budget Freeze
+LD-FY-00588,Das Enterprises Pvt Ltd,Arjun Das,Hyderabad,E-Commerce,Saurabh Sen,Negotiation,25000,2025-06-23,2025-06-29,Script B,Interested - Demo Booked
+LD-FY-00589,Sharma Ventures Pvt Ltd,Ritika Iyer,Hyderabad,Retail Distribution,Neha Kulkarni,Contacted,85000,2026-10-04,2026-10-08,Script B,Gatekeeper / Follow-up
+LD-FY-00590,Bose Enterprises Pvt Ltd,Divya Bose,Bengaluru,Healthcare,Neha Kulkarni,Negotiation,18000,2026-08-31,2026-09-06,Script B,Budget Freeze
+LD-FY-00591,Bose Ventures Pvt Ltd,Tanvi Mehta,Delhi NCR,Retail Distribution,Neha Kulkarni,Pitch Sent,85000,2025-05-27,2025-06-03,Script B,Budget Freeze
+LD-FY-00592,Sharma Logistics Pvt Ltd,Ritika Bose,Pune,E-Commerce,Zoya Naushad,Discovery,85000,2026-09-09,2026-09-14,Script B,Gatekeeper / Follow-up
+LD-FY-00593,Bose Systems Pvt Ltd,Ananya Sharma,Delhi NCR,Logistics,Saurabh Sen,Closed Lost,45000,2025-07-29,2025-07-31,Script B,Not Interested
+LD-FY-00594,Kapoor Commerce Pvt Ltd,Arjun Sharma,Hyderabad,Logistics,Saurabh Sen,Discovery,35000,2026-03-10,2026-03-17,Script B,Gatekeeper / Follow-up
+LD-FY-00595,Sen Ventures Pvt Ltd,Ritika Bose,Kolkata,E-Commerce,Zoya Naushad,Closed Won,85000,2025-06-06,2025-06-11,Script B,Interested - Demo Booked
+LD-FY-00596,Bose Retail Pvt Ltd,Pooja Kapoor,Pune,SaaS,Zoya Naushad,Discovery,45000,2026-09-03,2026-09-09,Script B,Budget Freeze
+LD-FY-00597,Mehta Systems Pvt Ltd,Nikhil Menon,Mumbai,EdTech,Aman Roy,Closed Lost,45000,2026-07-15,2026-07-17,Script B,Not Interested
+LD-FY-00598,Patel Logistics Pvt Ltd,Ritika Menon,Bengaluru,Logistics,Neha Kulkarni,Contacted,25000,2026-02-22,2026-02-24,Script B,Gatekeeper / Follow-up
+LD-FY-00599,Patel Commerce Pvt Ltd,Nikhil Iyer,Bengaluru,SaaS,Zoya Naushad,Pitch Sent,85000,2025-04-22,2025-04-27,Script B,Budget Freeze
+LD-FY-00600,Bose Technologies Pvt Ltd,Ritika Gupta,Pune,E-Commerce,Aman Roy,Pitch Sent,60000,2025-09-09,2025-09-12,Script B,Interested - Demo Booked
+LD-FY-00601,Patel Systems Pvt Ltd,Pooja Bose,Bengaluru,Healthcare,Aman Roy,Negotiation,60000,2026-11-05,2026-11-12,Script B,Gatekeeper / Follow-up
+LD-FY-00602,Gupta Commerce Pvt Ltd,Siddharth Kapoor,Bengaluru,SaaS,Aman Roy,Pitch Sent,25000,2026-03-13,2026-03-15,Script B,Callback Scheduled
+LD-FY-00603,Bose Retail Pvt Ltd,Ritika Mehta,Bengaluru,Logistics,Zoya Naushad,New,85000,2026-04-03,2026-04-09,Script B,Callback Scheduled
+LD-FY-00604,Gupta Technologies Pvt Ltd,Ritika Bose,Delhi NCR,Healthcare,Zoya Naushad,New,35000,2026-07-11,2026-07-17,Script B,Interested - Demo Booked
+LD-FY-00605,Sharma Logistics Pvt Ltd,Divya Patel,Bengaluru,Retail Distribution,Zoya Naushad,Discovery,45000,2026-08-19,2026-08-25,Script B,Requested Proposal
+LD-FY-00606,Menon Systems Pvt Ltd,Nikhil Gupta,Delhi NCR,EdTech,Zoya Naushad,Closed Won,35000,2025-06-23,2025-06-29,Script B,Interested - Demo Booked
+LD-FY-00607,Sen Logistics Pvt Ltd,Vikram Das,Kolkata,EdTech,Neha Kulkarni,Discovery,18000,2026-09-18,2026-09-24,Script B,Gatekeeper / Follow-up
+LD-FY-00608,Joshi Technologies Pvt Ltd,Pooja Kapoor,Pune,Logistics,Neha Kulkarni,Closed Won,85000,2026-07-05,2026-07-11,Script B,Interested - Demo Booked
+LD-FY-00609,Patel Systems Pvt Ltd,Arjun Iyer,Kolkata,Logistics,Neha Kulkarni,Negotiation,25000,2026-10-14,2026-10-21,Script B,Requested Proposal
+LD-FY-00610,Patel Ventures Pvt Ltd,Rahul Gupta,Pune,EdTech,Neha Kulkarni,Discovery,35000,2026-11-28,2026-12-02,Script B,Callback Scheduled
+LD-FY-00611,Sharma Commerce Pvt Ltd,Nikhil Kapoor,Mumbai,Retail Distribution,Saurabh Sen,Contacted,85000,2026-07-24,2026-07-31,Script B,Not Interested
+LD-FY-00612,Bose Enterprises Pvt Ltd,Siddharth Das,Mumbai,E-Commerce,Zoya Naushad,Pitch Sent,120000,2026-02-10,2026-02-17,Script B,Not Interested
+LD-FY-00613,Das Logistics Pvt Ltd,Meera Iyer,Delhi NCR,SaaS,Saurabh Sen,Closed Lost,18000,2025-09-12,2025-09-14,Script B,Budget Freeze
+LD-FY-00614,Banerjee Retail Pvt Ltd,Vikram Iyer,Kolkata,Retail Distribution,Aman Roy,Discovery,45000,2025-12-03,2025-12-09,Script B,Not Interested
+LD-FY-00615,Sharma Systems Pvt Ltd,Ritika Patel,Kolkata,SaaS,Saurabh Sen,Closed Won,85000,2026-04-12,2026-04-19,Script B,Callback Scheduled
+LD-FY-00616,Gupta Systems Pvt Ltd,Ananya Kapoor,Delhi NCR,Healthcare,Saurabh Sen,Negotiation,85000,2025-04-13,2025-04-17,Script B,Gatekeeper / Follow-up
+LD-FY-00617,Menon Ventures Pvt Ltd,Arjun Bose,Kolkata,Logistics,Neha Kulkarni,Pitch Sent,60000,2026-10-18,2026-10-24,Script B,Interested - Demo Booked
+LD-FY-00618,Joshi Systems Pvt Ltd,Ritika Bose,Bengaluru,Retail Distribution,Saurabh Sen,Contacted,45000,2026-04-06,2026-04-11,Script B,Gatekeeper / Follow-up
+LD-FY-00619,Patel Technologies Pvt Ltd,Nikhil Joshi,Kolkata,E-Commerce,Zoya Naushad,Negotiation,18000,2025-07-05,2025-07-12,Script B,Not Interested
+LD-FY-00620,Gupta Retail Pvt Ltd,Divya Sen,Kolkata,E-Commerce,Aman Roy,Discovery,35000,2026-06-03,2026-06-05,Script B,Callback Scheduled
+LD-FY-00621,Patel Solutions Pvt Ltd,Ritika Iyer,Delhi NCR,Retail Distribution,Neha Kulkarni,Contacted,120000,2025-11-16,2025-11-21,Script B,Not Interested
+LD-FY-00622,Kapoor Systems Pvt Ltd,Vikram Gupta,Bengaluru,E-Commerce,Neha Kulkarni,New,45000,2026-07-25,2026-07-30,Script B,Budget Freeze
+LD-FY-00623,Kapoor Technologies Pvt Ltd,Arjun Mehta,Hyderabad,Logistics,Saurabh Sen,Contacted,25000,2026-01-22,2026-01-25,Script B,Requested Proposal
+LD-FY-00624,Sharma Retail Pvt Ltd,Ananya Patel,Delhi NCR,Healthcare,Zoya Naushad,Discovery,120000,2025-09-09,2025-09-15,Script B,Gatekeeper / Follow-up
+LD-FY-00625,Banerjee Technologies Pvt Ltd,Karan Sharma,Delhi NCR,E-Commerce,Zoya Naushad,Contacted,120000,2025-11-06,2025-11-10,Script B,Budget Freeze
+LD-FY-00626,Iyer Commerce Pvt Ltd,Tanvi Banerjee,Pune,Retail Distribution,Aman Roy,New,18000,2025-07-21,2025-07-23,Script B,Requested Proposal
+LD-FY-00627,Das Retail Pvt Ltd,Tanvi Menon,Mumbai,Retail Distribution,Zoya Naushad,Negotiation,35000,2026-09-09,2026-09-14,Script B,Not Interested
+LD-FY-00628,Mehta Systems Pvt Ltd,Nikhil Iyer,Pune,Retail Distribution,Saurabh Sen,Contacted,60000,2026-05-31,2026-06-03,Script B,Budget Freeze
+LD-FY-00629,Sen Ventures Pvt Ltd,Tanvi Sharma,Kolkata,Retail Distribution,Aman Roy,Contacted,45000,2025-08-02,2025-08-09,Script B,Not Interested
+LD-FY-00630,Bose Logistics Pvt Ltd,Meera Joshi,Hyderabad,E-Commerce,Zoya Naushad,Closed Lost,25000,2026-08-11,2026-08-16,Script B,Not Interested
+LD-FY-00631,Menon Enterprises Pvt Ltd,Tanvi Menon,Hyderabad,Logistics,Neha Kulkarni,Closed Lost,85000,2026-03-03,2026-03-05,Script B,Interested - Demo Booked
+LD-FY-00632,Bose Enterprises Pvt Ltd,Pooja Patel,Delhi NCR,Healthcare,Aman Roy,Negotiation,18000,2025-12-04,2025-12-11,Script B,Requested Proposal
+LD-FY-00633,Sen Technologies Pvt Ltd,Meera Gupta,Delhi NCR,Logistics,Zoya Naushad,Closed Lost,18000,2025-12-27,2026-01-03,Script B,Interested - Demo Booked
+LD-FY-00634,Banerjee Enterprises Pvt Ltd,Ananya Bose,Pune,Healthcare,Saurabh Sen,Closed Lost,60000,2025-06-15,2025-06-18,Script B,Budget Freeze
+LD-FY-00635,Patel Systems Pvt Ltd,Arjun Mehta,Kolkata,Retail Distribution,Zoya Naushad,Closed Lost,120000,2026-06-03,2026-06-08,Script B,Gatekeeper / Follow-up
+LD-FY-00636,Joshi Systems Pvt Ltd,Ritika Gupta,Mumbai,EdTech,Saurabh Sen,Closed Won,45000,2026-10-05,2026-10-08,Script B,Interested - Demo Booked
+LD-FY-00637,Patel Solutions Pvt Ltd,Ananya Mehta,Hyderabad,Logistics,Aman Roy,Negotiation,18000,2025-07-11,2025-07-14,Script B,Budget Freeze
+LD-FY-00638,Joshi Logistics Pvt Ltd,Vikram Sharma,Hyderabad,E-Commerce,Neha Kulkarni,New,45000,2026-08-20,2026-08-27,Script B,Not Interested
+LD-FY-00639,Banerjee Logistics Pvt Ltd,Siddharth Das,Hyderabad,Retail Distribution,Neha Kulkarni,Contacted,120000,2025-11-16,2025-11-19,Script B,Requested Proposal
+LD-FY-00640,Kapoor Ventures Pvt Ltd,Arjun Patel,Bengaluru,SaaS,Saurabh Sen,Negotiation,35000,2025-11-23,2025-11-29,Script B,Interested - Demo Booked
+LD-FY-00641,Iyer Solutions Pvt Ltd,Ritika Joshi,Bengaluru,SaaS,Aman Roy,Negotiation,60000,2026-11-19,2026-11-24,Script B,Gatekeeper / Follow-up
+LD-FY-00642,Sharma Technologies Pvt Ltd,Ritika Gupta,Hyderabad,Logistics,Aman Roy,Closed Won,18000,2026-10-08,2026-10-12,Script B,Not Interested
+LD-FY-00643,Sharma Technologies Pvt Ltd,Divya Sharma,Kolkata,Healthcare,Aman Roy,Contacted,18000,2026-07-09,2026-07-16,Script B,Requested Proposal
+LD-FY-00644,Bose Retail Pvt Ltd,Nikhil Menon,Kolkata,Logistics,Zoya Naushad,Closed Won,18000,2026-09-23,2026-09-28,Script B,Callback Scheduled
+LD-FY-00645,Sen Retail Pvt Ltd,Arjun Sharma,Mumbai,Healthcare,Saurabh Sen,Contacted,85000,2026-11-19,2026-11-23,Script B,Requested Proposal
+LD-FY-00646,Patel Commerce Pvt Ltd,Ananya Patel,Delhi NCR,E-Commerce,Aman Roy,Negotiation,60000,2026-02-02,2026-02-06,Script B,Not Interested
+LD-FY-00647,Iyer Solutions Pvt Ltd,Siddharth Menon,Mumbai,EdTech,Neha Kulkarni,Negotiation,25000,2026-03-28,2026-03-31,Script B,Interested - Demo Booked
+LD-FY-00648,Gupta Solutions Pvt Ltd,Ritika Kapoor,Kolkata,EdTech,Neha Kulkarni,Contacted,120000,2026-05-04,2026-05-08,Script B,Budget Freeze
+LD-FY-00649,Sharma Commerce Pvt Ltd,Karan Mehta,Delhi NCR,Logistics,Zoya Naushad,Pitch Sent,45000,2025-05-26,2025-05-30,Script B,Gatekeeper / Follow-up
+LD-FY-00650,Patel Commerce Pvt Ltd,Nikhil Das,Mumbai,Logistics,Neha Kulkarni,Discovery,85000,2026-10-05,2026-10-07,Script B,Callback Scheduled
+LD-FY-00651,Gupta Ventures Pvt Ltd,Ritika Patel,Pune,Retail Distribution,Aman Roy,Discovery,85000,2025-10-30,2025-11-03,Script B,Interested - Demo Booked
+LD-FY-00652,Banerjee Logistics Pvt Ltd,Vikram Kapoor,Kolkata,Retail Distribution,Neha Kulkarni,Contacted,18000,2026-10-11,2026-10-13,Script B,Interested - Demo Booked
+LD-FY-00653,Das Systems Pvt Ltd,Meera Sharma,Delhi NCR,EdTech,Zoya Naushad,Contacted,120000,2025-08-25,2025-08-29,Script B,Budget Freeze
+LD-FY-00654,Banerjee Enterprises Pvt Ltd,Siddharth Sharma,Mumbai,Healthcare,Aman Roy,Pitch Sent,120000,2025-08-31,2025-09-02,Script B,Interested - Demo Booked
+LD-FY-00655,Banerjee Commerce Pvt Ltd,Vikram Sharma,Pune,Retail Distribution,Saurabh Sen,Pitch Sent,120000,2025-11-28,2025-12-02,Script B,Requested Proposal
+LD-FY-00656,Patel Ventures Pvt Ltd,Nikhil Sharma,Pune,E-Commerce,Aman Roy,New,18000,2025-08-20,2025-08-24,Script B,Gatekeeper / Follow-up
+LD-FY-00657,Mehta Logistics Pvt Ltd,Tanvi Kapoor,Bengaluru,Logistics,Neha Kulkarni,Negotiation,35000,2026-05-28,2026-05-31,Script B,Requested Proposal
+LD-FY-00658,Gupta Commerce Pvt Ltd,Tanvi Gupta,Hyderabad,SaaS,Aman Roy,Discovery,18000,2026-04-11,2026-04-18,Script B,Gatekeeper / Follow-up
+LD-FY-00659,Bose Ventures Pvt Ltd,Vikram Iyer,Kolkata,Logistics,Neha Kulkarni,Closed Lost,18000,2025-11-13,2025-11-16,Script B,Not Interested
+LD-FY-00660,Das Retail Pvt Ltd,Karan Patel,Kolkata,EdTech,Saurabh Sen,Contacted,120000,2025-05-14,2025-05-17,Script B,Requested Proposal
+LD-FY-00661,Mehta Logistics Pvt Ltd,Tanvi Kapoor,Pune,Retail Distribution,Aman Roy,Discovery,120000,2026-10-03,2026-10-09,Script B,Callback Scheduled
+LD-FY-00662,Kapoor Commerce Pvt Ltd,Ritika Sharma,Bengaluru,EdTech,Saurabh Sen,Discovery,60000,2025-08-21,2025-08-23,Script B,Budget Freeze
+LD-FY-00663,Joshi Commerce Pvt Ltd,Pooja Gupta,Hyderabad,E-Commerce,Saurabh Sen,Negotiation,60000,2026-09-27,2026-09-30,Script B,Gatekeeper / Follow-up
+LD-FY-00664,Gupta Systems Pvt Ltd,Ritika Sharma,Hyderabad,EdTech,Zoya Naushad,Closed Won,18000,2026-08-01,2026-08-05,Script B,Gatekeeper / Follow-up
+LD-FY-00665,Sen Ventures Pvt Ltd,Pooja Kapoor,Bengaluru,E-Commerce,Saurabh Sen,Contacted,18000,2025-04-01,2025-04-04,Script B,Gatekeeper / Follow-up
+LD-FY-00666,Iyer Solutions Pvt Ltd,Tanvi Sen,Pune,E-Commerce,Zoya Naushad,Closed Lost,45000,2025-08-27,2025-09-03,Script B,Interested - Demo Booked
+LD-FY-00667,Kapoor Logistics Pvt Ltd,Ananya Kapoor,Bengaluru,Retail Distribution,Aman Roy,Negotiation,18000,2026-11-02,2026-11-09,Script B,Gatekeeper / Follow-up
+LD-FY-00668,Patel Enterprises Pvt Ltd,Rahul Joshi,Kolkata,SaaS,Aman Roy,Negotiation,120000,2025-11-17,2025-11-24,Script B,Budget Freeze
+LD-FY-00669,Kapoor Enterprises Pvt Ltd,Karan Menon,Mumbai,Healthcare,Neha Kulkarni,Discovery,25000,2026-03-05,2026-03-07,Script B,Requested Proposal
+LD-FY-00670,Sharma Logistics Pvt Ltd,Rahul Kapoor,Kolkata,EdTech,Neha Kulkarni,Discovery,60000,2025-08-02,2025-08-04,Script B,Callback Scheduled
+LD-FY-00671,Mehta Ventures Pvt Ltd,Ananya Banerjee,Kolkata,Logistics,Neha Kulkarni,Pitch Sent,120000,2025-11-26,2025-11-29,Script B,Interested - Demo Booked
+LD-FY-00672,Sharma Ventures Pvt Ltd,Vikram Gupta,Bengaluru,Healthcare,Neha Kulkarni,Pitch Sent,120000,2025-07-29,2025-08-05,Script B,Gatekeeper / Follow-up
+LD-FY-00673,Das Retail Pvt Ltd,Divya Kapoor,Mumbai,SaaS,Neha Kulkarni,Discovery,85000,2026-01-12,2026-01-14,Script B,Not Interested
+LD-FY-00674,Menon Logistics Pvt Ltd,Pooja Patel,Hyderabad,Retail Distribution,Saurabh Sen,Contacted,85000,2026-02-13,2026-02-15,Script B,Requested Proposal
+LD-FY-00675,Patel Commerce Pvt Ltd,Siddharth Sharma,Bengaluru,EdTech,Zoya Naushad,Negotiation,120000,2026-07-01,2026-07-07,Script B,Callback Scheduled
+LD-FY-00676,Banerjee Commerce Pvt Ltd,Tanvi Menon,Kolkata,EdTech,Saurabh Sen,New,60000,2026-10-05,2026-10-09,Script B,Interested - Demo Booked
+LD-FY-00677,Kapoor Enterprises Pvt Ltd,Pooja Kapoor,Delhi NCR,EdTech,Neha Kulkarni,Discovery,60000,2025-11-01,2025-11-04,Script B,Callback Scheduled
+LD-FY-00678,Menon Commerce Pvt Ltd,Ananya Mehta,Hyderabad,Retail Distribution,Zoya Naushad,Contacted,35000,2026-08-02,2026-08-04,Script B,Budget Freeze
+LD-FY-00679,Patel Technologies Pvt Ltd,Arjun Patel,Mumbai,Retail Distribution,Zoya Naushad,Pitch Sent,25000,2026-09-19,2026-09-23,Script B,Not Interested
+LD-FY-00680,Kapoor Enterprises Pvt Ltd,Rahul Sharma,Hyderabad,Healthcare,Saurabh Sen,Discovery,85000,2026-03-23,2026-03-27,Script B,Requested Proposal
+LD-FY-00681,Banerjee Solutions Pvt Ltd,Siddharth Gupta,Bengaluru,Logistics,Saurabh Sen,Pitch Sent,45000,2025-09-03,2025-09-10,Script B,Callback Scheduled
+LD-FY-00682,Gupta Systems Pvt Ltd,Divya Iyer,Bengaluru,Logistics,Zoya Naushad,Contacted,25000,2025-10-14,2025-10-20,Script B,Budget Freeze
+LD-FY-00683,Mehta Technologies Pvt Ltd,Tanvi Patel,Hyderabad,E-Commerce,Aman Roy,Closed Won,25000,2026-01-26,2026-01-31,Script B,Callback Scheduled
+LD-FY-00684,Mehta Retail Pvt Ltd,Ritika Patel,Bengaluru,SaaS,Neha Kulkarni,Pitch Sent,45000,2026-06-12,2026-06-17,Script B,Interested - Demo Booked
+LD-FY-00685,Gupta Technologies Pvt Ltd,Pooja Gupta,Pune,EdTech,Saurabh Sen,Closed Won,18000,2026-04-04,2026-04-09,Script B,Budget Freeze
+LD-FY-00686,Bose Enterprises Pvt Ltd,Divya Bose,Kolkata,Retail Distribution,Neha Kulkarni,Contacted,25000,2025-09-13,2025-09-18,Script B,Interested - Demo Booked
+LD-FY-00687,Bose Retail Pvt Ltd,Siddharth Mehta,Hyderabad,SaaS,Zoya Naushad,Discovery,18000,2026-02-08,2026-02-10,Script B,Callback Scheduled
+LD-FY-00688,Iyer Logistics Pvt Ltd,Nikhil Sharma,Mumbai,E-Commerce,Zoya Naushad,Closed Lost,25000,2025-05-13,2025-05-17,Script B,Budget Freeze
+LD-FY-00689,Iyer Commerce Pvt Ltd,Rahul Kapoor,Bengaluru,Logistics,Saurabh Sen,Pitch Sent,60000,2026-06-11,2026-06-18,Script B,Budget Freeze
+LD-FY-00690,Sharma Retail Pvt Ltd,Nikhil Das,Bengaluru,E-Commerce,Zoya Naushad,New,18000,2026-11-12,2026-11-18,Script B,Interested - Demo Booked
+LD-FY-00691,Iyer Solutions Pvt Ltd,Ananya Mehta,Pune,EdTech,Zoya Naushad,Discovery,18000,2026-01-30,2026-02-03,Script B,Gatekeeper / Follow-up
+LD-FY-00692,Joshi Technologies Pvt Ltd,Divya Sen,Delhi NCR,E-Commerce,Neha Kulkarni,Pitch Sent,120000,2026-11-04,2026-11-08,Script B,Interested - Demo Booked
+LD-FY-00693,Gupta Technologies Pvt Ltd,Karan Iyer,Delhi NCR,EdTech,Neha Kulkarni,Negotiation,35000,2025-06-20,2025-06-22,Script B,Not Interested
+LD-FY-00694,Das Commerce Pvt Ltd,Tanvi Banerjee,Hyderabad,Logistics,Neha Kulkarni,Closed Won,60000,2026-02-23,2026-02-26,Script B,Requested Proposal
+LD-FY-00695,Mehta Solutions Pvt Ltd,Siddharth Joshi,Hyderabad,E-Commerce,Aman Roy,Contacted,85000,2025-11-05,2025-11-12,Script B,Requested Proposal
+LD-FY-00696,Iyer Ventures Pvt Ltd,Tanvi Joshi,Pune,Retail Distribution,Saurabh Sen,Contacted,45000,2026-03-21,2026-03-26,Script B,Callback Scheduled
+LD-FY-00697,Patel Enterprises Pvt Ltd,Pooja Patel,Kolkata,SaaS,Aman Roy,Discovery,85000,2025-05-17,2025-05-19,Script B,Requested Proposal
+LD-FY-00698,Sharma Retail Pvt Ltd,Meera Iyer,Bengaluru,E-Commerce,Saurabh Sen,New,85000,2026-01-06,2026-01-11,Script B,Gatekeeper / Follow-up
+LD-FY-00699,Kapoor Solutions Pvt Ltd,Karan Bose,Hyderabad,Healthcare,Neha Kulkarni,New,35000,2025-04-01,2025-04-06,Script B,Requested Proposal
+LD-FY-00700,Iyer Solutions Pvt Ltd,Karan Patel,Hyderabad,SaaS,Aman Roy,Discovery,18000,2025-04-06,2025-04-11,Script B,Budget Freeze
+LD-FY-00701,Kapoor Commerce Pvt Ltd,Tanvi Iyer,Bengaluru,EdTech,Saurabh Sen,Discovery,45000,2025-05-25,2025-05-30,Script B,Budget Freeze
+LD-FY-00702,Patel Enterprises Pvt Ltd,Vikram Das,Kolkata,SaaS,Saurabh Sen,Contacted,60000,2025-09-14,2025-09-21,Script B,Not Interested
+LD-FY-00703,Banerjee Solutions Pvt Ltd,Pooja Bose,Kolkata,E-Commerce,Aman Roy,Discovery,35000,2025-10-05,2025-10-09,Script B,Requested Proposal
+LD-FY-00704,Joshi Commerce Pvt Ltd,Nikhil Menon,Mumbai,Retail Distribution,Saurabh Sen,Discovery,85000,2025-06-03,2025-06-08,Script B,Not Interested
+LD-FY-00705,Iyer Commerce Pvt Ltd,Vikram Joshi,Pune,Logistics,Neha Kulkarni,Pitch Sent,120000,2026-01-16,2026-01-20,Script B,Gatekeeper / Follow-up
+LD-FY-00706,Das Systems Pvt Ltd,Rahul Joshi,Mumbai,Healthcare,Aman Roy,Discovery,120000,2025-05-13,2025-05-16,Script B,Budget Freeze
+LD-FY-00707,Sen Logistics Pvt Ltd,Vikram Banerjee,Pune,E-Commerce,Zoya Naushad,Contacted,45000,2026-08-08,2026-08-11,Script B,Interested - Demo Booked
+LD-FY-00708,Joshi Technologies Pvt Ltd,Vikram Iyer,Pune,EdTech,Aman Roy,Contacted,25000,2026-06-03,2026-06-10,Script B,Budget Freeze
+LD-FY-00709,Kapoor Commerce Pvt Ltd,Nikhil Patel,Hyderabad,EdTech,Neha Kulkarni,Pitch Sent,35000,2026-05-26,2026-05-29,Script B,Callback Scheduled
+LD-FY-00710,Menon Solutions Pvt Ltd,Pooja Mehta,Bengaluru,EdTech,Neha Kulkarni,Pitch Sent,25000,2026-04-22,2026-04-28,Script B,Budget Freeze
+LD-FY-00711,Joshi Logistics Pvt Ltd,Ritika Bose,Pune,EdTech,Zoya Naushad,Discovery,18000,2026-07-01,2026-07-08,Script B,Callback Scheduled
+LD-FY-00712,Iyer Technologies Pvt Ltd,Rahul Patel,Pune,Healthcare,Aman Roy,Discovery,45000,2026-08-03,2026-08-09,Script B,Gatekeeper / Follow-up
+LD-FY-00713,Sharma Technologies Pvt Ltd,Karan Joshi,Bengaluru,Logistics,Zoya Naushad,Contacted,85000,2026-07-05,2026-07-07,Script B,Not Interested
+LD-FY-00714,Mehta Retail Pvt Ltd,Ananya Gupta,Pune,Retail Distribution,Zoya Naushad,Pitch Sent,18000,2026-07-30,2026-08-03,Script B,Budget Freeze
+LD-FY-00715,Menon Commerce Pvt Ltd,Nikhil Sen,Delhi NCR,EdTech,Aman Roy,Closed Won,18000,2025-10-20,2025-10-26,Script B,Callback Scheduled
+LD-FY-00716,Banerjee Solutions Pvt Ltd,Vikram Banerjee,Mumbai,Retail Distribution,Zoya Naushad,New,60000,2026-10-27,2026-10-29,Script B,Gatekeeper / Follow-up
+LD-FY-00717,Banerjee Commerce Pvt Ltd,Tanvi Sen,Mumbai,EdTech,Aman Roy,Discovery,85000,2026-05-12,2026-05-14,Script B,Interested - Demo Booked
+LD-FY-00718,Joshi Systems Pvt Ltd,Rahul Kapoor,Pune,E-Commerce,Zoya Naushad,New,45000,2025-04-02,2025-04-05,Script B,Requested Proposal
+LD-FY-00719,Sen Ventures Pvt Ltd,Karan Das,Bengaluru,Logistics,Zoya Naushad,Pitch Sent,35000,2026-08-28,2026-08-31,Script B,Budget Freeze
+LD-FY-00720,Banerjee Commerce Pvt Ltd,Ananya Kapoor,Hyderabad,Logistics,Saurabh Sen,Discovery,45000,2026-06-25,2026-06-30,Script B,Gatekeeper / Follow-up
+LD-FY-00721,Gupta Enterprises Pvt Ltd,Karan Joshi,Kolkata,Logistics,Saurabh Sen,Contacted,120000,2026-07-09,2026-07-13,Script B,Interested - Demo Booked
+LD-FY-00722,Joshi Technologies Pvt Ltd,Ritika Sharma,Hyderabad,Healthcare,Saurabh Sen,Contacted,18000,2026-11-22,2026-11-29,Script B,Requested Proposal
+LD-FY-00723,Menon Systems Pvt Ltd,Vikram Sen,Hyderabad,E-Commerce,Aman Roy,Discovery,60000,2026-10-02,2026-10-08,Script B,Not Interested
+LD-FY-00724,Das Retail Pvt Ltd,Arjun Iyer,Kolkata,EdTech,Aman Roy,Closed Won,25000,2025-06-14,2025-06-16,Script B,Gatekeeper / Follow-up
+LD-FY-00725,Sharma Ventures Pvt Ltd,Nikhil Bose,Pune,EdTech,Zoya Naushad,Closed Won,120000,2025-08-04,2025-08-10,Script B,Gatekeeper / Follow-up
+LD-FY-00726,Sharma Logistics Pvt Ltd,Meera Mehta,Kolkata,Healthcare,Zoya Naushad,Discovery,60000,2026-09-17,2026-09-19,Script B,Not Interested
+LD-FY-00727,Joshi Enterprises Pvt Ltd,Pooja Sen,Mumbai,Healthcare,Saurabh Sen,New,120000,2026-05-01,2026-05-04,Script B,Requested Proposal
+LD-FY-00728,Bose Ventures Pvt Ltd,Divya Banerjee,Delhi NCR,EdTech,Zoya Naushad,Pitch Sent,120000,2025-07-27,2025-07-31,Script B,Budget Freeze
+LD-FY-00729,Patel Ventures Pvt Ltd,Karan Iyer,Bengaluru,Healthcare,Zoya Naushad,New,18000,2025-10-28,2025-11-02,Script B,Interested - Demo Booked
+LD-FY-00730,Gupta Ventures Pvt Ltd,Vikram Mehta,Bengaluru,Retail Distribution,Saurabh Sen,Discovery,120000,2026-07-27,2026-07-30,Script B,Gatekeeper / Follow-up
+LD-FY-00731,Patel Logistics Pvt Ltd,Nikhil Bose,Bengaluru,Retail Distribution,Saurabh Sen,Pitch Sent,18000,2025-07-11,2025-07-16,Script B,Requested Proposal
+LD-FY-00732,Banerjee Ventures Pvt Ltd,Pooja Sen,Pune,E-Commerce,Neha Kulkarni,Pitch Sent,120000,2026-11-07,2026-11-13,Script B,Budget Freeze
+LD-FY-00733,Menon Systems Pvt Ltd,Rahul Mehta,Mumbai,Logistics,Neha Kulkarni,Negotiation,18000,2026-07-15,2026-07-20,Script B,Callback Scheduled
+LD-FY-00734,Mehta Retail Pvt Ltd,Vikram Iyer,Delhi NCR,E-Commerce,Zoya Naushad,Negotiation,120000,2026-06-13,2026-06-17,Script B,Callback Scheduled
+LD-FY-00735,Sharma Technologies Pvt Ltd,Pooja Sharma,Bengaluru,Retail Distribution,Aman Roy,Negotiation,85000,2025-11-16,2025-11-23,Script B,Requested Proposal
+LD-FY-00736,Menon Enterprises Pvt Ltd,Vikram Mehta,Kolkata,Logistics,Aman Roy,Pitch Sent,45000,2026-10-29,2026-11-02,Script B,Gatekeeper / Follow-up
+LD-FY-00737,Patel Solutions Pvt Ltd,Meera Mehta,Delhi NCR,Retail Distribution,Neha Kulkarni,Contacted,35000,2025-09-01,2025-09-04,Script B,Gatekeeper / Follow-up
+LD-FY-00738,Menon Logistics Pvt Ltd,Ananya Menon,Kolkata,SaaS,Neha Kulkarni,Negotiation,45000,2025-11-15,2025-11-22,Script B,Requested Proposal
+LD-FY-00739,Menon Ventures Pvt Ltd,Ritika Joshi,Pune,Retail Distribution,Neha Kulkarni,Discovery,120000,2026-05-17,2026-05-19,Script B,Gatekeeper / Follow-up
+LD-FY-00740,Sharma Commerce Pvt Ltd,Nikhil Mehta,Mumbai,Retail Distribution,Neha Kulkarni,Closed Won,120000,2026-01-25,2026-01-30,Script B,Interested - Demo Booked
+LD-FY-00741,Das Systems Pvt Ltd,Siddharth Das,Delhi NCR,EdTech,Zoya Naushad,Discovery,35000,2026-04-07,2026-04-14,Script B,Budget Freeze
+LD-FY-00742,Gupta Systems Pvt Ltd,Pooja Bose,Kolkata,E-Commerce,Zoya Naushad,Negotiation,18000,2025-09-17,2025-09-22,Script B,Budget Freeze
+LD-FY-00743,Sharma Retail Pvt Ltd,Meera Gupta,Kolkata,EdTech,Neha Kulkarni,Pitch Sent,60000,2025-10-19,2025-10-22,Script B,Budget Freeze
+LD-FY-00744,Iyer Solutions Pvt Ltd,Arjun Patel,Delhi NCR,Logistics,Saurabh Sen,Pitch Sent,35000,2026-11-03,2026-11-07,Script B,Budget Freeze
+LD-FY-00745,Gupta Enterprises Pvt Ltd,Tanvi Patel,Hyderabad,SaaS,Neha Kulkarni,Negotiation,60000,2025-08-13,2025-08-18,Script B,Requested Proposal
+LD-FY-00746,Das Ventures Pvt Ltd,Meera Joshi,Mumbai,Logistics,Saurabh Sen,Contacted,18000,2026-05-01,2026-05-08,Script B,Interested - Demo Booked
+LD-FY-00747,Mehta Solutions Pvt Ltd,Divya Joshi,Bengaluru,Retail Distribution,Saurabh Sen,Contacted,25000,2025-08-10,2025-08-14,Script B,Callback Scheduled
+LD-FY-00748,Patel Logistics Pvt Ltd,Ritika Gupta,Delhi NCR,Healthcare,Aman Roy,Closed Lost,35000,2025-10-28,2025-10-31,Script B,Budget Freeze
+LD-FY-00749,Iyer Solutions Pvt Ltd,Ananya Mehta,Pune,EdTech,Zoya Naushad,New,35000,2026-09-24,2026-09-29,Script B,Interested - Demo Booked
+LD-FY-00750,Patel Solutions Pvt Ltd,Ananya Sen,Bengaluru,Logistics,Aman Roy,Discovery,18000,2026-02-23,2026-02-26,Script B,Requested Proposal
+LD-FY-00751,Menon Logistics Pvt Ltd,Vikram Menon,Delhi NCR,E-Commerce,Aman Roy,Negotiation,25000,2025-06-12,2025-06-16,Script B,Callback Scheduled
+LD-FY-00752,Mehta Systems Pvt Ltd,Vikram Sen,Delhi NCR,Retail Distribution,Zoya Naushad,New,120000,2026-01-10,2026-01-13,Script B,Not Interested
+LD-FY-00753,Banerjee Technologies Pvt Ltd,Nikhil Gupta,Delhi NCR,Healthcare,Saurabh Sen,Pitch Sent,45000,2026-10-08,2026-10-13,Script B,Interested - Demo Booked
+LD-FY-00754,Kapoor Logistics Pvt Ltd,Tanvi Patel,Delhi NCR,Retail Distribution,Neha Kulkarni,Pitch Sent,18000,2025-08-21,2025-08-24,Script B,Requested Proposal
+LD-FY-00755,Banerjee Technologies Pvt Ltd,Meera Banerjee,Bengaluru,Healthcare,Zoya Naushad,Discovery,35000,2025-06-05,2025-06-12,Script B,Interested - Demo Booked
+LD-FY-00756,Das Commerce Pvt Ltd,Ananya Bose,Kolkata,Healthcare,Saurabh Sen,Closed Won,35000,2025-10-26,2025-10-31,Script B,Interested - Demo Booked
+LD-FY-00757,Kapoor Ventures Pvt Ltd,Karan Iyer,Bengaluru,Logistics,Aman Roy,Closed Lost,45000,2025-07-26,2025-08-02,Script B,Not Interested
+LD-FY-00758,Das Enterprises Pvt Ltd,Pooja Iyer,Pune,E-Commerce,Saurabh Sen,Pitch Sent,85000,2025-10-21,2025-10-28,Script B,Callback Scheduled
+LD-FY-00759,Joshi Retail Pvt Ltd,Divya Sen,Delhi NCR,SaaS,Saurabh Sen,Discovery,85000,2025-07-09,2025-07-16,Script B,Gatekeeper / Follow-up
+LD-FY-00760,Menon Logistics Pvt Ltd,Divya Patel,Delhi NCR,Healthcare,Saurabh Sen,Closed Won,85000,2026-04-30,2026-05-02,Script B,Callback Scheduled
+LD-FY-00761,Iyer Ventures Pvt Ltd,Karan Joshi,Delhi NCR,EdTech,Saurabh Sen,New,18000,2026-11-02,2026-11-09,Script B,Interested - Demo Booked
+LD-FY-00762,Menon Technologies Pvt Ltd,Rahul Kapoor,Hyderabad,Logistics,Zoya Naushad,Contacted,35000,2026-07-24,2026-07-29,Script B,Gatekeeper / Follow-up
+LD-FY-00763,Mehta Technologies Pvt Ltd,Tanvi Menon,Kolkata,Logistics,Saurabh Sen,Closed Won,25000,2026-04-24,2026-04-26,Script B,Budget Freeze
+LD-FY-00764,Mehta Technologies Pvt Ltd,Karan Patel,Bengaluru,E-Commerce,Neha Kulkarni,Discovery,18000,2026-04-02,2026-04-08,Script B,Gatekeeper / Follow-up
+LD-FY-00765,Patel Solutions Pvt Ltd,Ananya Gupta,Delhi NCR,SaaS,Saurabh Sen,Contacted,45000,2026-06-13,2026-06-18,Script B,Gatekeeper / Follow-up
+LD-FY-00766,Sharma Commerce Pvt Ltd,Pooja Sen,Delhi NCR,Healthcare,Saurabh Sen,Negotiation,35000,2026-05-27,2026-05-31,Script B,Interested - Demo Booked
+LD-FY-00767,Bose Retail Pvt Ltd,Rahul Das,Kolkata,SaaS,Zoya Naushad,Discovery,60000,2026-05-13,2026-05-20,Script B,Callback Scheduled
+LD-FY-00768,Menon Ventures Pvt Ltd,Nikhil Patel,Mumbai,EdTech,Neha Kulkarni,Contacted,45000,2026-04-05,2026-04-11,Script B,Gatekeeper / Follow-up
+LD-FY-00769,Das Enterprises Pvt Ltd,Ritika Menon,Bengaluru,E-Commerce,Neha Kulkarni,Contacted,35000,2025-11-11,2025-11-14,Script B,Callback Scheduled
+LD-FY-00770,Sen Retail Pvt Ltd,Karan Sen,Hyderabad,EdTech,Aman Roy,Closed Lost,18000,2025-12-14,2025-12-16,Script B,Interested - Demo Booked
+LD-FY-00771,Bose Systems Pvt Ltd,Nikhil Mehta,Hyderabad,Retail Distribution,Saurabh Sen,Discovery,25000,2025-10-02,2025-10-08,Script B,Callback Scheduled
+LD-FY-00772,Bose Logistics Pvt Ltd,Karan Kapoor,Bengaluru,SaaS,Saurabh Sen,Negotiation,120000,2025-12-12,2025-12-19,Script B,Callback Scheduled
+LD-FY-00773,Sen Retail Pvt Ltd,Arjun Banerjee,Bengaluru,EdTech,Neha Kulkarni,Negotiation,85000,2026-07-29,2026-08-01,Script B,Gatekeeper / Follow-up
+LD-FY-00774,Banerjee Enterprises Pvt Ltd,Ananya Banerjee,Delhi NCR,Retail Distribution,Saurabh Sen,Discovery,18000,2025-06-16,2025-06-18,Script B,Interested - Demo Booked
+LD-FY-00775,Kapoor Technologies Pvt Ltd,Ritika Joshi,Kolkata,Retail Distribution,Zoya Naushad,Contacted,85000,2025-09-23,2025-09-29,Script B,Gatekeeper / Follow-up
+LD-FY-00776,Banerjee Technologies Pvt Ltd,Nikhil Joshi,Bengaluru,EdTech,Neha Kulkarni,New,45000,2026-06-05,2026-06-10,Script B,Not Interested
+LD-FY-00777,Iyer Ventures Pvt Ltd,Ritika Bose,Hyderabad,E-Commerce,Neha Kulkarni,Negotiation,25000,2025-12-02,2025-12-06,Script B,Not Interested
+LD-FY-00778,Mehta Commerce Pvt Ltd,Arjun Kapoor,Bengaluru,EdTech,Aman Roy,Discovery,45000,2026-05-10,2026-05-14,Script B,Requested Proposal
+LD-FY-00779,Bose Technologies Pvt Ltd,Pooja Joshi,Mumbai,Healthcare,Zoya Naushad,Closed Won,60000,2025-04-14,2025-04-19,Script B,Gatekeeper / Follow-up
+LD-FY-00780,Mehta Technologies Pvt Ltd,Divya Menon,Delhi NCR,Healthcare,Neha Kulkarni,Closed Lost,60000,2025-05-26,2025-05-29,Script B,Callback Scheduled
+LD-FY-00781,Patel Technologies Pvt Ltd,Ananya Iyer,Kolkata,Healthcare,Neha Kulkarni,Contacted,120000,2025-11-06,2025-11-13,Script B,Callback Scheduled
+LD-FY-00782,Gupta Systems Pvt Ltd,Siddharth Joshi,Hyderabad,Healthcare,Zoya Naushad,Discovery,25000,2026-03-31,2026-04-04,Script B,Gatekeeper / Follow-up
+LD-FY-00783,Gupta Enterprises Pvt Ltd,Ritika Iyer,Pune,Healthcare,Saurabh Sen,Pitch Sent,35000,2026-04-12,2026-04-14,Script B,Gatekeeper / Follow-up
+LD-FY-00784,Sharma Enterprises Pvt Ltd,Ananya Bose,Bengaluru,E-Commerce,Saurabh Sen,Negotiation,35000,2026-10-14,2026-10-16,Script B,Gatekeeper / Follow-up
+LD-FY-00785,Banerjee Logistics Pvt Ltd,Rahul Sen,Pune,Logistics,Aman Roy,Pitch Sent,60000,2026-01-08,2026-01-12,Script B,Budget Freeze
+LD-FY-00786,Das Commerce Pvt Ltd,Nikhil Bose,Hyderabad,Retail Distribution,Neha Kulkarni,Pitch Sent,120000,2026-10-08,2026-10-12,Script B,Gatekeeper / Follow-up
+LD-FY-00787,Bose Logistics Pvt Ltd,Arjun Iyer,Bengaluru,Logistics,Saurabh Sen,Contacted,120000,2026-01-05,2026-01-09,Script B,Callback Scheduled
+LD-FY-00788,Banerjee Commerce Pvt Ltd,Ritika Joshi,Delhi NCR,SaaS,Zoya Naushad,Negotiation,60000,2025-08-04,2025-08-09,Script B,Budget Freeze
+LD-FY-00789,Banerjee Commerce Pvt Ltd,Ritika Gupta,Pune,Logistics,Aman Roy,Discovery,60000,2025-06-24,2025-06-30,Script B,Not Interested
+LD-FY-00790,Kapoor Systems Pvt Ltd,Pooja Iyer,Delhi NCR,Retail Distribution,Neha Kulkarni,Contacted,35000,2025-11-27,2025-12-01,Script B,Budget Freeze
+LD-FY-00791,Banerjee Systems Pvt Ltd,Ananya Sharma,Hyderabad,Retail Distribution,Aman Roy,Contacted,45000,2025-07-30,2025-08-01,Script B,Interested - Demo Booked
+LD-FY-00792,Gupta Ventures Pvt Ltd,Arjun Gupta,Kolkata,SaaS,Zoya Naushad,Discovery,60000,2026-06-09,2026-06-13,Script B,Gatekeeper / Follow-up
+LD-FY-00793,Banerjee Solutions Pvt Ltd,Siddharth Banerjee,Bengaluru,Logistics,Saurabh Sen,Contacted,25000,2025-06-04,2025-06-08,Script B,Budget Freeze
+LD-FY-00794,Joshi Technologies Pvt Ltd,Arjun Patel,Mumbai,Healthcare,Saurabh Sen,Negotiation,35000,2026-08-21,2026-08-27,Script B,Callback Scheduled
+LD-FY-00795,Iyer Commerce Pvt Ltd,Vikram Gupta,Hyderabad,Healthcare,Neha Kulkarni,Pitch Sent,25000,2025-09-29,2025-10-03,Script B,Gatekeeper / Follow-up
+LD-FY-00796,Mehta Logistics Pvt Ltd,Vikram Sen,Delhi NCR,Retail Distribution,Zoya Naushad,Closed Won,45000,2026-01-04,2026-01-10,Script B,Interested - Demo Booked
+LD-FY-00797,Gupta Solutions Pvt Ltd,Karan Das,Pune,SaaS,Aman Roy,Pitch Sent,25000,2026-09-07,2026-09-09,Script B,Budget Freeze
+LD-FY-00798,Iyer Commerce Pvt Ltd,Nikhil Das,Delhi NCR,Logistics,Aman Roy,Pitch Sent,120000,2025-04-09,2025-04-15,Script B,Not Interested
+LD-FY-00799,Patel Solutions Pvt Ltd,Meera Banerjee,Pune,Logistics,Zoya Naushad,Closed Won,60000,2025-06-14,2025-06-21,Script B,Requested Proposal
+LD-FY-00800,Sen Enterprises Pvt Ltd,Siddharth Menon,Hyderabad,Logistics,Aman Roy,New,120000,2026-07-29,2026-07-31,Script B,Gatekeeper / Follow-up
+LD-FY-00801,Sharma Systems Pvt Ltd,Vikram Das,Kolkata,E-Commerce,Neha Kulkarni,Negotiation,85000,2026-07-18,2026-07-25,Script B,Requested Proposal
+LD-FY-00802,Kapoor Technologies Pvt Ltd,Pooja Sen,Delhi NCR,E-Commerce,Saurabh Sen,Contacted,120000,2026-08-12,2026-08-15,Script B,Budget Freeze
+LD-FY-00803,Sharma Logistics Pvt Ltd,Karan Iyer,Kolkata,Logistics,Neha Kulkarni,Closed Won,35000,2025-11-01,2025-11-06,Script B,Gatekeeper / Follow-up
+LD-FY-00804,Das Systems Pvt Ltd,Siddharth Kapoor,Bengaluru,Logistics,Saurabh Sen,Discovery,85000,2026-08-22,2026-08-24,Script B,Budget Freeze
+LD-FY-00805,Sharma Technologies Pvt Ltd,Meera Joshi,Mumbai,Healthcare,Aman Roy,Closed Won,45000,2026-09-04,2026-09-08,Script B,Not Interested
+LD-FY-00806,Gupta Commerce Pvt Ltd,Rahul Mehta,Pune,EdTech,Aman Roy,Discovery,45000,2025-07-14,2025-07-21,Script B,Interested - Demo Booked
+LD-FY-00807,Sen Solutions Pvt Ltd,Ritika Iyer,Pune,EdTech,Zoya Naushad,Negotiation,120000,2026-09-19,2026-09-21,Script B,Callback Scheduled
+LD-FY-00808,Joshi Commerce Pvt Ltd,Meera Menon,Mumbai,Healthcare,Saurabh Sen,Negotiation,45000,2026-03-13,2026-03-16,Script B,Callback Scheduled
+LD-FY-00809,Kapoor Commerce Pvt Ltd,Siddharth Kapoor,Kolkata,Healthcare,Saurabh Sen,Discovery,120000,2025-10-05,2025-10-08,Script B,Budget Freeze
+LD-FY-00810,Banerjee Technologies Pvt Ltd,Vikram Mehta,Delhi NCR,Healthcare,Aman Roy,Contacted,18000,2025-11-11,2025-11-15,Script B,Interested - Demo Booked
+LD-FY-00811,Iyer Commerce Pvt Ltd,Siddharth Joshi,Kolkata,E-Commerce,Saurabh Sen,Closed Lost,45000,2026-10-06,2026-10-10,Script B,Budget Freeze
+LD-FY-00812,Gupta Enterprises Pvt Ltd,Vikram Das,Delhi NCR,Retail Distribution,Neha Kulkarni,Contacted,25000,2026-04-20,2026-04-23,Script B,Interested - Demo Booked
+LD-FY-00813,Das Logistics Pvt Ltd,Rahul Sen,Hyderabad,EdTech,Neha Kulkarni,Pitch Sent,120000,2026-08-29,2026-09-02,Script B,Callback Scheduled
+LD-FY-00814,Gupta Enterprises Pvt Ltd,Meera Banerjee,Bengaluru,EdTech,Aman Roy,Contacted,45000,2026-06-12,2026-06-18,Script B,Requested Proposal
+LD-FY-00815,Gupta Solutions Pvt Ltd,Vikram Patel,Hyderabad,Healthcare,Aman Roy,Pitch Sent,45000,2026-09-18,2026-09-24,Script B,Gatekeeper / Follow-up
+LD-FY-00816,Gupta Solutions Pvt Ltd,Siddharth Iyer,Hyderabad,Logistics,Zoya Naushad,Pitch Sent,85000,2026-01-20,2026-01-24,Script B,Callback Scheduled
+LD-FY-00817,Gupta Technologies Pvt Ltd,Meera Bose,Mumbai,Logistics,Zoya Naushad,Discovery,120000,2026-03-04,2026-03-07,Script B,Callback Scheduled
+LD-FY-00818,Bose Retail Pvt Ltd,Rahul Patel,Mumbai,EdTech,Neha Kulkarni,Pitch Sent,18000,2026-05-16,2026-05-18,Script B,Requested Proposal
+LD-FY-00819,Menon Systems Pvt Ltd,Meera Sen,Bengaluru,SaaS,Neha Kulkarni,Pitch Sent,60000,2026-10-07,2026-10-12,Script B,Not Interested
+LD-FY-00820,Joshi Retail Pvt Ltd,Nikhil Menon,Pune,SaaS,Saurabh Sen,Contacted,45000,2026-11-22,2026-11-25,Script B,Callback Scheduled
+LD-FY-00821,Sharma Retail Pvt Ltd,Rahul Gupta,Hyderabad,E-Commerce,Neha Kulkarni,Negotiation,45000,2025-09-04,2025-09-11,Script B,Requested Proposal
+LD-FY-00822,Kapoor Commerce Pvt Ltd,Ritika Kapoor,Delhi NCR,Logistics,Neha Kulkarni,Pitch Sent,85000,2025-04-02,2025-04-09,Script B,Interested - Demo Booked
+LD-FY-00823,Joshi Technologies Pvt Ltd,Pooja Menon,Delhi NCR,EdTech,Zoya Naushad,Discovery,85000,2025-07-26,2025-07-30,Script B,Callback Scheduled
+LD-FY-00824,Joshi Commerce Pvt Ltd,Nikhil Das,Bengaluru,E-Commerce,Saurabh Sen,Discovery,45000,2025-11-13,2025-11-19,Script B,Interested - Demo Booked
+LD-FY-00825,Gupta Enterprises Pvt Ltd,Karan Das,Pune,SaaS,Zoya Naushad,Discovery,120000,2026-01-15,2026-01-18,Script B,Callback Scheduled
+LD-FY-00826,Banerjee Enterprises Pvt Ltd,Siddharth Kapoor,Pune,SaaS,Zoya Naushad,New,45000,2025-10-28,2025-10-31,Script B,Callback Scheduled
+LD-FY-00827,Menon Technologies Pvt Ltd,Tanvi Iyer,Mumbai,Healthcare,Saurabh Sen,Contacted,35000,2025-11-28,2025-11-30,Script B,Requested Proposal
+LD-FY-00828,Sen Solutions Pvt Ltd,Tanvi Kapoor,Hyderabad,Retail Distribution,Neha Kulkarni,Pitch Sent,120000,2026-02-07,2026-02-12,Script B,Interested - Demo Booked
+LD-FY-00829,Banerjee Commerce Pvt Ltd,Tanvi Banerjee,Kolkata,EdTech,Saurabh Sen,Discovery,25000,2025-05-29,2025-06-01,Script B,Requested Proposal
+LD-FY-00830,Das Logistics Pvt Ltd,Divya Kapoor,Delhi NCR,Healthcare,Aman Roy,New,18000,2026-03-07,2026-03-11,Script B,Interested - Demo Booked
+LD-FY-00831,Gupta Systems Pvt Ltd,Tanvi Joshi,Pune,Logistics,Aman Roy,Closed Won,120000,2026-09-25,2026-10-01,Script B,Requested Proposal
+LD-FY-00832,Sharma Enterprises Pvt Ltd,Nikhil Kapoor,Hyderabad,SaaS,Saurabh Sen,Negotiation,120000,2025-07-30,2025-08-06,Script B,Not Interested
+LD-FY-00833,Iyer Technologies Pvt Ltd,Ananya Gupta,Mumbai,Logistics,Aman Roy,Closed Lost,45000,2026-01-03,2026-01-07,Script B,Gatekeeper / Follow-up
+LD-FY-00834,Gupta Solutions Pvt Ltd,Pooja Sen,Hyderabad,Retail Distribution,Aman Roy,Pitch Sent,60000,2025-12-22,2025-12-24,Script B,Requested Proposal
+LD-FY-00835,Mehta Commerce Pvt Ltd,Rahul Bose,Pune,Logistics,Zoya Naushad,Closed Lost,35000,2026-03-18,2026-03-21,Script B,Callback Scheduled
+LD-FY-00836,Mehta Retail Pvt Ltd,Nikhil Kapoor,Pune,Logistics,Neha Kulkarni,Pitch Sent,45000,2025-12-17,2025-12-20,Script B,Not Interested
+LD-FY-00837,Mehta Ventures Pvt Ltd,Rahul Das,Mumbai,E-Commerce,Neha Kulkarni,Discovery,85000,2025-08-08,2025-08-14,Script B,Budget Freeze
+LD-FY-00838,Menon Logistics Pvt Ltd,Tanvi Sharma,Delhi NCR,SaaS,Zoya Naushad,Pitch Sent,60000,2026-01-31,2026-02-07,Script B,Budget Freeze
+LD-FY-00839,Das Logistics Pvt Ltd,Karan Menon,Pune,SaaS,Saurabh Sen,New,85000,2026-05-12,2026-05-16,Script B,Interested - Demo Booked
+LD-FY-00840,Sen Logistics Pvt Ltd,Rahul Patel,Kolkata,SaaS,Neha Kulkarni,Closed Lost,25000,2025-10-31,2025-11-02,Script B,Callback Scheduled
+LD-FY-00841,Joshi Enterprises Pvt Ltd,Vikram Sharma,Bengaluru,Healthcare,Zoya Naushad,Discovery,45000,2026-06-11,2026-06-18,Script B,Interested - Demo Booked
+LD-FY-00842,Bose Logistics Pvt Ltd,Karan Banerjee,Pune,Retail Distribution,Aman Roy,Negotiation,60000,2025-06-28,2025-07-01,Script B,Budget Freeze
+LD-FY-00843,Mehta Solutions Pvt Ltd,Karan Iyer,Bengaluru,EdTech,Aman Roy,Contacted,60000,2025-11-26,2025-11-28,Script B,Gatekeeper / Follow-up
+LD-FY-00844,Sen Enterprises Pvt Ltd,Nikhil Menon,Kolkata,EdTech,Aman Roy,Pitch Sent,120000,2025-10-10,2025-10-16,Script B,Gatekeeper / Follow-up
+LD-FY-00845,Iyer Logistics Pvt Ltd,Vikram Mehta,Bengaluru,E-Commerce,Zoya Naushad,Discovery,45000,2026-11-19,2026-11-25,Script B,Callback Scheduled
+LD-FY-00846,Iyer Retail Pvt Ltd,Ananya Sen,Delhi NCR,Logistics,Aman Roy,Closed Won,18000,2026-06-21,2026-06-24,Script B,Not Interested
+LD-FY-00847,Bose Systems Pvt Ltd,Arjun Sen,Pune,Healthcare,Zoya Naushad,Discovery,18000,2025-12-16,2025-12-23,Script B,Not Interested
+LD-FY-00848,Bose Enterprises Pvt Ltd,Pooja Patel,Delhi NCR,Retail Distribution,Zoya Naushad,New,18000,2026-10-02,2026-10-04,Script B,Interested - Demo Booked
+LD-FY-00849,Joshi Technologies Pvt Ltd,Ritika Bose,Bengaluru,SaaS,Aman Roy,Discovery,35000,2025-06-13,2025-06-17,Script B,Interested - Demo Booked
+LD-FY-00850,Sen Systems Pvt Ltd,Arjun Sen,Kolkata,EdTech,Aman Roy,Closed Lost,85000,2026-09-06,2026-09-09,Script B,Callback Scheduled
+LD-FY-00851,Menon Solutions Pvt Ltd,Vikram Sharma,Hyderabad,EdTech,Aman Roy,Pitch Sent,120000,2025-12-10,2025-12-14,Script B,Interested - Demo Booked
+LD-FY-00852,Iyer Solutions Pvt Ltd,Meera Patel,Pune,SaaS,Saurabh Sen,Closed Lost,120000,2026-01-10,2026-01-13,Script B,Callback Scheduled
+LD-FY-00853,Mehta Technologies Pvt Ltd,Pooja Das,Mumbai,E-Commerce,Aman Roy,Pitch Sent,85000,2026-05-12,2026-05-17,Script B,Gatekeeper / Follow-up
+LD-FY-00854,Banerjee Solutions Pvt Ltd,Siddharth Gupta,Kolkata,E-Commerce,Zoya Naushad,Discovery,35000,2026-06-19,2026-06-22,Script B,Requested Proposal
+LD-FY-00855,Sharma Solutions Pvt Ltd,Tanvi Das,Bengaluru,SaaS,Zoya Naushad,Discovery,120000,2025-04-06,2025-04-13,Script B,Not Interested
+LD-FY-00856,Sen Enterprises Pvt Ltd,Ananya Banerjee,Hyderabad,Retail Distribution,Zoya Naushad,Contacted,60000,2025-12-22,2025-12-25,Script B,Requested Proposal
+LD-FY-00857,Mehta Logistics Pvt Ltd,Vikram Mehta,Kolkata,Logistics,Saurabh Sen,Closed Won,120000,2025-12-18,2025-12-20,Script B,Callback Scheduled
+LD-FY-00858,Menon Enterprises Pvt Ltd,Divya Menon,Mumbai,Healthcare,Saurabh Sen,Discovery,120000,2025-04-08,2025-04-13,Script B,Budget Freeze
+LD-FY-00859,Mehta Ventures Pvt Ltd,Nikhil Kapoor,Mumbai,Healthcare,Neha Kulkarni,Pitch Sent,60000,2026-01-17,2026-01-19,Script B,Requested Proposal
+LD-FY-00860,Gupta Systems Pvt Ltd,Nikhil Sharma,Pune,Logistics,Saurabh Sen,Pitch Sent,60000,2025-04-19,2025-04-26,Script B,Callback Scheduled
+LD-FY-00861,Patel Commerce Pvt Ltd,Ritika Iyer,Pune,Healthcare,Aman Roy,Negotiation,35000,2025-09-04,2025-09-11,Script B,Interested - Demo Booked
+LD-FY-00862,Banerjee Commerce Pvt Ltd,Meera Kapoor,Pune,E-Commerce,Saurabh Sen,New,45000,2026-07-17,2026-07-20,Script B,Not Interested
+LD-FY-00863,Kapoor Commerce Pvt Ltd,Nikhil Menon,Mumbai,Retail Distribution,Neha Kulkarni,Contacted,35000,2025-05-26,2025-05-28,Script B,Not Interested
+LD-FY-00864,Menon Systems Pvt Ltd,Siddharth Menon,Kolkata,Healthcare,Neha Kulkarni,Discovery,45000,2025-06-29,2025-07-02,Script B,Interested - Demo Booked
+LD-FY-00865,Sharma Commerce Pvt Ltd,Siddharth Menon,Hyderabad,Retail Distribution,Neha Kulkarni,Discovery,25000,2025-08-12,2025-08-14,Script B,Requested Proposal
+LD-FY-00866,Kapoor Enterprises Pvt Ltd,Divya Sen,Hyderabad,Retail Distribution,Aman Roy,Pitch Sent,60000,2025-09-24,2025-09-26,Script B,Not Interested
+LD-FY-00867,Iyer Logistics Pvt Ltd,Meera Das,Kolkata,Healthcare,Saurabh Sen,Contacted,35000,2026-11-24,2026-12-01,Script B,Not Interested
+LD-FY-00868,Gupta Technologies Pvt Ltd,Pooja Joshi,Pune,Logistics,Aman Roy,Discovery,25000,2025-06-05,2025-06-08,Script B,Requested Proposal
+LD-FY-00869,Kapoor Technologies Pvt Ltd,Nikhil Gupta,Kolkata,Healthcare,Aman Roy,New,60000,2026-03-08,2026-03-12,Script B,Not Interested
+LD-FY-00870,Bose Commerce Pvt Ltd,Ritika Joshi,Hyderabad,SaaS,Aman Roy,Pitch Sent,45000,2025-06-25,2025-06-30,Script B,Budget Freeze
+LD-FY-00871,Banerjee Solutions Pvt Ltd,Tanvi Banerjee,Mumbai,Logistics,Zoya Naushad,Contacted,35000,2025-08-05,2025-08-10,Script B,Requested Proposal
+LD-FY-00872,Menon Logistics Pvt Ltd,Karan Menon,Bengaluru,SaaS,Saurabh Sen,Contacted,35000,2025-11-14,2025-11-21,Script B,Gatekeeper / Follow-up
+LD-FY-00873,Mehta Retail Pvt Ltd,Vikram Sharma,Delhi NCR,Healthcare,Saurabh Sen,Closed Won,120000,2025-09-08,2025-09-10,Script B,Gatekeeper / Follow-up
+LD-FY-00874,Bose Technologies Pvt Ltd,Karan Bose,Hyderabad,Logistics,Saurabh Sen,Negotiation,25000,2026-03-28,2026-04-02,Script B,Not Interested
+LD-FY-00875,Iyer Systems Pvt Ltd,Nikhil Bose,Kolkata,SaaS,Saurabh Sen,Discovery,60000,2025-11-12,2025-11-18,Script B,Callback Scheduled
+LD-FY-00876,Gupta Solutions Pvt Ltd,Tanvi Sharma,Delhi NCR,SaaS,Neha Kulkarni,Closed Won,45000,2025-09-29,2025-10-06,Script B,Interested - Demo Booked
+LD-FY-00877,Das Technologies Pvt Ltd,Vikram Sharma,Mumbai,Retail Distribution,Zoya Naushad,New,35000,2026-09-28,2026-10-04,Script B,Callback Scheduled
+LD-FY-00878,Iyer Enterprises Pvt Ltd,Arjun Kapoor,Pune,E-Commerce,Zoya Naushad,Contacted,60000,2025-04-25,2025-04-27,Script B,Callback Scheduled
+LD-FY-00879,Bose Ventures Pvt Ltd,Tanvi Joshi,Hyderabad,Retail Distribution,Aman Roy,Discovery,25000,2026-10-07,2026-10-10,Script B,Not Interested
+LD-FY-00880,Das Ventures Pvt Ltd,Arjun Banerjee,Bengaluru,Healthcare,Zoya Naushad,Closed Lost,18000,2026-10-25,2026-10-27,Script B,Requested Proposal
+LD-FY-00881,Sharma Retail Pvt Ltd,Ritika Mehta,Mumbai,Retail Distribution,Aman Roy,Closed Won,45000,2026-10-25,2026-10-30,Script B,Requested Proposal
+LD-FY-00882,Bose Technologies Pvt Ltd,Nikhil Das,Pune,E-Commerce,Aman Roy,Discovery,60000,2026-01-11,2026-01-14,Script B,Interested - Demo Booked
+LD-FY-00883,Bose Logistics Pvt Ltd,Rahul Sen,Hyderabad,SaaS,Neha Kulkarni,New,18000,2026-07-21,2026-07-25,Script B,Interested - Demo Booked
+LD-FY-00884,Das Commerce Pvt Ltd,Arjun Patel,Mumbai,E-Commerce,Aman Roy,Negotiation,35000,2026-05-21,2026-05-23,Script B,Requested Proposal
+LD-FY-00885,Banerjee Ventures Pvt Ltd,Karan Kapoor,Pune,SaaS,Neha Kulkarni,Closed Lost,120000,2026-06-19,2026-06-22,Script B,Requested Proposal
+LD-FY-00886,Bose Solutions Pvt Ltd,Tanvi Banerjee,Bengaluru,Healthcare,Aman Roy,Pitch Sent,35000,2026-08-10,2026-08-17,Script B,Interested - Demo Booked
+LD-FY-00887,Gupta Systems Pvt Ltd,Vikram Kapoor,Delhi NCR,Healthcare,Aman Roy,Closed Lost,60000,2026-05-26,2026-06-02,Script B,Gatekeeper / Follow-up
+LD-FY-00888,Gupta Commerce Pvt Ltd,Ritika Joshi,Kolkata,Logistics,Aman Roy,Negotiation,60000,2026-10-09,2026-10-15,Script B,Requested Proposal
+LD-FY-00889,Bose Solutions Pvt Ltd,Ritika Das,Bengaluru,Logistics,Saurabh Sen,Closed Lost,25000,2026-05-25,2026-05-29,Script B,Requested Proposal
+LD-FY-00890,Mehta Enterprises Pvt Ltd,Ananya Sen,Mumbai,Retail Distribution,Aman Roy,Closed Lost,120000,2025-06-26,2025-07-03,Script B,Interested - Demo Booked
+LD-FY-00891,Kapoor Logistics Pvt Ltd,Arjun Patel,Hyderabad,Healthcare,Aman Roy,Contacted,45000,2026-06-01,2026-06-03,Script B,Budget Freeze
+LD-FY-00892,Patel Solutions Pvt Ltd,Tanvi Banerjee,Kolkata,SaaS,Aman Roy,Discovery,18000,2025-05-29,2025-06-02,Script B,Budget Freeze
+LD-FY-00893,Bose Ventures Pvt Ltd,Meera Banerjee,Pune,Healthcare,Neha Kulkarni,Contacted,45000,2026-02-10,2026-02-13,Script B,Interested - Demo Booked
+LD-FY-00894,Iyer Ventures Pvt Ltd,Pooja Banerjee,Pune,Healthcare,Zoya Naushad,Closed Won,35000,2025-12-05,2025-12-12,Script B,Requested Proposal
+LD-FY-00895,Menon Commerce Pvt Ltd,Divya Menon,Mumbai,Retail Distribution,Zoya Naushad,Contacted,18000,2026-05-25,2026-05-29,Script B,Interested - Demo Booked
+LD-FY-00896,Mehta Ventures Pvt Ltd,Vikram Kapoor,Bengaluru,Logistics,Zoya Naushad,Discovery,35000,2025-06-19,2025-06-24,Script B,Interested - Demo Booked
+LD-FY-00897,Banerjee Logistics Pvt Ltd,Divya Sharma,Delhi NCR,Logistics,Aman Roy,Discovery,120000,2026-04-09,2026-04-12,Script B,Interested - Demo Booked
+LD-FY-00898,Joshi Commerce Pvt Ltd,Nikhil Sen,Kolkata,Retail Distribution,Zoya Naushad,Negotiation,25000,2025-10-06,2025-10-10,Script B,Not Interested
+LD-FY-00899,Patel Solutions Pvt Ltd,Meera Iyer,Kolkata,SaaS,Zoya Naushad,Pitch Sent,25000,2025-04-20,2025-04-22,Script B,Budget Freeze
+LD-FY-00900,Sen Ventures Pvt Ltd,Meera Sharma,Hyderabad,SaaS,Neha Kulkarni,Negotiation,25000,2026-09-24,2026-09-28,Script B,Requested Proposal
+LD-FY-00901,Banerjee Systems Pvt Ltd,Karan Mehta,Kolkata,Logistics,Saurabh Sen,Contacted,18000,2026-06-08,2026-06-14,Script B,Interested - Demo Booked
+LD-FY-00902,Bose Solutions Pvt Ltd,Rahul Iyer,Hyderabad,SaaS,Zoya Naushad,Closed Lost,35000,2026-10-17,2026-10-24,Script B,Callback Scheduled
+LD-FY-00903,Kapoor Technologies Pvt Ltd,Karan Sen,Bengaluru,E-Commerce,Zoya Naushad,Negotiation,60000,2025-04-24,2025-04-27,Script B,Callback Scheduled
+LD-FY-00904,Patel Enterprises Pvt Ltd,Ritika Kapoor,Bengaluru,E-Commerce,Aman Roy,Pitch Sent,35000,2026-11-23,2026-11-30,Script B,Requested Proposal
+LD-FY-00905,Bose Ventures Pvt Ltd,Rahul Banerjee,Pune,Healthcare,Zoya Naushad,Discovery,120000,2026-07-24,2026-07-29,Script B,Callback Scheduled
+LD-FY-00906,Das Solutions Pvt Ltd,Meera Patel,Pune,E-Commerce,Aman Roy,Closed Lost,85000,2026-04-25,2026-04-29,Script B,Not Interested
+LD-FY-00907,Das Ventures Pvt Ltd,Karan Das,Kolkata,SaaS,Zoya Naushad,New,25000,2026-03-08,2026-03-13,Script B,Not Interested
+LD-FY-00908,Das Solutions Pvt Ltd,Pooja Patel,Mumbai,E-Commerce,Neha Kulkarni,New,35000,2026-01-07,2026-01-10,Script B,Requested Proposal
+LD-FY-00909,Mehta Technologies Pvt Ltd,Siddharth Patel,Mumbai,Logistics,Zoya Naushad,Closed Lost,25000,2025-07-23,2025-07-25,Script B,Interested - Demo Booked
+LD-FY-00910,Bose Commerce Pvt Ltd,Ananya Menon,Mumbai,Logistics,Saurabh Sen,Closed Won,85000,2025-11-09,2025-11-12,Script B,Callback Scheduled
+LD-FY-00911,Menon Ventures Pvt Ltd,Ananya Iyer,Pune,Retail Distribution,Saurabh Sen,New,18000,2025-09-20,2025-09-25,Script B,Not Interested
+LD-FY-00912,Sharma Systems Pvt Ltd,Ananya Joshi,Delhi NCR,Healthcare,Aman Roy,Negotiation,18000,2025-11-24,2025-11-30,Script B,Callback Scheduled
+LD-FY-00913,Das Ventures Pvt Ltd,Ritika Joshi,Bengaluru,SaaS,Saurabh Sen,Discovery,18000,2025-10-06,2025-10-08,Script B,Gatekeeper / Follow-up
+LD-FY-00914,Sen Solutions Pvt Ltd,Vikram Joshi,Kolkata,EdTech,Zoya Naushad,Pitch Sent,18000,2026-06-21,2026-06-24,Script B,Budget Freeze
+LD-FY-00915,Bose Systems Pvt Ltd,Pooja Joshi,Hyderabad,SaaS,Aman Roy,Pitch Sent,18000,2026-08-20,2026-08-26,Script B,Interested - Demo Booked
+LD-FY-00916,Sharma Systems Pvt Ltd,Siddharth Sen,Hyderabad,Logistics,Saurabh Sen,New,60000,2026-08-01,2026-08-06,Script B,Gatekeeper / Follow-up
+LD-FY-00917,Iyer Commerce Pvt Ltd,Tanvi Sen,Delhi NCR,SaaS,Neha Kulkarni,Pitch Sent,120000,2025-05-06,2025-05-10,Script B,Interested - Demo Booked
+LD-FY-00918,Kapoor Solutions Pvt Ltd,Pooja Sharma,Hyderabad,EdTech,Zoya Naushad,Closed Lost,25000,2025-07-27,2025-07-31,Script B,Requested Proposal
+LD-FY-00919,Bose Ventures Pvt Ltd,Tanvi Sharma,Delhi NCR,Healthcare,Zoya Naushad,Pitch Sent,120000,2026-07-02,2026-07-05,Script B,Callback Scheduled
+LD-FY-00920,Bose Systems Pvt Ltd,Ritika Sharma,Bengaluru,EdTech,Saurabh Sen,Discovery,120000,2026-01-18,2026-01-24,Script B,Gatekeeper / Follow-up
+LD-FY-00921,Sharma Retail Pvt Ltd,Karan Banerjee,Delhi NCR,Retail Distribution,Saurabh Sen,Contacted,25000,2026-05-24,2026-05-28,Script B,Interested - Demo Booked
+LD-FY-00922,Kapoor Solutions Pvt Ltd,Siddharth Kapoor,Pune,E-Commerce,Aman Roy,Closed Won,85000,2025-05-20,2025-05-26,Script B,Gatekeeper / Follow-up
+LD-FY-00923,Sharma Enterprises Pvt Ltd,Nikhil Menon,Mumbai,E-Commerce,Neha Kulkarni,New,45000,2026-07-01,2026-07-07,Script B,Not Interested
+LD-FY-00924,Banerjee Enterprises Pvt Ltd,Rahul Das,Kolkata,SaaS,Aman Roy,Closed Won,60000,2025-08-15,2025-08-21,Script B,Callback Scheduled
+LD-FY-00925,Sharma Technologies Pvt Ltd,Divya Kapoor,Pune,E-Commerce,Zoya Naushad,Pitch Sent,60000,2025-12-16,2025-12-23,Script B,Requested Proposal
+LD-FY-00926,Sen Logistics Pvt Ltd,Siddharth Sharma,Delhi NCR,Healthcare,Neha Kulkarni,Negotiation,60000,2025-07-02,2025-07-05,Script B,Budget Freeze
+LD-FY-00927,Banerjee Ventures Pvt Ltd,Meera Iyer,Hyderabad,E-Commerce,Aman Roy,Discovery,35000,2026-03-29,2026-03-31,Script B,Not Interested
+LD-FY-00928,Menon Technologies Pvt Ltd,Ritika Sen,Hyderabad,EdTech,Neha Kulkarni,Negotiation,85000,2026-10-17,2026-10-21,Script B,Budget Freeze
+LD-FY-00929,Banerjee Systems Pvt Ltd,Ananya Sen,Delhi NCR,EdTech,Zoya Naushad,Closed Lost,120000,2026-07-23,2026-07-25,Script B,Budget Freeze
+LD-FY-00930,Iyer Solutions Pvt Ltd,Siddharth Sen,Mumbai,SaaS,Neha Kulkarni,Closed Lost,60000,2025-10-16,2025-10-18,Script B,Interested - Demo Booked
+LD-FY-00931,Gupta Systems Pvt Ltd,Karan Bose,Bengaluru,E-Commerce,Saurabh Sen,Pitch Sent,25000,2026-01-17,2026-01-20,Script B,Gatekeeper / Follow-up
+LD-FY-00932,Bose Ventures Pvt Ltd,Pooja Joshi,Delhi NCR,Healthcare,Aman Roy,Pitch Sent,45000,2025-04-08,2025-04-13,Script B,Gatekeeper / Follow-up
+LD-FY-00933,Patel Logistics Pvt Ltd,Ritika Menon,Kolkata,Retail Distribution,Neha Kulkarni,Pitch Sent,25000,2025-10-31,2025-11-04,Script B,Requested Proposal
+LD-FY-00934,Menon Enterprises Pvt Ltd,Siddharth Sen,Delhi NCR,Logistics,Aman Roy,Contacted,35000,2025-09-15,2025-09-20,Script B,Not Interested
+LD-FY-00935,Kapoor Solutions Pvt Ltd,Divya Iyer,Kolkata,SaaS,Neha Kulkarni,New,18000,2026-01-25,2026-01-31,Script B,Budget Freeze
+LD-FY-00936,Menon Ventures Pvt Ltd,Rahul Iyer,Bengaluru,EdTech,Saurabh Sen,New,18000,2025-12-24,2025-12-30,Script B,Gatekeeper / Follow-up
+LD-FY-00937,Bose Enterprises Pvt Ltd,Rahul Sen,Delhi NCR,E-Commerce,Aman Roy,New,60000,2026-03-04,2026-03-10,Script B,Requested Proposal
+LD-FY-00938,Mehta Ventures Pvt Ltd,Divya Patel,Delhi NCR,Retail Distribution,Zoya Naushad,Contacted,60000,2026-09-07,2026-09-13,Script B,Gatekeeper / Follow-up
+LD-FY-00939,Menon Enterprises Pvt Ltd,Karan Kapoor,Pune,SaaS,Saurabh Sen,Contacted,25000,2026-01-10,2026-01-15,Script B,Callback Scheduled
+LD-FY-00940,Kapoor Ventures Pvt Ltd,Rahul Patel,Pune,SaaS,Saurabh Sen,Contacted,18000,2025-04-19,2025-04-26,Script B,Not Interested
+LD-FY-00941,Das Systems Pvt Ltd,Divya Iyer,Delhi NCR,EdTech,Saurabh Sen,Closed Won,45000,2025-04-22,2025-04-24,Script B,Interested - Demo Booked
+LD-FY-00942,Patel Commerce Pvt Ltd,Vikram Kapoor,Bengaluru,SaaS,Zoya Naushad,Contacted,85000,2025-12-21,2025-12-27,Script B,Not Interested
+LD-FY-00943,Mehta Systems Pvt Ltd,Nikhil Gupta,Hyderabad,SaaS,Neha Kulkarni,Pitch Sent,35000,2026-10-27,2026-11-03,Script B,Budget Freeze
+LD-FY-00944,Bose Solutions Pvt Ltd,Pooja Iyer,Kolkata,E-Commerce,Neha Kulkarni,Closed Won,25000,2026-05-25,2026-05-29,Script B,Requested Proposal
+LD-FY-00945,Iyer Technologies Pvt Ltd,Arjun Joshi,Pune,Healthcare,Aman Roy,New,18000,2025-09-27,2025-09-30,Script B,Gatekeeper / Follow-up
+LD-FY-00946,Gupta Retail Pvt Ltd,Ritika Menon,Delhi NCR,EdTech,Aman Roy,Contacted,120000,2025-07-25,2025-07-30,Script B,Callback Scheduled
+LD-FY-00947,Das Ventures Pvt Ltd,Meera Menon,Hyderabad,EdTech,Neha Kulkarni,New,60000,2025-10-11,2025-10-17,Script B,Requested Proposal
+LD-FY-00948,Iyer Logistics Pvt Ltd,Rahul Bose,Bengaluru,EdTech,Saurabh Sen,Contacted,45000,2025-10-21,2025-10-23,Script B,Budget Freeze
+LD-FY-00949,Patel Technologies Pvt Ltd,Nikhil Sharma,Bengaluru,E-Commerce,Saurabh Sen,Contacted,120000,2025-06-20,2025-06-23,Script B,Requested Proposal
+LD-FY-00950,Menon Commerce Pvt Ltd,Karan Bose,Delhi NCR,EdTech,Neha Kulkarni,Discovery,35000,2026-08-12,2026-08-17,Script B,Callback Scheduled
+LD-FY-00951,Banerjee Solutions Pvt Ltd,Tanvi Menon,Kolkata,EdTech,Neha Kulkarni,Closed Won,25000,2026-02-21,2026-02-25,Script B,Requested Proposal
+LD-FY-00952,Banerjee Ventures Pvt Ltd,Meera Patel,Mumbai,E-Commerce,Neha Kulkarni,Contacted,35000,2025-11-01,2025-11-07,Script B,Callback Scheduled
+LD-FY-00953,Sharma Commerce Pvt Ltd,Divya Sen,Mumbai,Retail Distribution,Saurabh Sen,Negotiation,85000,2025-10-18,2025-10-22,Script B,Gatekeeper / Follow-up
+LD-FY-00954,Joshi Commerce Pvt Ltd,Vikram Joshi,Pune,Healthcare,Aman Roy,New,120000,2026-10-09,2026-10-11,Script B,Requested Proposal
+LD-FY-00955,Kapoor Systems Pvt Ltd,Divya Bose,Bengaluru,Logistics,Aman Roy,Contacted,85000,2025-12-24,2025-12-29,Script B,Not Interested
+LD-FY-00956,Bose Technologies Pvt Ltd,Vikram Mehta,Mumbai,SaaS,Zoya Naushad,Contacted,18000,2025-05-16,2025-05-22,Script B,Requested Proposal
+LD-FY-00957,Das Technologies Pvt Ltd,Arjun Iyer,Kolkata,Logistics,Saurabh Sen,Closed Won,18000,2026-05-04,2026-05-09,Script B,Interested - Demo Booked
+LD-FY-00958,Patel Retail Pvt Ltd,Nikhil Banerjee,Pune,EdTech,Aman Roy,Contacted,35000,2025-06-12,2025-06-19,Script B,Gatekeeper / Follow-up
+LD-FY-00959,Joshi Enterprises Pvt Ltd,Ananya Gupta,Kolkata,SaaS,Zoya Naushad,Closed Won,120000,2026-09-23,2026-09-27,Script B,Requested Proposal
+LD-FY-00960,Menon Commerce Pvt Ltd,Arjun Sharma,Mumbai,Healthcare,Aman Roy,Negotiation,25000,2025-04-27,2025-05-04,Script B,Not Interested
+LD-FY-00961,Banerjee Technologies Pvt Ltd,Ritika Banerjee,Hyderabad,EdTech,Zoya Naushad,Pitch Sent,60000,2026-02-13,2026-02-19,Script B,Requested Proposal
+LD-FY-00962,Sen Solutions Pvt Ltd,Karan Menon,Kolkata,Logistics,Neha Kulkarni,Discovery,45000,2026-03-12,2026-03-17,Script B,Gatekeeper / Follow-up
+LD-FY-00963,Menon Technologies Pvt Ltd,Meera Sharma,Kolkata,EdTech,Neha Kulkarni,Negotiation,18000,2025-08-03,2025-08-08,Script B,Budget Freeze
+LD-FY-00964,Joshi Commerce Pvt Ltd,Karan Sharma,Bengaluru,Retail Distribution,Neha Kulkarni,Discovery,45000,2025-11-05,2025-11-07,Script B,Not Interested
+LD-FY-00965,Bose Enterprises Pvt Ltd,Vikram Menon,Bengaluru,E-Commerce,Zoya Naushad,Pitch Sent,120000,2026-05-06,2026-05-12,Script B,Callback Scheduled
+LD-FY-00966,Kapoor Logistics Pvt Ltd,Tanvi Banerjee,Bengaluru,EdTech,Saurabh Sen,Contacted,25000,2025-10-13,2025-10-20,Script B,Not Interested
+LD-FY-00967,Kapoor Systems Pvt Ltd,Divya Banerjee,Pune,Healthcare,Neha Kulkarni,Negotiation,120000,2026-07-30,2026-08-06,Script B,Gatekeeper / Follow-up
+LD-FY-00968,Menon Logistics Pvt Ltd,Karan Patel,Kolkata,Logistics,Aman Roy,Contacted,35000,2026-11-17,2026-11-19,Script B,Callback Scheduled
+LD-FY-00969,Kapoor Retail Pvt Ltd,Meera Patel,Kolkata,Healthcare,Zoya Naushad,Discovery,45000,2025-10-04,2025-10-06,Script B,Budget Freeze
+LD-FY-00970,Kapoor Logistics Pvt Ltd,Karan Banerjee,Kolkata,SaaS,Saurabh Sen,Discovery,45000,2026-07-29,2026-08-04,Script B,Requested Proposal
+LD-FY-00971,Joshi Solutions Pvt Ltd,Tanvi Iyer,Hyderabad,Healthcare,Zoya Naushad,New,85000,2025-05-16,2025-05-23,Script B,Not Interested
+LD-FY-00972,Kapoor Systems Pvt Ltd,Divya Bose,Pune,Logistics,Zoya Naushad,Contacted,35000,2026-01-04,2026-01-11,Script B,Requested Proposal
+LD-FY-00973,Iyer Technologies Pvt Ltd,Tanvi Das,Hyderabad,E-Commerce,Aman Roy,Negotiation,120000,2026-08-20,2026-08-26,Script B,Interested - Demo Booked
+LD-FY-00974,Menon Commerce Pvt Ltd,Arjun Bose,Delhi NCR,SaaS,Neha Kulkarni,Closed Lost,60000,2026-03-10,2026-03-14,Script B,Callback Scheduled
+LD-FY-00975,Iyer Solutions Pvt Ltd,Arjun Menon,Hyderabad,SaaS,Zoya Naushad,Contacted,120000,2025-04-21,2025-04-26,Script B,Not Interested
+LD-FY-00976,Das Technologies Pvt Ltd,Ananya Bose,Kolkata,SaaS,Aman Roy,New,120000,2026-10-21,2026-10-28,Script B,Requested Proposal
+LD-FY-00977,Kapoor Commerce Pvt Ltd,Vikram Kapoor,Mumbai,SaaS,Zoya Naushad,Discovery,45000,2026-10-22,2026-10-25,Script B,Interested - Demo Booked
+LD-FY-00978,Menon Technologies Pvt Ltd,Arjun Mehta,Pune,Retail Distribution,Saurabh Sen,Closed Lost,18000,2026-05-05,2026-05-07,Script B,Requested Proposal
+LD-FY-00979,Kapoor Solutions Pvt Ltd,Pooja Banerjee,Kolkata,Retail Distribution,Aman Roy,Pitch Sent,85000,2026-06-05,2026-06-08,Script B,Gatekeeper / Follow-up
+LD-FY-00980,Sen Retail Pvt Ltd,Arjun Sen,Mumbai,E-Commerce,Saurabh Sen,Negotiation,60000,2025-05-02,2025-05-05,Script B,Gatekeeper / Follow-up
+LD-FY-00981,Joshi Systems Pvt Ltd,Karan Kapoor,Mumbai,Retail Distribution,Saurabh Sen,Closed Won,18000,2026-01-17,2026-01-20,Script B,Gatekeeper / Follow-up
+LD-FY-00982,Kapoor Systems Pvt Ltd,Meera Sharma,Hyderabad,E-Commerce,Saurabh Sen,Negotiation,60000,2026-08-13,2026-08-20,Script B,Requested Proposal
+LD-FY-00983,Menon Logistics Pvt Ltd,Karan Menon,Bengaluru,SaaS,Aman Roy,Contacted,18000,2026-02-14,2026-02-16,Script B,Interested - Demo Booked
+LD-FY-00984,Sen Technologies Pvt Ltd,Karan Mehta,Bengaluru,Logistics,Aman Roy,Closed Won,45000,2026-08-13,2026-08-16,Script B,Interested - Demo Booked
+LD-FY-00985,Sen Retail Pvt Ltd,Ananya Das,Hyderabad,Logistics,Saurabh Sen,Contacted,18000,2026-09-21,2026-09-25,Script B,Callback Scheduled
+LD-FY-00986,Sen Solutions Pvt Ltd,Nikhil Mehta,Bengaluru,SaaS,Neha Kulkarni,Discovery,25000,2025-12-12,2025-12-19,Script B,Callback Scheduled
+LD-FY-00987,Joshi Solutions Pvt Ltd,Siddharth Bose,Kolkata,Retail Distribution,Saurabh Sen,Contacted,85000,2025-09-02,2025-09-08,Script B,Gatekeeper / Follow-up
+LD-FY-00988,Bose Retail Pvt Ltd,Ritika Banerjee,Hyderabad,Healthcare,Neha Kulkarni,Closed Won,35000,2025-05-24,2025-05-29,Script B,Callback Scheduled
+LD-FY-00989,Kapoor Technologies Pvt Ltd,Nikhil Das,Pune,Healthcare,Neha Kulkarni,Pitch Sent,35000,2025-11-10,2025-11-14,Script B,Gatekeeper / Follow-up
+LD-FY-00990,Menon Logistics Pvt Ltd,Ritika Gupta,Mumbai,Healthcare,Aman Roy,Discovery,18000,2026-05-05,2026-05-10,Script B,Not Interested
+LD-FY-00991,Sen Retail Pvt Ltd,Tanvi Kapoor,Mumbai,Healthcare,Aman Roy,New,60000,2025-04-07,2025-04-13,Script B,Requested Proposal
+LD-FY-00992,Banerjee Commerce Pvt Ltd,Ritika Joshi,Pune,EdTech,Neha Kulkarni,Discovery,45000,2026-05-04,2026-05-10,Script B,Interested - Demo Booked
+LD-FY-00993,Menon Logistics Pvt Ltd,Rahul Gupta,Kolkata,EdTech,Saurabh Sen,Negotiation,60000,2025-07-30,2025-08-05,Script B,Not Interested
+LD-FY-00994,Joshi Ventures Pvt Ltd,Ritika Mehta,Mumbai,E-Commerce,Zoya Naushad,Pitch Sent,18000,2025-05-28,2025-06-02,Script B,Requested Proposal
+LD-FY-00995,Sen Commerce Pvt Ltd,Nikhil Joshi,Pune,E-Commerce,Neha Kulkarni,Discovery,120000,2025-07-27,2025-08-03,Script B,Callback Scheduled
+LD-FY-00996,Das Commerce Pvt Ltd,Rahul Patel,Pune,E-Commerce,Saurabh Sen,Contacted,18000,2026-09-26,2026-09-29,Script B,Not Interested
+LD-FY-00997,Bose Ventures Pvt Ltd,Siddharth Gupta,Hyderabad,SaaS,Neha Kulkarni,Pitch Sent,35000,2026-05-14,2026-05-17,Script B,Requested Proposal
+LD-FY-00998,Kapoor Retail Pvt Ltd,Pooja Menon,Mumbai,SaaS,Saurabh Sen,Closed Lost,120000,2025-10-22,2025-10-29,Script B,Callback Scheduled
+LD-FY-00999,Banerjee Technologies Pvt Ltd,Ananya Gupta,Hyderabad,Retail Distribution,Neha Kulkarni,Closed Lost,25000,2026-01-07,2026-01-11,Script B,Gatekeeper / Follow-up
+LD-FY-01000,Das Enterprises Pvt Ltd,Ananya Menon,Hyderabad,EdTech,Aman Roy,Discovery,25000,2025-07-30,2025-08-04,Script B,Callback Scheduled
+LD-FY-01001,Iyer Enterprises Pvt Ltd,Meera Mehta,Mumbai,Healthcare,Saurabh Sen,Pitch Sent,25000,2025-06-07,2025-06-11,Script B,Gatekeeper / Follow-up
+LD-FY-01002,Sharma Solutions Pvt Ltd,Ritika Bose,Hyderabad,SaaS,Saurabh Sen,Contacted,45000,2026-08-31,2026-09-06,Script B,Interested - Demo Booked
+LD-FY-01003,Sen Technologies Pvt Ltd,Tanvi Patel,Hyderabad,SaaS,Neha Kulkarni,Pitch Sent,85000,2025-10-16,2025-10-18,Script B,Gatekeeper / Follow-up
+LD-FY-01004,Kapoor Technologies Pvt Ltd,Ritika Gupta,Kolkata,SaaS,Zoya Naushad,Closed Won,25000,2026-10-08,2026-10-13,Script B,Budget Freeze
+LD-FY-01005,Mehta Solutions Pvt Ltd,Tanvi Banerjee,Pune,Retail Distribution,Aman Roy,Discovery,18000,2025-05-27,2025-05-31,Script B,Interested - Demo Booked
+LD-FY-01006,Gupta Retail Pvt Ltd,Siddharth Kapoor,Kolkata,Healthcare,Aman Roy,Discovery,35000,2026-05-15,2026-05-21,Script B,Budget Freeze
+LD-FY-01007,Sharma Commerce Pvt Ltd,Arjun Banerjee,Hyderabad,EdTech,Saurabh Sen,Negotiation,45000,2025-11-04,2025-11-08,Script B,Budget Freeze
+LD-FY-01008,Iyer Technologies Pvt Ltd,Arjun Bose,Bengaluru,Retail Distribution,Aman Roy,Discovery,60000,2025-12-22,2025-12-25,Script B,Budget Freeze
+LD-FY-01009,Banerjee Retail Pvt Ltd,Ritika Menon,Hyderabad,Healthcare,Zoya Naushad,Pitch Sent,18000,2026-10-28,2026-10-30,Script B,Requested Proposal
+LD-FY-01010,Das Technologies Pvt Ltd,Rahul Menon,Hyderabad,Healthcare,Neha Kulkarni,New,35000,2026-09-19,2026-09-24,Script B,Budget Freeze
+LD-FY-01011,Banerjee Systems Pvt Ltd,Divya Mehta,Delhi NCR,E-Commerce,Aman Roy,Pitch Sent,25000,2026-10-27,2026-10-29,Script B,Not Interested
+LD-FY-01012,Gupta Systems Pvt Ltd,Nikhil Bose,Delhi NCR,SaaS,Neha Kulkarni,Contacted,18000,2026-02-17,2026-02-21,Script B,Interested - Demo Booked
+LD-FY-01013,Mehta Solutions Pvt Ltd,Ananya Joshi,Delhi NCR,Retail Distribution,Neha Kulkarni,Negotiation,25000,2026-06-07,2026-06-10,Script B,Gatekeeper / Follow-up
+LD-FY-01014,Menon Ventures Pvt Ltd,Karan Bose,Pune,EdTech,Neha Kulkarni,Pitch Sent,60000,2026-06-09,2026-06-16,Script B,Gatekeeper / Follow-up
+LD-FY-01015,Patel Enterprises Pvt Ltd,Tanvi Gupta,Pune,Retail Distribution,Aman Roy,Negotiation,85000,2026-11-01,2026-11-08,Script B,Callback Scheduled
+LD-FY-01016,Patel Logistics Pvt Ltd,Ananya Sharma,Hyderabad,E-Commerce,Neha Kulkarni,New,35000,2026-05-13,2026-05-20,Script B,Callback Scheduled
+LD-FY-01017,Sen Commerce Pvt Ltd,Pooja Sen,Pune,Retail Distribution,Saurabh Sen,Discovery,60000,2025-08-25,2025-09-01,Script B,Callback Scheduled
+LD-FY-01018,Banerjee Systems Pvt Ltd,Pooja Das,Pune,EdTech,Zoya Naushad,Discovery,120000,2026-05-27,2026-06-03,Script B,Not Interested
+LD-FY-01019,Das Solutions Pvt Ltd,Arjun Banerjee,Mumbai,SaaS,Aman Roy,Discovery,45000,2026-06-28,2026-07-05,Script B,Not Interested
+LD-FY-01020,Sen Systems Pvt Ltd,Divya Kapoor,Pune,SaaS,Zoya Naushad,Contacted,120000,2025-05-27,2025-05-30,Script B,Not Interested
+LD-FY-01021,Kapoor Retail Pvt Ltd,Arjun Das,Bengaluru,E-Commerce,Neha Kulkarni,Negotiation,85000,2026-03-19,2026-03-23,Script B,Gatekeeper / Follow-up
+LD-FY-01022,Menon Commerce Pvt Ltd,Tanvi Sen,Mumbai,EdTech,Neha Kulkarni,Pitch Sent,60000,2025-11-15,2025-11-20,Script B,Requested Proposal
+LD-FY-01023,Gupta Logistics Pvt Ltd,Karan Das,Bengaluru,SaaS,Saurabh Sen,Closed Won,25000,2026-07-10,2026-07-16,Script B,Not Interested
+LD-FY-01024,Patel Commerce Pvt Ltd,Karan Sharma,Pune,Retail Distribution,Saurabh Sen,Closed Won,60000,2025-06-27,2025-07-01,Script B,Gatekeeper / Follow-up
+LD-FY-01025,Sen Retail Pvt Ltd,Tanvi Sharma,Mumbai,EdTech,Zoya Naushad,Contacted,85000,2025-12-16,2025-12-21,Script B,Gatekeeper / Follow-up
+LD-FY-01026,Sharma Systems Pvt Ltd,Ritika Gupta,Kolkata,E-Commerce,Aman Roy,Contacted,45000,2026-07-04,2026-07-08,Script B,Requested Proposal
+LD-FY-01027,Patel Retail Pvt Ltd,Ananya Joshi,Hyderabad,Retail Distribution,Zoya Naushad,Negotiation,35000,2026-11-23,2026-11-28,Script B,Gatekeeper / Follow-up
+LD-FY-01028,Iyer Systems Pvt Ltd,Karan Iyer,Delhi NCR,SaaS,Neha Kulkarni,Contacted,25000,2025-08-08,2025-08-14,Script B,Gatekeeper / Follow-up
+LD-FY-01029,Gupta Retail Pvt Ltd,Ananya Joshi,Hyderabad,E-Commerce,Zoya Naushad,Contacted,35000,2025-11-24,2025-11-29,Script B,Requested Proposal
+LD-FY-01030,Patel Commerce Pvt Ltd,Siddharth Menon,Pune,Healthcare,Aman Roy,Closed Won,25000,2026-01-14,2026-01-19,Script B,Interested - Demo Booked
+LD-FY-01031,Banerjee Logistics Pvt Ltd,Divya Bose,Bengaluru,Logistics,Aman Roy,Discovery,60000,2026-02-13,2026-02-15,Script B,Interested - Demo Booked
+LD-FY-01032,Menon Enterprises Pvt Ltd,Vikram Sen,Pune,SaaS,Aman Roy,Contacted,120000,2025-12-30,2026-01-01,Script B,Callback Scheduled
+LD-FY-01033,Gupta Ventures Pvt Ltd,Ananya Gupta,Hyderabad,Logistics,Saurabh Sen,Contacted,45000,2026-06-06,2026-06-08,Script B,Requested Proposal
+LD-FY-01034,Kapoor Systems Pvt Ltd,Pooja Kapoor,Hyderabad,Healthcare,Saurabh Sen,Closed Won,85000,2026-05-22,2026-05-25,Script B,Not Interested
+LD-FY-01035,Menon Ventures Pvt Ltd,Siddharth Iyer,Delhi NCR,Logistics,Aman Roy,Negotiation,25000,2026-05-27,2026-06-02,Script B,Callback Scheduled
+LD-FY-01036,Banerjee Logistics Pvt Ltd,Tanvi Das,Kolkata,Logistics,Saurabh Sen,Closed Lost,25000,2026-11-07,2026-11-14,Script B,Gatekeeper / Follow-up
+LD-FY-01037,Gupta Commerce Pvt Ltd,Divya Sen,Bengaluru,EdTech,Neha Kulkarni,Pitch Sent,85000,2025-05-06,2025-05-13,Script B,Not Interested
+LD-FY-01038,Mehta Commerce Pvt Ltd,Tanvi Sharma,Hyderabad,Retail Distribution,Neha Kulkarni,Discovery,120000,2026-01-05,2026-01-08,Script B,Requested Proposal
+LD-FY-01039,Gupta Commerce Pvt Ltd,Tanvi Kapoor,Bengaluru,E-Commerce,Saurabh Sen,Closed Lost,25000,2025-04-18,2025-04-25,Script B,Budget Freeze
+LD-FY-01040,Das Logistics Pvt Ltd,Pooja Bose,Kolkata,E-Commerce,Neha Kulkarni,Contacted,60000,2026-05-08,2026-05-14,Script B,Requested Proposal
+LD-FY-01041,Gupta Systems Pvt Ltd,Ritika Kapoor,Delhi NCR,Retail Distribution,Zoya Naushad,Contacted,18000,2025-08-04,2025-08-09,Script B,Budget Freeze
+LD-FY-01042,Joshi Systems Pvt Ltd,Karan Menon,Hyderabad,Logistics,Neha Kulkarni,Contacted,85000,2025-06-26,2025-07-02,Script B,Callback Scheduled
+LD-FY-01043,Sharma Systems Pvt Ltd,Arjun Menon,Mumbai,SaaS,Neha Kulkarni,Contacted,60000,2025-06-02,2025-06-09,Script B,Not Interested
+LD-FY-01044,Sen Commerce Pvt Ltd,Meera Gupta,Mumbai,E-Commerce,Zoya Naushad,Closed Lost,60000,2025-11-15,2025-11-17,Script B,Requested Proposal
+LD-FY-01045,Patel Systems Pvt Ltd,Pooja Iyer,Mumbai,Retail Distribution,Saurabh Sen,Negotiation,120000,2025-05-21,2025-05-24,Script B,Callback Scheduled
+LD-FY-01046,Bose Enterprises Pvt Ltd,Meera Bose,Pune,Healthcare,Saurabh Sen,Negotiation,85000,2026-08-04,2026-08-10,Script B,Callback Scheduled
+LD-FY-01047,Kapoor Enterprises Pvt Ltd,Siddharth Patel,Delhi NCR,Healthcare,Aman Roy,Pitch Sent,25000,2025-09-11,2025-09-15,Script B,Interested - Demo Booked
+LD-FY-01048,Bose Retail Pvt Ltd,Ritika Iyer,Mumbai,EdTech,Saurabh Sen,Closed Won,45000,2026-03-22,2026-03-26,Script B,Budget Freeze
+LD-FY-01049,Sharma Retail Pvt Ltd,Vikram Banerjee,Kolkata,EdTech,Neha Kulkarni,Closed Won,35000,2026-06-12,2026-06-15,Script B,Budget Freeze
+LD-FY-01050,Sharma Solutions Pvt Ltd,Karan Iyer,Bengaluru,EdTech,Zoya Naushad,Contacted,85000,2026-03-31,2026-04-03,Script B,Interested - Demo Booked

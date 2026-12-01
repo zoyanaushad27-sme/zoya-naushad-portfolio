@@ -1,0 +1,6 @@
+Category,SLA_Target_Hours,Priority_Tier,Escalation_Owner
+Billing & Invoices,4,High,Finance & Billing Desk
+Account Onboarding,12,Medium,Customer Success Team
+Contract Renewal,24,Medium,Renewals Specialist
+Technical Issue,8,High,L2 Tech Support
+General Query,16,Low,Frontline Support

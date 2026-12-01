@@ -1,0 +1,1801 @@
+Ticket_ID,Date,Channel,Category,Agent_Name,First_Response_Mins,Resolution_Hours,Escalated,FCR,CSAT_Score
+TKT-FY-00001,2026-04-25,Inbound Call,Technical Issue,Rohan Chatterjee,9,9.2,No,Yes,
+TKT-FY-00002,2025-05-27,Inbound Call,General Query,Zoya Naushad,19,10.4,No,Yes,5
+TKT-FY-00003,2025-04-04,Inbound Call,Account Onboarding,Priya Nair,10,11.0,No,No,5
+TKT-FY-00004,2026-04-03,Inbound Call,Technical Issue,Sneha Das,5,3.4,No,Yes,5
+TKT-FY-00005,2026-03-18,Chat,Billing & Invoices,Faizan Ali,9,3.7,No,Yes,4
+TKT-FY-00006,2026-08-21,Inbound Call,General Query,Rohan Chatterjee,10,10.9,No,Yes,4
+TKT-FY-00007,2026-01-07,Inbound Call,Contract Renewal,Faizan Ali,19,9.0,No,No,5
+TKT-FY-00008,2025-12-01,Inbound Call,Billing & Invoices,Sneha Das,12,6.0,No,No,3
+TKT-FY-00009,2026-02-23,Chat,Account Onboarding,Sneha Das,14,11.4,No,Yes,5
+TKT-FY-00010,2025-07-02,Inbound Call,Technical Issue,Ankit Verma,21,11.1,No,Yes,1
+TKT-FY-00011,2026-06-14,Chat,Contract Renewal,Priya Nair,22,8.4,No,No,5
+TKT-FY-00012,2026-11-13,Inbound Call,General Query,Zoya Naushad,22,10.3,No,No,4
+TKT-FY-00013,2026-07-19,Email,Contract Renewal,Sneha Das,107,4.7,No,Yes,4
+TKT-FY-00014,2025-08-25,Email,Contract Renewal,Zoya Naushad,149,22.4,No,No,5
+TKT-FY-00015,2025-07-10,Email,Technical Issue,Ankit Verma,79,5.9,No,Yes,5
+TKT-FY-00016,2025-11-14,Email,General Query,Rohan Chatterjee,82,16.8,Yes,No,1
+TKT-FY-00017,2026-06-05,Inbound Call,Billing & Invoices,Zoya Naushad,12,5.2,No,No,3
+TKT-FY-00018,2026-01-13,Outbound Follow-up,Technical Issue,Rohan Chatterjee,49,11.4,Yes,No,3
+TKT-FY-00019,2026-05-15,Chat,Billing & Invoices,Ankit Verma,12,0.8,No,Yes,3
+TKT-FY-00020,2026-01-07,Inbound Call,General Query,Sneha Das,5,30.4,No,Yes,2
+TKT-FY-00021,2026-01-21,Inbound Call,Technical Issue,Zoya Naushad,7,7.5,No,Yes,4
+TKT-FY-00022,2026-11-04,Email,Account Onboarding,Ankit Verma,64,3.4,Yes,No,3
+TKT-FY-00023,2025-10-08,Inbound Call,Account Onboarding,Sneha Das,18,11.0,No,Yes,5
+TKT-FY-00024,2025-08-21,Inbound Call,Contract Renewal,Sneha Das,9,3.2,No,Yes,4
+TKT-FY-00025,2025-09-06,Chat,Account Onboarding,Rohan Chatterjee,10,8.1,No,Yes,3
+TKT-FY-00026,2026-01-05,Email,Contract Renewal,Zoya Naushad,162,7.8,No,Yes,4
+TKT-FY-00027,2025-07-06,Email,Account Onboarding,Sneha Das,192,8.0,No,Yes,5
+TKT-FY-00028,2025-09-09,Inbound Call,Technical Issue,Rohan Chatterjee,10,2.2,No,Yes,4
+TKT-FY-00029,2025-09-01,Inbound Call,Billing & Invoices,Ankit Verma,10,5.5,Yes,No,2
+TKT-FY-00030,2025-12-25,Chat,General Query,Zoya Naushad,5,28.8,No,Yes,1
+TKT-FY-00031,2025-06-17,Inbound Call,General Query,Zoya Naushad,13,5.0,No,Yes,4
+TKT-FY-00032,2026-04-13,Inbound Call,Contract Renewal,Rohan Chatterjee,7,18.9,No,No,4
+TKT-FY-00033,2026-10-19,Chat,Technical Issue,Rohan Chatterjee,10,13.2,Yes,No,
+TKT-FY-00034,2026-01-12,Inbound Call,Technical Issue,Ankit Verma,13,6.2,No,No,4
+TKT-FY-00035,2026-09-09,Inbound Call,General Query,Sneha Das,14,13.1,No,No,4
+TKT-FY-00036,2026-03-20,Inbound Call,Billing & Invoices,Sneha Das,15,3.1,No,Yes,5
+TKT-FY-00037,2025-07-25,Inbound Call,Account Onboarding,Zoya Naushad,18,6.7,No,Yes,4
+TKT-FY-00038,2025-05-13,Chat,Contract Renewal,Sneha Das,12,4.9,No,Yes,4
+TKT-FY-00039,2026-05-30,Email,Billing & Invoices,Ankit Verma,195,2.7,No,Yes,4
+TKT-FY-00040,2025-04-01,Inbound Call,Billing & Invoices,Sneha Das,21,2.0,No,Yes,5
+TKT-FY-00041,2026-07-29,Inbound Call,Account Onboarding,Priya Nair,18,7.5,No,Yes,4
+TKT-FY-00042,2026-08-05,Inbound Call,Billing & Invoices,Rohan Chatterjee,17,3.0,No,Yes,5
+TKT-FY-00043,2025-11-20,Outbound Follow-up,General Query,Faizan Ali,26,13.3,No,Yes,5
+TKT-FY-00044,2026-05-29,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,56,3.1,No,Yes,5
+TKT-FY-00045,2026-09-25,Email,Technical Issue,Sneha Das,134,4.5,No,Yes,4
+TKT-FY-00046,2025-08-29,Chat,General Query,Sneha Das,17,5.3,No,Yes,4
+TKT-FY-00047,2026-02-23,Inbound Call,Billing & Invoices,Ankit Verma,6,0.6,No,Yes,4
+TKT-FY-00048,2025-12-12,Email,Contract Renewal,Zoya Naushad,172,2.5,No,Yes,5
+TKT-FY-00049,2025-12-11,Chat,Technical Issue,Sneha Das,9,2.7,No,Yes,5
+TKT-FY-00050,2026-06-16,Outbound Follow-up,Contract Renewal,Sneha Das,161,32.8,Yes,No,
+TKT-FY-00051,2026-04-27,Inbound Call,Technical Issue,Rohan Chatterjee,3,3.0,No,Yes,4
+TKT-FY-00052,2026-11-01,Outbound Follow-up,General Query,Zoya Naushad,145,24.0,No,Yes,3
+TKT-FY-00053,2026-07-03,Inbound Call,Billing & Invoices,Zoya Naushad,21,4.9,No,Yes,4
+TKT-FY-00054,2025-07-11,Email,Contract Renewal,Faizan Ali,54,5.7,No,Yes,4
+TKT-FY-00055,2026-10-05,Outbound Follow-up,General Query,Faizan Ali,75,26.1,Yes,No,4
+TKT-FY-00056,2026-08-31,Email,Technical Issue,Sneha Das,35,3.7,No,Yes,5
+TKT-FY-00057,2026-08-14,Inbound Call,General Query,Priya Nair,22,7.9,No,No,5
+TKT-FY-00058,2026-04-10,Email,Technical Issue,Ankit Verma,136,4.8,No,Yes,4
+TKT-FY-00059,2025-12-31,Outbound Follow-up,Account Onboarding,Faizan Ali,122,6.2,No,Yes,4
+TKT-FY-00060,2025-09-18,Email,Account Onboarding,Priya Nair,167,22.3,Yes,No,3
+TKT-FY-00061,2026-07-06,Chat,General Query,Faizan Ali,17,1.8,No,Yes,5
+TKT-FY-00062,2025-11-11,Email,General Query,Ankit Verma,165,11.2,No,Yes,3
+TKT-FY-00063,2025-06-12,Email,Contract Renewal,Faizan Ali,72,17.5,No,Yes,5
+TKT-FY-00064,2026-11-18,Inbound Call,General Query,Priya Nair,7,11.2,No,No,4
+TKT-FY-00065,2026-10-27,Chat,Technical Issue,Ankit Verma,5,4.7,No,Yes,2
+TKT-FY-00066,2026-10-26,Outbound Follow-up,Billing & Invoices,Zoya Naushad,127,2.4,No,No,5
+TKT-FY-00067,2025-05-22,Inbound Call,Billing & Invoices,Ankit Verma,21,2.5,No,Yes,4
+TKT-FY-00068,2026-03-25,Outbound Follow-up,General Query,Sneha Das,40,11.7,No,Yes,5
+TKT-FY-00069,2025-07-05,Inbound Call,Account Onboarding,Rohan Chatterjee,2,8.2,No,No,4
+TKT-FY-00070,2026-09-07,Inbound Call,Account Onboarding,Priya Nair,22,9.4,No,No,3
+TKT-FY-00071,2025-09-09,Inbound Call,Billing & Invoices,Rohan Chatterjee,11,3.2,No,Yes,4
+TKT-FY-00072,2025-12-02,Inbound Call,General Query,Ankit Verma,16,2.1,No,Yes,3
+TKT-FY-00073,2026-11-07,Email,Account Onboarding,Zoya Naushad,93,9.0,No,Yes,4
+TKT-FY-00074,2026-11-29,Outbound Follow-up,Account Onboarding,Ankit Verma,48,5.4,No,No,4
+TKT-FY-00075,2026-01-27,Chat,Contract Renewal,Sneha Das,3,8.8,No,Yes,4
+TKT-FY-00076,2026-11-23,Chat,Technical Issue,Ankit Verma,15,12.0,Yes,No,3
+TKT-FY-00077,2025-05-02,Inbound Call,Account Onboarding,Priya Nair,16,6.1,Yes,No,5
+TKT-FY-00078,2026-06-07,Inbound Call,Account Onboarding,Sneha Das,15,11.3,No,Yes,5
+TKT-FY-00079,2026-01-29,Chat,General Query,Faizan Ali,10,8.2,No,Yes,3
+TKT-FY-00080,2026-03-31,Chat,Technical Issue,Zoya Naushad,10,6.6,No,Yes,1
+TKT-FY-00081,2026-06-17,Email,Account Onboarding,Faizan Ali,150,5.8,No,Yes,4
+TKT-FY-00082,2026-10-21,Inbound Call,Contract Renewal,Rohan Chatterjee,20,19.9,No,Yes,5
+TKT-FY-00083,2025-11-19,Chat,Technical Issue,Faizan Ali,6,1.1,No,Yes,5
+TKT-FY-00084,2025-12-24,Email,Contract Renewal,Zoya Naushad,61,15.8,No,Yes,4
+TKT-FY-00085,2026-05-27,Chat,Billing & Invoices,Priya Nair,19,1.5,No,Yes,2
+TKT-FY-00086,2025-05-12,Chat,Account Onboarding,Priya Nair,9,5.6,No,Yes,4
+TKT-FY-00087,2026-05-28,Inbound Call,Billing & Invoices,Zoya Naushad,11,1.9,No,Yes,3
+TKT-FY-00088,2025-07-16,Email,Technical Issue,Sneha Das,86,4.8,No,Yes,5
+TKT-FY-00089,2026-09-30,Outbound Follow-up,Contract Renewal,Faizan Ali,164,11.4,No,Yes,4
+TKT-FY-00090,2025-08-31,Inbound Call,Billing & Invoices,Ankit Verma,17,5.7,Yes,No,3
+TKT-FY-00091,2025-04-14,Chat,General Query,Zoya Naushad,20,12.2,No,Yes,5
+TKT-FY-00092,2026-10-02,Inbound Call,Account Onboarding,Priya Nair,9,7.5,No,Yes,5
+TKT-FY-00093,2026-04-18,Chat,Account Onboarding,Priya Nair,16,16.3,Yes,No,2
+TKT-FY-00094,2025-12-09,Inbound Call,Billing & Invoices,Sneha Das,13,3.5,No,Yes,4
+TKT-FY-00095,2026-08-05,Chat,Technical Issue,Zoya Naushad,16,1.8,No,Yes,5
+TKT-FY-00096,2026-11-10,Email,General Query,Ankit Verma,28,3.3,No,Yes,4
+TKT-FY-00097,2026-04-24,Inbound Call,Billing & Invoices,Rohan Chatterjee,17,7.2,Yes,No,2
+TKT-FY-00098,2025-05-09,Outbound Follow-up,Contract Renewal,Priya Nair,191,5.3,No,Yes,3
+TKT-FY-00099,2026-09-23,Inbound Call,General Query,Priya Nair,19,11.7,No,Yes,4
+TKT-FY-00100,2025-12-05,Inbound Call,Billing & Invoices,Priya Nair,8,3.6,No,No,4
+TKT-FY-00101,2026-11-17,Inbound Call,Billing & Invoices,Priya Nair,8,3.6,No,No,5
+TKT-FY-00102,2026-11-13,Inbound Call,Technical Issue,Rohan Chatterjee,6,2.2,No,Yes,5
+TKT-FY-00103,2025-08-20,Inbound Call,Technical Issue,Sneha Das,2,7.5,No,Yes,3
+TKT-FY-00104,2026-09-10,Inbound Call,Billing & Invoices,Rohan Chatterjee,20,1.0,Yes,No,4
+TKT-FY-00105,2026-06-29,Outbound Follow-up,General Query,Priya Nair,156,7.7,No,Yes,5
+TKT-FY-00106,2026-05-07,Inbound Call,General Query,Zoya Naushad,3,13.1,No,No,4
+TKT-FY-00107,2026-09-30,Inbound Call,Account Onboarding,Zoya Naushad,6,7.7,No,Yes,4
+TKT-FY-00108,2026-01-02,Email,General Query,Faizan Ali,54,10.5,No,Yes,4
+TKT-FY-00109,2025-08-18,Inbound Call,Technical Issue,Ankit Verma,15,2.9,No,Yes,5
+TKT-FY-00110,2026-01-14,Inbound Call,Technical Issue,Zoya Naushad,15,13.4,No,Yes,2
+TKT-FY-00111,2025-06-14,Inbound Call,Technical Issue,Ankit Verma,3,4.9,No,Yes,5
+TKT-FY-00112,2025-08-15,Inbound Call,General Query,Sneha Das,13,5.4,No,Yes,5
+TKT-FY-00113,2026-04-14,Chat,Account Onboarding,Zoya Naushad,21,9.7,No,Yes,4
+TKT-FY-00114,2025-10-24,Inbound Call,Billing & Invoices,Rohan Chatterjee,20,0.6,No,Yes,4
+TKT-FY-00115,2025-11-16,Outbound Follow-up,General Query,Priya Nair,104,12.2,No,No,3
+TKT-FY-00116,2026-04-12,Chat,Billing & Invoices,Ankit Verma,15,1.9,No,Yes,4
+TKT-FY-00117,2025-09-20,Chat,Account Onboarding,Sneha Das,11,16.6,Yes,No,
+TKT-FY-00118,2025-10-01,Inbound Call,Technical Issue,Priya Nair,11,0.9,No,No,5
+TKT-FY-00119,2026-01-30,Chat,Technical Issue,Zoya Naushad,14,1.1,Yes,No,5
+TKT-FY-00120,2026-03-17,Email,General Query,Faizan Ali,131,7.1,No,No,4
+TKT-FY-00121,2026-05-25,Inbound Call,Billing & Invoices,Zoya Naushad,9,1.8,No,Yes,4
+TKT-FY-00122,2026-07-20,Inbound Call,General Query,Zoya Naushad,18,13.9,No,Yes,5
+TKT-FY-00123,2025-08-22,Inbound Call,General Query,Rohan Chatterjee,21,11.9,No,Yes,4
+TKT-FY-00124,2026-03-10,Email,General Query,Sneha Das,189,10.1,No,Yes,3
+TKT-FY-00125,2025-12-26,Inbound Call,Technical Issue,Sneha Das,3,1.3,No,No,4
+TKT-FY-00126,2026-04-28,Inbound Call,Account Onboarding,Sneha Das,14,6.9,No,Yes,5
+TKT-FY-00127,2026-05-03,Inbound Call,Account Onboarding,Sneha Das,6,5.8,No,Yes,3
+TKT-FY-00128,2026-04-29,Inbound Call,General Query,Ankit Verma,16,9.9,No,Yes,5
+TKT-FY-00129,2026-05-19,Inbound Call,Technical Issue,Faizan Ali,12,9.1,No,Yes,4
+TKT-FY-00130,2026-09-14,Inbound Call,Billing & Invoices,Faizan Ali,6,1.5,No,Yes,5
+TKT-FY-00131,2025-05-22,Email,General Query,Priya Nair,57,12.9,No,Yes,5
+TKT-FY-00132,2025-12-15,Inbound Call,Billing & Invoices,Priya Nair,7,1.6,No,Yes,3
+TKT-FY-00133,2025-09-28,Inbound Call,General Query,Sneha Das,18,21.2,No,Yes,4
+TKT-FY-00134,2026-07-14,Inbound Call,Technical Issue,Zoya Naushad,15,5.7,No,Yes,5
+TKT-FY-00135,2025-08-21,Inbound Call,General Query,Ankit Verma,8,14.5,No,Yes,4
+TKT-FY-00136,2026-02-16,Inbound Call,Technical Issue,Sneha Das,6,1.2,No,Yes,5
+TKT-FY-00137,2026-02-09,Inbound Call,General Query,Rohan Chatterjee,10,8.6,No,No,5
+TKT-FY-00138,2026-09-21,Inbound Call,General Query,Ankit Verma,18,6.9,No,Yes,3
+TKT-FY-00139,2026-06-10,Inbound Call,Technical Issue,Rohan Chatterjee,3,6.4,No,No,4
+TKT-FY-00140,2025-04-03,Inbound Call,Billing & Invoices,Rohan Chatterjee,6,2.9,No,No,4
+TKT-FY-00141,2025-04-29,Outbound Follow-up,Account Onboarding,Sneha Das,142,21.1,Yes,No,3
+TKT-FY-00142,2026-03-17,Chat,Billing & Invoices,Ankit Verma,2,1.2,No,Yes,5
+TKT-FY-00143,2025-05-12,Email,Account Onboarding,Sneha Das,166,21.5,Yes,No,2
+TKT-FY-00144,2026-06-30,Inbound Call,Technical Issue,Priya Nair,9,5.1,No,Yes,2
+TKT-FY-00145,2026-02-27,Chat,Billing & Invoices,Faizan Ali,16,2.0,No,No,5
+TKT-FY-00146,2025-04-23,Inbound Call,Billing & Invoices,Rohan Chatterjee,3,1.5,No,Yes,2
+TKT-FY-00147,2026-04-29,Inbound Call,General Query,Zoya Naushad,22,3.3,No,Yes,5
+TKT-FY-00148,2025-11-22,Inbound Call,General Query,Ankit Verma,13,8.7,No,Yes,5
+TKT-FY-00149,2026-08-14,Email,General Query,Zoya Naushad,45,5.6,No,Yes,4
+TKT-FY-00150,2025-12-29,Chat,Technical Issue,Priya Nair,21,2.7,No,Yes,5
+TKT-FY-00151,2025-11-07,Chat,Account Onboarding,Zoya Naushad,6,8.1,No,No,5
+TKT-FY-00152,2025-11-07,Email,Billing & Invoices,Rohan Chatterjee,140,1.7,No,Yes,4
+TKT-FY-00153,2026-05-01,Inbound Call,Contract Renewal,Zoya Naushad,7,10.3,No,Yes,4
+TKT-FY-00154,2026-11-28,Inbound Call,Account Onboarding,Ankit Verma,8,9.9,No,Yes,3
+TKT-FY-00155,2026-05-21,Inbound Call,Account Onboarding,Faizan Ali,4,4.2,No,No,5
+TKT-FY-00156,2025-07-15,Inbound Call,General Query,Zoya Naushad,8,4.8,No,Yes,4
+TKT-FY-00157,2026-11-20,Inbound Call,Account Onboarding,Zoya Naushad,4,11.4,No,Yes,5
+TKT-FY-00158,2025-05-15,Inbound Call,Account Onboarding,Ankit Verma,16,4.7,No,Yes,3
+TKT-FY-00159,2026-11-10,Outbound Follow-up,General Query,Zoya Naushad,56,5.7,No,Yes,5
+TKT-FY-00160,2026-02-10,Inbound Call,Technical Issue,Priya Nair,8,4.5,No,Yes,4
+TKT-FY-00161,2025-07-12,Email,Billing & Invoices,Faizan Ali,184,2.5,No,Yes,2
+TKT-FY-00162,2025-04-28,Chat,Technical Issue,Priya Nair,22,12.3,Yes,No,
+TKT-FY-00163,2026-09-24,Email,General Query,Priya Nair,148,12.6,No,Yes,3
+TKT-FY-00164,2025-12-10,Outbound Follow-up,Billing & Invoices,Sneha Das,61,2.8,No,Yes,3
+TKT-FY-00165,2025-11-12,Email,Billing & Invoices,Rohan Chatterjee,144,5.9,Yes,No,4
+TKT-FY-00166,2026-09-09,Outbound Follow-up,General Query,Rohan Chatterjee,108,11.4,No,No,4
+TKT-FY-00167,2026-09-18,Outbound Follow-up,Billing & Invoices,Ankit Verma,154,1.2,No,No,5
+TKT-FY-00168,2026-08-27,Chat,General Query,Sneha Das,2,7.5,No,Yes,4
+TKT-FY-00169,2025-12-01,Email,Account Onboarding,Priya Nair,166,5.1,No,Yes,5
+TKT-FY-00170,2026-04-08,Inbound Call,Contract Renewal,Ankit Verma,13,9.3,No,Yes,4
+TKT-FY-00171,2026-01-30,Inbound Call,Billing & Invoices,Faizan Ali,12,2.2,No,Yes,5
+TKT-FY-00172,2025-10-12,Outbound Follow-up,Contract Renewal,Faizan Ali,101,12.7,No,Yes,4
+TKT-FY-00173,2025-04-10,Inbound Call,Account Onboarding,Ankit Verma,20,10.4,No,Yes,4
+TKT-FY-00174,2026-05-05,Email,Account Onboarding,Faizan Ali,38,2.9,No,Yes,3
+TKT-FY-00175,2026-05-20,Inbound Call,Account Onboarding,Faizan Ali,5,5.7,No,Yes,4
+TKT-FY-00176,2026-04-08,Outbound Follow-up,Technical Issue,Faizan Ali,40,4.3,No,Yes,4
+TKT-FY-00177,2026-11-04,Outbound Follow-up,Contract Renewal,Priya Nair,164,18.1,No,Yes,5
+TKT-FY-00178,2025-07-27,Inbound Call,General Query,Priya Nair,9,15.0,No,Yes,4
+TKT-FY-00179,2026-01-18,Email,Contract Renewal,Faizan Ali,95,14.1,No,Yes,4
+TKT-FY-00180,2026-07-15,Inbound Call,General Query,Priya Nair,4,7.6,No,Yes,4
+TKT-FY-00181,2026-10-21,Chat,General Query,Zoya Naushad,21,4.9,Yes,No,4
+TKT-FY-00182,2025-08-20,Inbound Call,General Query,Faizan Ali,17,12.1,Yes,No,5
+TKT-FY-00183,2025-12-04,Outbound Follow-up,General Query,Rohan Chatterjee,98,10.4,No,No,4
+TKT-FY-00184,2026-06-15,Inbound Call,Contract Renewal,Rohan Chatterjee,15,6.0,No,Yes,4
+TKT-FY-00185,2026-10-23,Inbound Call,Technical Issue,Zoya Naushad,11,1.5,No,Yes,4
+TKT-FY-00186,2026-01-26,Inbound Call,Technical Issue,Ankit Verma,10,9.3,Yes,No,2
+TKT-FY-00187,2025-07-23,Chat,General Query,Priya Nair,20,4.2,No,Yes,4
+TKT-FY-00188,2025-10-17,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,60,10.7,Yes,No,4
+TKT-FY-00189,2025-09-10,Inbound Call,General Query,Faizan Ali,20,25.6,No,No,3
+TKT-FY-00190,2026-02-01,Chat,Technical Issue,Faizan Ali,5,7.2,No,Yes,4
+TKT-FY-00191,2026-01-02,Email,General Query,Faizan Ali,165,11.9,No,Yes,5
+TKT-FY-00192,2026-03-30,Inbound Call,General Query,Sneha Das,13,24.3,Yes,No,3
+TKT-FY-00193,2026-03-16,Inbound Call,Billing & Invoices,Sneha Das,16,5.1,Yes,No,3
+TKT-FY-00194,2026-08-06,Outbound Follow-up,Billing & Invoices,Ankit Verma,141,2.3,No,Yes,
+TKT-FY-00195,2025-09-02,Inbound Call,Technical Issue,Sneha Das,4,10.8,Yes,No,4
+TKT-FY-00196,2025-05-13,Outbound Follow-up,Billing & Invoices,Ankit Verma,71,3.0,No,Yes,5
+TKT-FY-00197,2025-11-19,Outbound Follow-up,General Query,Faizan Ali,194,3.4,No,No,4
+TKT-FY-00198,2025-06-17,Inbound Call,Technical Issue,Zoya Naushad,11,5.7,No,Yes,4
+TKT-FY-00199,2025-07-04,Inbound Call,Contract Renewal,Faizan Ali,5,38.4,Yes,No,4
+TKT-FY-00200,2025-08-25,Inbound Call,Billing & Invoices,Zoya Naushad,16,2.8,Yes,No,4
+TKT-FY-00201,2025-08-21,Inbound Call,Technical Issue,Zoya Naushad,6,2.8,No,Yes,5
+TKT-FY-00202,2026-05-15,Inbound Call,Billing & Invoices,Rohan Chatterjee,18,5.4,Yes,No,4
+TKT-FY-00203,2026-10-07,Chat,Account Onboarding,Sneha Das,17,16.0,Yes,No,3
+TKT-FY-00204,2026-05-29,Outbound Follow-up,Billing & Invoices,Ankit Verma,72,2.0,No,Yes,5
+TKT-FY-00205,2026-10-09,Email,General Query,Ankit Verma,167,6.9,No,Yes,4
+TKT-FY-00206,2025-11-12,Email,Technical Issue,Rohan Chatterjee,38,5.4,No,Yes,5
+TKT-FY-00207,2026-06-16,Email,Billing & Invoices,Rohan Chatterjee,110,3.5,No,Yes,5
+TKT-FY-00208,2026-07-04,Inbound Call,Account Onboarding,Faizan Ali,8,3.6,No,Yes,5
+TKT-FY-00209,2025-10-06,Inbound Call,General Query,Ankit Verma,16,30.1,Yes,No,4
+TKT-FY-00210,2025-11-12,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,62,6.2,Yes,No,2
+TKT-FY-00211,2025-07-29,Inbound Call,General Query,Rohan Chatterjee,17,14.4,No,Yes,5
+TKT-FY-00212,2026-06-25,Outbound Follow-up,Billing & Invoices,Priya Nair,68,6.2,Yes,No,5
+TKT-FY-00213,2026-11-04,Email,Billing & Invoices,Zoya Naushad,37,1.8,No,Yes,1
+TKT-FY-00214,2026-02-02,Inbound Call,Billing & Invoices,Faizan Ali,21,2.6,Yes,No,4
+TKT-FY-00215,2025-04-10,Chat,General Query,Priya Nair,2,11.1,No,Yes,5
+TKT-FY-00216,2026-02-13,Inbound Call,Billing & Invoices,Sneha Das,10,1.3,No,Yes,4
+TKT-FY-00217,2026-11-24,Inbound Call,General Query,Zoya Naushad,22,10.4,Yes,No,4
+TKT-FY-00218,2026-01-15,Chat,Billing & Invoices,Rohan Chatterjee,4,1.9,No,Yes,3
+TKT-FY-00219,2026-02-16,Inbound Call,Billing & Invoices,Faizan Ali,20,0.6,No,Yes,4
+TKT-FY-00220,2025-04-21,Inbound Call, Billing & Invoices ,Rohan Chatterjee,20,7.0,No,Yes,3
+TKT-FY-00221,2026-08-31,Chat,Contract Renewal,Priya Nair,14,5.3,No,Yes,5
+TKT-FY-00222,2025-05-03,Outbound Follow-up,Billing & Invoices,Zoya Naushad,112,2.5,No,Yes,5
+TKT-FY-00223,2026-07-22,Outbound Follow-up,General Query,Priya Nair,166,7.5,No,Yes,5
+TKT-FY-00224,2026-07-30,Chat,Billing & Invoices,Priya Nair,6,3.1,No,Yes,3
+TKT-FY-00225,2026-10-27,Outbound Follow-up,General Query,Priya Nair,51,4.1,No,Yes,2
+TKT-FY-00226,2025-11-03,Inbound Call,Account Onboarding,Priya Nair,14,16.8,No,Yes,2
+TKT-FY-00227,2026-02-12,Chat,General Query,Rohan Chatterjee,10,8.3,No,Yes,4
+TKT-FY-00228,2025-05-17,Inbound Call,Contract Renewal,Faizan Ali,22,15.0,No,No,
+TKT-FY-00229,2025-11-27,Email,General Query,Priya Nair,137,12.7,No,Yes,4
+TKT-FY-00230,2026-10-29,Inbound Call,General Query,Rohan Chatterjee,14,5.6,No,Yes,4
+TKT-FY-00231,2025-11-16,Outbound Follow-up,General Query,Sneha Das,76,9.0,No,Yes,4
+TKT-FY-00232,2026-06-06,Outbound Follow-up,Technical Issue,Faizan Ali,42,6.2,No,Yes,4
+TKT-FY-00233,2026-05-06,Chat,General Query,Ankit Verma,4,9.7,No,Yes,5
+TKT-FY-00234,2025-12-11,Inbound Call,Technical Issue,Priya Nair,19,7.0,No,Yes,3
+TKT-FY-00235,2026-04-08,Email,Contract Renewal,Faizan Ali,190,17.8,No,Yes,
+TKT-FY-00236,2025-09-05,Email,Technical Issue,Sneha Das,173,2.3,No,Yes,5
+TKT-FY-00237,2025-07-01,Inbound Call,General Query,Priya Nair,15,2.8,No,Yes,4
+TKT-FY-00238,2026-07-22,Email,General Query,Ankit Verma,49,11.1,No,Yes,3
+TKT-FY-00239,2026-08-31,Chat,Billing & Invoices,Rohan Chatterjee,9,2.3,No,Yes,5
+TKT-FY-00240,2026-04-20,Inbound Call,Account Onboarding,Ankit Verma,14,18.8,Yes,No,2
+TKT-FY-00241,2026-06-03,Inbound Call,General Query,Faizan Ali,4,12.5,No,Yes,3
+TKT-FY-00242,2026-05-14,Outbound Follow-up,General Query,Faizan Ali,105,9.9,No,Yes,5
+TKT-FY-00243,2026-08-10,Chat,Technical Issue,Sneha Das,20,9.4,Yes,No,2
+TKT-FY-00244,2026-05-28,Email,General Query,Sneha Das,60,7.4,No,Yes,5
+TKT-FY-00245,2025-07-15,Inbound Call,General Query,Rohan Chatterjee,7,7.7,Yes,No,1
+TKT-FY-00246,2025-06-23,Outbound Follow-up,Contract Renewal,Sneha Das,192,16.4,No,Yes,3
+TKT-FY-00247,2025-04-19,Inbound Call,General Query,Priya Nair,9,3.9,No,Yes,4
+TKT-FY-00248,2025-06-09,Inbound Call,General Query,Sneha Das,13,11.9,No,Yes,4
+TKT-FY-00249,2026-06-23,Chat,Technical Issue,Priya Nair,3,3.2,No,Yes,5
+TKT-FY-00250,2025-08-22,Chat,Account Onboarding,Priya Nair,21,2.9,No,Yes,2
+TKT-FY-00251,2025-10-31,Inbound Call,Account Onboarding,Rohan Chatterjee,12,4.2,No,Yes,5
+TKT-FY-00252,2026-08-10,Inbound Call,Contract Renewal,Ankit Verma,3,20.1,No,Yes,5
+TKT-FY-00253,2026-08-18,Chat,General Query,Rohan Chatterjee,20,10.1,No,No,5
+TKT-FY-00254,2025-12-02,Chat,General Query,Priya Nair,16,6.1,Yes,No,5
+TKT-FY-00255,2026-06-19,Outbound Follow-up,Account Onboarding,Faizan Ali,116,9.3,No,Yes,4
+TKT-FY-00256,2025-10-14,Inbound Call,General Query,Sneha Das,6,8.2,No,Yes,3
+TKT-FY-00257,2026-07-22,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,137,3.8,No,Yes,5
+TKT-FY-00258,2025-10-01,Inbound Call,Billing & Invoices,Priya Nair,10,6.6,Yes,No,3
+TKT-FY-00259,2026-06-17,Inbound Call,General Query,Zoya Naushad,5,23.1,Yes,No,3
+TKT-FY-00260,2025-04-07,Chat,General Query,Zoya Naushad,15,8.1,No,No,3
+TKT-FY-00261,2025-11-10,Inbound Call,Billing & Invoices,Rohan Chatterjee,22,0.9,No,No,4
+TKT-FY-00262,2026-06-15,Chat,Technical Issue,Ankit Verma,21,6.6,No,No,5
+TKT-FY-00263,2025-11-20,Outbound Follow-up,General Query,Rohan Chatterjee,88,2.7,No,Yes,5
+TKT-FY-00264,2026-05-26,Chat,Technical Issue,Rohan Chatterjee,18,2.1,No,Yes,5
+TKT-FY-00265,2025-08-25,Outbound Follow-up,Billing & Invoices,Ankit Verma,188,2.2,No,Yes,3
+TKT-FY-00266,2026-09-07,Email,General Query,Sneha Das,69,14.6,No,No,4
+TKT-FY-00267,2025-04-24,Inbound Call,Contract Renewal,Ankit Verma,18,16.9,No,Yes,5
+TKT-FY-00268,2026-02-23,Inbound Call,General Query,Priya Nair,4,4.4,No,Yes,5
+TKT-FY-00269,2026-08-21,Chat,Account Onboarding,Priya Nair,15,9.8,Yes,No,4
+TKT-FY-00270,2026-01-01,Email,Billing & Invoices,Faizan Ali,193,0.8,No,Yes,5
+TKT-FY-00271,2026-02-13,Chat,General Query,Priya Nair,6,13.5,No,No,4
+TKT-FY-00272,2025-12-18,Email,Billing & Invoices,Faizan Ali,172,2.1,No,No,3
+TKT-FY-00273,2025-07-05,Inbound Call,Contract Renewal,Faizan Ali,5,12.8,Yes,No,4
+TKT-FY-00274,2026-01-13,Outbound Follow-up,Contract Renewal,Rohan Chatterjee,34,21.0,No,Yes,4
+TKT-FY-00275,2026-06-13,Inbound Call,Technical Issue,Sneha Das,13,13.0,Yes,No,3
+TKT-FY-00276,2025-04-28,Outbound Follow-up,Billing & Invoices,Ankit Verma,97,1.5,No,Yes,4
+TKT-FY-00277,2026-07-22,Chat,Account Onboarding,Ankit Verma,13,6.2,No,Yes,5
+TKT-FY-00278,2025-08-28,Inbound Call,Contract Renewal,Zoya Naushad,9,15.4,No,No,5
+TKT-FY-00279,2025-11-16,Chat,Technical Issue,Zoya Naushad,8,2.4,No,No,5
+TKT-FY-00280,2025-05-27,Inbound Call,Contract Renewal,Sneha Das,15,10.0,No,No,3
+TKT-FY-00281,2026-08-13,Inbound Call,Account Onboarding,Zoya Naushad,15,2.5,No,Yes,4
+TKT-FY-00282,2026-08-20,Inbound Call,General Query,Priya Nair,9,19.3,No,No,3
+TKT-FY-00283,2025-12-04,Email,General Query,Rohan Chatterjee,140,5.2,No,No,5
+TKT-FY-00284,2026-05-30,Inbound Call,Billing & Invoices,Priya Nair,6,5.3,Yes,No,3
+TKT-FY-00285,2025-09-06,Inbound Call,Billing & Invoices,Ankit Verma,16,2.3,No,No,3
+TKT-FY-00286,2025-05-08,Inbound Call,Billing & Invoices,Ankit Verma,13,3.6,No,Yes,3
+TKT-FY-00287,2026-11-29,Inbound Call,Contract Renewal,Ankit Verma,6,19.7,No,No,2
+TKT-FY-00288,2026-10-15,Outbound Follow-up,Technical Issue,Ankit Verma,152,13.1,Yes,No,2
+TKT-FY-00289,2025-09-18,Inbound Call,Billing & Invoices,Sneha Das,21,1.4,No,Yes,4
+TKT-FY-00290,2025-06-23,inbound call,Account Onboarding,Sneha Das,9,9.4,No,Yes,4
+TKT-FY-00291,2026-02-26,Outbound Follow-up,General Query,Sneha Das,153,5.3,Yes,No,2
+TKT-FY-00292,2026-08-07,Inbound Call,Billing & Invoices,Ankit Verma,18,2.4,No,No,4
+TKT-FY-00293,2026-02-19,Chat,Billing & Invoices,Rohan Chatterjee,20,3.1,No,Yes,3
+TKT-FY-00294,2026-03-27,Chat,Account Onboarding,Sneha Das,2,4.8,No,No,5
+TKT-FY-00295,2026-08-07,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,150,13.1,Yes,No,
+TKT-FY-00296,2026-01-16,Inbound Call,Contract Renewal,Rohan Chatterjee,6,6.0,No,Yes,3
+TKT-FY-00297,2026-06-03,Inbound Call,Technical Issue,Sneha Das,13,3.3,No,Yes,4
+TKT-FY-00298,2025-06-23,Inbound Call,Technical Issue,Ankit Verma,22,5.2,No,Yes,5
+TKT-FY-00299,2026-07-23,Inbound Call,Account Onboarding,Rohan Chatterjee,14,8.2,No,Yes,5
+TKT-FY-00300,2025-11-25,Email,Billing & Invoices,Sneha Das,106,3.7,No,Yes,3
+TKT-FY-00301,2026-06-29,Inbound Call,General Query,Priya Nair,7,14.7,No,Yes,4
+TKT-FY-00302,2025-04-07,Inbound Call,General Query,Zoya Naushad,13,3.1,Yes,No,5
+TKT-FY-00303,2026-11-11,Outbound Follow-up,General Query,Ankit Verma,114,3.0,No,Yes,5
+TKT-FY-00304,2025-07-08,Inbound Call,Technical Issue,Zoya Naushad,11,10.2,Yes,No,4
+TKT-FY-00305,2025-07-07,Inbound Call,Account Onboarding,Zoya Naushad,12,7.5,No,No,3
+TKT-FY-00306,2026-09-24,Inbound Call,Billing & Invoices,Priya Nair,8,1.8,No,Yes,5
+TKT-FY-00307,2025-09-29,Inbound Call,Billing & Invoices,Sneha Das,19,0.9,No,Yes,5
+TKT-FY-00308,2026-04-01,Inbound Call,Billing & Invoices,Rohan Chatterjee,7,3.7,No,No,4
+TKT-FY-00309,2026-09-28,Inbound Call,Billing & Invoices,Sneha Das,14,7.2,Yes,No,2
+TKT-FY-00310,2026-01-08,Inbound Call,Technical Issue,Sneha Das,3,13.2,Yes,No,4
+TKT-FY-00311,2025-12-09,Email,Billing & Invoices,Zoya Naushad,124,1.8,No,Yes,5
+TKT-FY-00312,2026-01-15,Inbound Call,General Query,Faizan Ali,3,13.8,No,Yes,3
+TKT-FY-00313,2026-07-06,Inbound Call,Contract Renewal,Rohan Chatterjee,8,5.0,No,Yes,5
+TKT-FY-00314,2026-04-17,Email,General Query,Faizan Ali,42,9.2,No,Yes,5
+TKT-FY-00315,2025-04-08,Chat,Account Onboarding,Sneha Das,15,2.7,No,Yes,3
+TKT-FY-00316,2025-06-04,Inbound Call,Technical Issue,Sneha Das,13,2.6,No,Yes,3
+TKT-FY-00317,2025-12-02,Email,Account Onboarding,Faizan Ali,127,21.7,Yes,No,3
+TKT-FY-00318,2026-10-13,Inbound Call,Billing & Invoices,Priya Nair,11,2.1,No,No,3
+TKT-FY-00319,2026-11-15,Outbound Follow-up,Technical Issue,Priya Nair,93,4.9,No,Yes,4
+TKT-FY-00320,2026-01-20,Email,Technical Issue,Zoya Naushad,156,1.2,No,Yes,4
+TKT-FY-00321,2026-03-13,Inbound Call,Billing & Invoices,Rohan Chatterjee,3,2.0,No,Yes,5
+TKT-FY-00322,2026-02-02,Chat,Contract Renewal,Faizan Ali,2,12.4,No,Yes,4
+TKT-FY-00323,2025-10-27,Inbound Call,Technical Issue,Faizan Ali,4,3.4,No,Yes,5
+TKT-FY-00324,2026-04-30,Chat,Billing & Invoices,Faizan Ali,15,3.3,No,Yes,3
+TKT-FY-00325,2025-07-15,Inbound Call,Billing & Invoices,Sneha Das,11,2.8,No,Yes,4
+TKT-FY-00326,2025-08-11,Inbound Call,Account Onboarding,Sneha Das,14,1.3,No,Yes,4
+TKT-FY-00327,2026-03-28,Inbound Call,General Query,Zoya Naushad,17,30.2,Yes,No,2
+TKT-FY-00328,2026-06-08,Chat,General Query,Rohan Chatterjee,18,13.8,No,Yes,5
+TKT-FY-00329,2026-05-20,Chat,Billing & Invoices,Ankit Verma,11,1.8,No,No,4
+TKT-FY-00330,2025-07-25,Chat,Account Onboarding,Faizan Ali,19,6.1,No,Yes,3
+TKT-FY-00331,2026-05-06,Email,Billing & Invoices,Zoya Naushad,145,5.3,No,Yes,2
+TKT-FY-00332,2025-05-26,Inbound Call,Billing & Invoices,Priya Nair,15,1.5,No,Yes,4
+TKT-FY-00333,2026-09-10,Email,Account Onboarding,Sneha Das,43,3.2,No,Yes,4
+TKT-FY-00334,2026-09-13,Inbound Call,Billing & Invoices,Rohan Chatterjee,12,2.3,No,Yes,5
+TKT-FY-00335,2026-07-20,Outbound Follow-up,General Query,Rohan Chatterjee,105,1.7,No,Yes,5
+TKT-FY-00336,2026-01-23,Inbound Call,Billing & Invoices,Ankit Verma,22,1.9,No,No,5
+TKT-FY-00337,2026-10-31,Inbound Call,Technical Issue,Sneha Das,8,8.5,No,Yes,1
+TKT-FY-00338,2026-02-02,Inbound Call,Billing & Invoices,Zoya Naushad,11,2.0,No,Yes,5
+TKT-FY-00339,2025-06-21,Outbound Follow-up,General Query,Rohan Chatterjee,67,14.1,No,Yes,3
+TKT-FY-00340,2026-06-22,Email,General Query,Zoya Naushad,118,12.4,No,Yes,5
+TKT-FY-00341,2026-03-28,Inbound Call,Account Onboarding,Faizan Ali,2,13.7,Yes,No,2
+TKT-FY-00342,2026-06-02,Inbound Call,Account Onboarding,Faizan Ali,2,7.9,No,Yes,3
+TKT-FY-00343,2026-08-19,Inbound Call,General Query,Sneha Das,5,12.3,No,Yes,5
+TKT-FY-00344,2026-11-14,Inbound Call,Account Onboarding,Priya Nair,7,17.6,Yes,No,2
+TKT-FY-00345,2025-04-02,Chat,Billing & Invoices,Zoya Naushad,20,0.9,No,Yes,3
+TKT-FY-00346,2025-09-03,Inbound Call,General Query,Priya Nair,10,3.0,No,No,5
+TKT-FY-00347,2025-10-08,Chat,Billing & Invoices,Zoya Naushad,2,2.7,No,Yes,5
+TKT-FY-00348,2026-09-17,Inbound Call,General Query,Priya Nair,7,7.0,No,Yes,4
+TKT-FY-00349,2025-12-13,Inbound Call,Billing & Invoices,Faizan Ali,3,3.3,No,Yes,4
+TKT-FY-00350,2025-12-23,Email,General Query,Priya Nair,181,26.0,No,No,1
+TKT-FY-00351,2025-12-08,Inbound Call,Billing & Invoices,Faizan Ali,12,7.2,Yes,No,3
+TKT-FY-00352,2025-08-15,Chat,Technical Issue,Sneha Das,18,5.0,No,Yes,5
+TKT-FY-00353,2026-04-27,Inbound Call,Technical Issue,Sneha Das,21,12.8,Yes,No,4
+TKT-FY-00354,2026-09-12,Inbound Call,Technical Issue,Priya Nair,9,2.7,No,Yes,5
+TKT-FY-00355,2025-05-19,Outbound Follow-up,Technical Issue,Ankit Verma,47,3.8,No,Yes,3
+TKT-FY-00356,2025-12-08,Email,Account Onboarding,Zoya Naushad,179,7.7,No,Yes,4
+TKT-FY-00357,2025-10-25,Inbound Call,Technical Issue,Ankit Verma,12,5.0,No,Yes,3
+TKT-FY-00358,2026-07-07,Inbound Call,Billing & Invoices,Priya Nair,22,1.4,No,Yes,3
+TKT-FY-00359,2025-06-25,Chat,Technical Issue,Ankit Verma,5,2.1,No,Yes,5
+TKT-FY-00360,2025-07-25,Inbound Call,Billing & Invoices,Ankit Verma,3,3.2,No,Yes,5
+TKT-FY-00361,2026-11-04,Inbound Call,Contract Renewal,Zoya Naushad,18,13.7,No,Yes,5
+TKT-FY-00362,2026-10-07,Chat,Account Onboarding,Faizan Ali,6,7.9,No,Yes,4
+TKT-FY-00363,2026-04-06,Chat,Technical Issue,Priya Nair,14,7.4,No,No,5
+TKT-FY-00364,2026-06-30,Inbound Call,Technical Issue,Sneha Das,12,7.2,No,Yes,4
+TKT-FY-00365,2025-10-28,Chat,Billing & Invoices,Faizan Ali,22,1.0,No,Yes,5
+TKT-FY-00366,2026-03-09,Email,Account Onboarding,Faizan Ali,131,10.3,No,Yes,1
+TKT-FY-00367,2025-06-04,Outbound Follow-up,Billing & Invoices,Faizan Ali,39,6.8,Yes,No,2
+TKT-FY-00368,2026-08-25,Chat,Technical Issue,Rohan Chatterjee,19,14.0,Yes,No,3
+TKT-FY-00369,2026-09-09,Chat,Account Onboarding,Ankit Verma,9,9.3,No,Yes,4
+TKT-FY-00370,2025-12-10,Chat,General Query,Sneha Das,3,20.0,Yes,No,4
+TKT-FY-00371,2026-08-19,Chat,Account Onboarding,Faizan Ali,13,6.8,No,Yes,4
+TKT-FY-00372,2025-07-17,Chat,Billing & Invoices,Rohan Chatterjee,18,4.6,Yes,No,2
+TKT-FY-00373,2026-08-28,Inbound Call,General Query,Faizan Ali,6,29.4,Yes,No,3
+TKT-FY-00374,2026-08-27,Inbound Call,General Query,Sneha Das,19,12.3,No,Yes,3
+TKT-FY-00375,2026-02-02,Outbound Follow-up,Account Onboarding,Ankit Verma,48,10.2,No,Yes,5
+TKT-FY-00376,2026-04-13,Outbound Follow-up,Contract Renewal,Faizan Ali,27,31.8,Yes,No,4
+TKT-FY-00377,2025-08-27,Inbound Call,Account Onboarding,Priya Nair,14,10.8,No,Yes,5
+TKT-FY-00378,2026-08-14,Inbound Call,General Query,Sneha Das,16,5.6,No,Yes,3
+TKT-FY-00379,2026-11-13,Email,General Query,Faizan Ali,41,10.2,No,Yes,4
+TKT-FY-00380,2026-08-18,Chat,Technical Issue,Faizan Ali,4,1.8,No,Yes,2
+TKT-FY-00381,2026-07-28,Email,Billing & Invoices,Rohan Chatterjee,91,1.9,No,Yes,3
+TKT-FY-00382,2025-04-04,Chat,Account Onboarding,Faizan Ali,20,21.2,Yes,No,2
+TKT-FY-00383,2026-05-23,Email,Billing & Invoices,Ankit Verma,122,2.6,No,Yes,4
+TKT-FY-00384,2026-07-30,Email,General Query,Faizan Ali,61,13.7,No,Yes,5
+TKT-FY-00385,2025-04-07,Email,Billing & Invoices,Zoya Naushad,26,1.7,No,No,5
+TKT-FY-00386,2026-06-17,Inbound Call,General Query,Faizan Ali,18,4.1,No,Yes,5
+TKT-FY-00387,2026-03-12,Inbound Call,Technical Issue,Sneha Das,16,1.3,No,Yes,5
+TKT-FY-00388,2026-11-02,Inbound Call,Billing & Invoices,Faizan Ali,9,6.4,No,Yes,2
+TKT-FY-00389,2026-03-23,Email,Account Onboarding,Priya Nair,134,4.4,No,Yes,4
+TKT-FY-00390,2025-11-05,Chat,Technical Issue,Ankit Verma,16,6.1,No,No,3
+TKT-FY-00391,2025-09-18,Inbound Call,Contract Renewal,Rohan Chatterjee,10,15.2,No,Yes,5
+TKT-FY-00392,2026-08-09,Email,General Query,Sneha Das,79,9.1,No,Yes,5
+TKT-FY-00393,2025-11-10,Inbound Call,Contract Renewal,Sneha Das,11,12.6,No,Yes,
+TKT-FY-00394,2025-08-25,Email,Account Onboarding,Sneha Das,60,3.0,No,Yes,5
+TKT-FY-00395,2026-01-20,Inbound Call,Billing & Invoices,Ankit Verma,9,5.6,Yes,No,4
+TKT-FY-00396,2025-11-06,Outbound Follow-up,Contract Renewal,Zoya Naushad,35,9.0,No,Yes,5
+TKT-FY-00397,2025-09-08,Email,Account Onboarding,Ankit Verma,192,7.2,No,No,5
+TKT-FY-00398,2025-08-14,Outbound Follow-up,General Query,Priya Nair,149,13.7,Yes,No,4
+TKT-FY-00399,2025-08-19,Email,Account Onboarding,Rohan Chatterjee,63,4.9,No,No,5
+TKT-FY-00400,2026-06-13,Outbound Follow-up,Account Onboarding,Ankit Verma,78,7.8,No,Yes,5
+TKT-FY-00401,2025-06-22,Email,Billing & Invoices,Sneha Das,62,5.3,Yes,No,3
+TKT-FY-00402,2026-03-10,Inbound Call,Technical Issue,Faizan Ali,11,2.3,No,Yes,4
+TKT-FY-00403,2025-12-07,Inbound Call,Technical Issue,Rohan Chatterjee,21,2.6,No,Yes,5
+TKT-FY-00404,2025-08-18,Outbound Follow-up,Billing & Invoices,Zoya Naushad,76,3.5,No,Yes,3
+TKT-FY-00405,2026-10-01,Email,Billing & Invoices,Sneha Das,153,0.7,No,Yes,1
+TKT-FY-00406,2026-10-23,Chat,Account Onboarding,Sneha Das,15,1.6,No,Yes,5
+TKT-FY-00407,2025-11-19,Email,Technical Issue,Faizan Ali,172,9.4,Yes,No,4
+TKT-FY-00408,2025-09-20,Email,General Query,Rohan Chatterjee,26,12.3,No,No,
+TKT-FY-00409,2026-05-04,Chat,Technical Issue,Ankit Verma,13,11.4,Yes,No,3
+TKT-FY-00410,2026-03-10,Email,General Query,Faizan Ali,126,7.2,No,Yes,4
+TKT-FY-00411,2025-09-02,Inbound Call,Account Onboarding,Faizan Ali,14,9.9,No,Yes,5
+TKT-FY-00412,2025-07-08,Inbound Call,General Query,Priya Nair,19,10.9,Yes,No,5
+TKT-FY-00413,2026-08-03,Inbound Call,General Query,Sneha Das,15,20.2,Yes,No,3
+TKT-FY-00414,2026-10-19,Outbound Follow-up,Account Onboarding,Sneha Das,98,7.3,No,Yes,4
+TKT-FY-00415,2025-08-01,Chat,Contract Renewal,Sneha Das,11,18.4,No,Yes,5
+TKT-FY-00416,2025-11-05,Chat,Billing & Invoices,Rohan Chatterjee,4,3.1,No,Yes,4
+TKT-FY-00417,2026-06-23,Inbound Call,Contract Renewal,Sneha Das,11,13.8,No,Yes,4
+TKT-FY-00418,2026-11-09,Outbound Follow-up,Contract Renewal,Sneha Das,26,10.7,No,No,5
+TKT-FY-00419,2026-08-03,Inbound Call,Technical Issue,Sneha Das,10,7.4,No,Yes,5
+TKT-FY-00420,2026-01-05,Outbound Follow-up,Contract Renewal,Zoya Naushad,148,25.9,Yes,No,3
+TKT-FY-00421,2025-08-19,Inbound Call,General Query,Priya Nair,18,11.1,No,Yes,5
+TKT-FY-00422,2025-10-26,Email,Contract Renewal,Ankit Verma,105,20.6,No,Yes,5
+TKT-FY-00423,2026-01-29,Inbound Call,Billing & Invoices,Rohan Chatterjee,10,5.1,Yes,No,2
+TKT-FY-00424,2025-06-04,Inbound Call,Account Onboarding,Faizan Ali,17,9.0,No,No,5
+TKT-FY-00425,2026-01-26,Email,Technical Issue,Ankit Verma,71,7.0,No,Yes,2
+TKT-FY-00426,2026-07-31,Outbound Follow-up,Contract Renewal,Zoya Naushad,153,20.0,No,Yes,4
+TKT-FY-00427,2025-10-09,Inbound Call,Billing & Invoices,Rohan Chatterjee,14,1.5,No,Yes,4
+TKT-FY-00428,2026-01-13,Email,General Query,Rohan Chatterjee,152,7.3,No,Yes,4
+TKT-FY-00429,2026-03-15,Email,Account Onboarding,Zoya Naushad,94,6.9,No,Yes,5
+TKT-FY-00430,2026-01-13,Inbound Call,Billing & Invoices,Ankit Verma,6,3.3,No,Yes,4
+TKT-FY-00431,2026-03-09,Email,Billing & Invoices,Zoya Naushad,66,7.0,Yes,No,3
+TKT-FY-00432,2025-10-21,Inbound Call,General Query,Sneha Das,10,7.2,No,Yes,4
+TKT-FY-00433,2026-05-01,Email,Billing & Invoices,Priya Nair,115,2.1,No,Yes,5
+TKT-FY-00434,2026-01-08,Inbound Call,Technical Issue,Faizan Ali,12,5.0,No,Yes,4
+TKT-FY-00435,2025-10-08,Chat,General Query,Priya Nair,21,5.3,No,Yes,5
+TKT-FY-00436,2026-11-10,Outbound Follow-up,Billing & Invoices,Zoya Naushad,57,2.7,No,Yes,3
+TKT-FY-00437,2025-06-02,Inbound Call,Contract Renewal,Ankit Verma,19,40.8,Yes,No,1
+TKT-FY-00438,2026-04-13,Inbound Call,Account Onboarding,Ankit Verma,11,8.7,No,No,3
+TKT-FY-00439,2025-04-22,Inbound Call,Technical Issue,Priya Nair,17,6.7,No,Yes,5
+TKT-FY-00440,2026-02-23,Email, Account Onboarding ,Faizan Ali,187,5.6,No,Yes,4
+TKT-FY-00441,2025-08-17,Inbound Call,General Query,Priya Nair,15,5.7,Yes,No,5
+TKT-FY-00442,2025-10-27,Outbound Follow-up,General Query,Faizan Ali,150,8.1,Yes,No,4
+TKT-FY-00443,2025-08-19,Inbound Call,Account Onboarding,Rohan Chatterjee,15,5.7,No,Yes,5
+TKT-FY-00444,2025-08-13,Inbound Call,General Query,Rohan Chatterjee,18,14.0,No,Yes,5
+TKT-FY-00445,2026-08-06,Outbound Follow-up,Billing & Invoices,Zoya Naushad,71,4.8,Yes,No,3
+TKT-FY-00446,2026-01-26,Inbound Call,Billing & Invoices,Zoya Naushad,19,7.5,Yes,No,3
+TKT-FY-00447,2025-04-06,Inbound Call,Billing & Invoices,Ankit Verma,8,1.5,No,Yes,5
+TKT-FY-00448,2025-10-19,Inbound Call,Billing & Invoices,Ankit Verma,4,1.0,No,Yes,1
+TKT-FY-00449,2026-11-16,Chat,General Query,Ankit Verma,9,2.1,No,Yes,5
+TKT-FY-00450,2026-01-13,Chat,Contract Renewal,Priya Nair,7,3.3,No,Yes,5
+TKT-FY-00451,2025-07-30,Inbound Call,Technical Issue,Rohan Chatterjee,5,3.8,Yes,No,5
+TKT-FY-00452,2025-11-27,Inbound Call,Billing & Invoices,Zoya Naushad,20,2.0,No,Yes,3
+TKT-FY-00453,2025-05-26,Email,General Query,Faizan Ali,40,25.5,No,No,5
+TKT-FY-00454,2026-07-24,Inbound Call,Technical Issue,Ankit Verma,8,11.0,No,No,3
+TKT-FY-00455,2026-02-25,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,164,2.9,No,Yes,4
+TKT-FY-00456,2025-05-12,Inbound Call,General Query,Priya Nair,19,1.6,No,Yes,1
+TKT-FY-00457,2026-09-04,Email,Billing & Invoices,Faizan Ali,41,2.2,No,Yes,4
+TKT-FY-00458,2026-04-09,Inbound Call,General Query,Priya Nair,5,10.6,Yes,No,3
+TKT-FY-00459,2025-04-20,Inbound Call,General Query,Zoya Naushad,3,13.0,No,Yes,4
+TKT-FY-00460,2025-11-10,Email,Account Onboarding,Zoya Naushad,78,10.7,No,Yes,4
+TKT-FY-00461,2026-06-27,Outbound Follow-up,Technical Issue,Faizan Ali,39,2.6,Yes,No,4
+TKT-FY-00462,2026-10-28,Email,Billing & Invoices,Faizan Ali,84,1.0,No,Yes,3
+TKT-FY-00463,2026-07-01,Outbound Follow-up,Technical Issue,Faizan Ali,172,3.9,No,Yes,3
+TKT-FY-00464,2025-12-01,Inbound Call,Account Onboarding,Sneha Das,21,4.8,No,Yes,4
+TKT-FY-00465,2026-07-10,Outbound Follow-up,Technical Issue,Priya Nair,180,4.5,No,Yes,4
+TKT-FY-00466,2026-01-01,Outbound Follow-up,Billing & Invoices,Zoya Naushad,97,2.2,No,Yes,4
+TKT-FY-00467,2026-09-03,Inbound Call,Technical Issue,Faizan Ali,10,4.3,No,Yes,4
+TKT-FY-00468,2025-07-04,Inbound Call,General Query,Sneha Das,9,12.6,No,Yes,5
+TKT-FY-00469,2026-06-15,Outbound Follow-up,Billing & Invoices,Faizan Ali,172,0.7,No,No,4
+TKT-FY-00470,2026-07-20,Inbound Call,General Query,Ankit Verma,15,3.2,No,Yes,5
+TKT-FY-00471,2026-04-21,Chat,General Query,Priya Nair,18,24.0,Yes,No,2
+TKT-FY-00472,2025-05-01,Chat,Contract Renewal,Ankit Verma,21,4.2,No,Yes,4
+TKT-FY-00473,2026-01-15,Chat,Billing & Invoices,Ankit Verma,10,6.1,No,No,3
+TKT-FY-00474,2026-05-03,Inbound Call,Account Onboarding,Faizan Ali,18,1.9,No,Yes,3
+TKT-FY-00475,2026-05-14,Outbound Follow-up,General Query,Rohan Chatterjee,107,10.5,No,No,5
+TKT-FY-00476,2026-08-03,Email,Billing & Invoices,Zoya Naushad,84,5.7,No,No,4
+TKT-FY-00477,2026-10-17,Inbound Call,Billing & Invoices,Faizan Ali,5,2.0,No,Yes,4
+TKT-FY-00478,2026-07-01,Email,General Query,Faizan Ali,61,10.7,No,Yes,4
+TKT-FY-00479,2025-05-07,Inbound Call,Technical Issue,Sneha Das,10,12.9,Yes,No,2
+TKT-FY-00480,2026-09-01,Chat,General Query,Zoya Naushad,2,13.6,No,Yes,5
+TKT-FY-00481,2026-10-03,Outbound Follow-up,Technical Issue,Sneha Das,47,4.2,No,Yes,
+TKT-FY-00482,2025-08-29,Email,General Query,Ankit Verma,125,1.8,No,Yes,5
+TKT-FY-00483,2026-11-17,Inbound Call,Technical Issue,Faizan Ali,10,6.9,No,No,4
+TKT-FY-00484,2025-07-02,Outbound Follow-up,Account Onboarding,Zoya Naushad,122,8.1,No,Yes,4
+TKT-FY-00485,2025-12-16,Inbound Call,Contract Renewal,Priya Nair,16,6.6,No,Yes,5
+TKT-FY-00486,2025-10-06,Chat,Contract Renewal,Rohan Chatterjee,15,22.3,No,Yes,4
+TKT-FY-00487,2026-03-06,Chat,Billing & Invoices,Priya Nair,6,3.0,No,Yes,4
+TKT-FY-00488,2026-10-21,Chat,Contract Renewal,Priya Nair,6,4.6,No,Yes,4
+TKT-FY-00489,2026-03-12,Inbound Call,Account Onboarding,Rohan Chatterjee,2,8.2,No,Yes,5
+TKT-FY-00490,2025-11-14,Outbound Follow-up,General Query,Rohan Chatterjee,66,2.0,No,No,4
+TKT-FY-00491,2026-06-26,Inbound Call,Technical Issue,Zoya Naushad,7,7.5,No,Yes,4
+TKT-FY-00492,2025-08-29,Outbound Follow-up,Technical Issue,Sneha Das,122,3.5,No,Yes,5
+TKT-FY-00493,2026-06-03,Inbound Call,General Query,Ankit Verma,16,2.2,No,Yes,5
+TKT-FY-00494,2026-03-06,Email,Technical Issue,Zoya Naushad,73,3.5,No,Yes,4
+TKT-FY-00495,2026-04-09,Inbound Call,Account Onboarding,Rohan Chatterjee,16,5.8,No,No,5
+TKT-FY-00496,2026-05-29,Inbound Call,General Query,Priya Nair,16,22.8,No,Yes,2
+TKT-FY-00497,2026-04-30,Chat,Technical Issue,Faizan Ali,5,13.2,Yes,No,3
+TKT-FY-00498,2026-06-17,Email,Account Onboarding,Rohan Chatterjee,121,1.6,No,Yes,5
+TKT-FY-00499,2025-07-08,Inbound Call,Billing & Invoices,Faizan Ali,3,1.5,No,Yes,3
+TKT-FY-00500,2025-06-19,Inbound Call,Billing & Invoices,Priya Nair,2,3.3,No,No,4
+TKT-FY-00501,2026-03-25,Outbound Follow-up,General Query,Ankit Verma,45,1.7,No,Yes,5
+TKT-FY-00502,2025-08-05,Inbound Call,Billing & Invoices,Faizan Ali,13,7.1,No,Yes,1
+TKT-FY-00503,2025-12-10,Inbound Call,Billing & Invoices,Priya Nair,21,2.8,No,Yes,5
+TKT-FY-00504,2025-11-06,Inbound Call,Billing & Invoices,Priya Nair,12,1.7,No,Yes,4
+TKT-FY-00505,2025-06-22,Chat,Technical Issue,Priya Nair,18,2.2,No,No,5
+TKT-FY-00506,2026-02-17,Inbound Call,General Query,Faizan Ali,21,15.0,No,Yes,4
+TKT-FY-00507,2026-11-27,Inbound Call,Contract Renewal,Sneha Das,20,17.3,No,Yes,4
+TKT-FY-00508,2025-09-24,Inbound Call,Billing & Invoices,Zoya Naushad,16,0.8,No,Yes,4
+TKT-FY-00509,2025-10-21,Email,Technical Issue,Rohan Chatterjee,27,5.5,No,No,4
+TKT-FY-00510,2026-07-12,Inbound Call,Account Onboarding,Priya Nair,14,7.5,Yes,No,4
+TKT-FY-00511,2025-10-23,Chat,General Query,Ankit Verma,3,8.1,No,Yes,4
+TKT-FY-00512,2026-07-22,Outbound Follow-up,Contract Renewal,Zoya Naushad,158,17.2,No,Yes,5
+TKT-FY-00513,2026-07-31,Inbound Call,Billing & Invoices,Rohan Chatterjee,10,1.6,No,Yes,5
+TKT-FY-00514,2025-07-23,Inbound Call,Technical Issue,Priya Nair,12,2.6,No,Yes,5
+TKT-FY-00515,2025-10-02,Email,General Query,Zoya Naushad,120,12.2,No,Yes,
+TKT-FY-00516,2026-01-19,Email,Billing & Invoices,Priya Nair,148,2.2,No,No,5
+TKT-FY-00517,2026-10-23,Chat,Contract Renewal,Rohan Chatterjee,3,17.0,No,No,5
+TKT-FY-00518,2026-03-29,Inbound Call,General Query,Zoya Naushad,5,10.6,No,Yes,5
+TKT-FY-00519,2025-10-13,Inbound Call,General Query,Sneha Das,12,10.7,No,No,5
+TKT-FY-00520,2026-03-07,Inbound Call,Billing & Invoices,Priya Nair,19,0.9,No,Yes,3
+TKT-FY-00521,2026-04-09,Inbound Call,Account Onboarding,Zoya Naushad,6,21.8,Yes,No,1
+TKT-FY-00522,2025-11-25,Chat,Account Onboarding,Sneha Das,22,8.3,No,Yes,5
+TKT-FY-00523,2026-05-14,Email,Billing & Invoices,Ankit Verma,170,7.0,No,Yes,3
+TKT-FY-00524,2026-01-09,Inbound Call,Contract Renewal,Rohan Chatterjee,21,9.8,No,Yes,5
+TKT-FY-00525,2025-10-15,Outbound Follow-up,Billing & Invoices,Ankit Verma,53,2.0,No,Yes,3
+TKT-FY-00526,2025-06-02,Chat,Technical Issue,Priya Nair,19,6.2,No,Yes,5
+TKT-FY-00527,2026-02-28,Outbound Follow-up,General Query,Priya Nair,78,9.6,No,Yes,4
+TKT-FY-00528,2025-08-22,Chat,Account Onboarding,Faizan Ali,20,2.4,No,Yes,4
+TKT-FY-00529,2025-10-06,Outbound Follow-up,Billing & Invoices,Zoya Naushad,177,1.7,No,Yes,5
+TKT-FY-00530,2026-09-23,Chat,Technical Issue,Rohan Chatterjee,6,2.8,No,Yes,5
+TKT-FY-00531,2025-09-30,Chat,General Query,Ankit Verma,13,9.5,No,Yes,5
+TKT-FY-00532,2025-05-08,Email,Contract Renewal,Zoya Naushad,168,9.7,No,Yes,5
+TKT-FY-00533,2025-11-26,Inbound Call,Account Onboarding,Ankit Verma,14,3.4,No,No,5
+TKT-FY-00534,2025-11-06,Outbound Follow-up,Billing & Invoices,Faizan Ali,57,4.7,Yes,No,3
+TKT-FY-00535,2025-12-22,Inbound Call,Billing & Invoices,Faizan Ali,15,3.4,No,Yes,4
+TKT-FY-00536,2025-12-15,Outbound Follow-up,General Query,Rohan Chatterjee,72,1.7,No,Yes,4
+TKT-FY-00537,2026-10-16,Email,General Query,Zoya Naushad,170,6.6,No,Yes,5
+TKT-FY-00538,2026-02-16,Inbound Call,General Query,Zoya Naushad,18,2.8,No,Yes,3
+TKT-FY-00539,2026-04-21,Email,General Query,Zoya Naushad,112,1.7,No,Yes,4
+TKT-FY-00540,2025-11-02,Inbound Call,General Query,Zoya Naushad,21,11.5,No,No,3
+TKT-FY-00541,2025-05-02,Inbound Call,Technical Issue,Sneha Das,2,1.4,No,Yes,3
+TKT-FY-00542,2025-09-18,Inbound Call,Billing & Invoices,Zoya Naushad,21,6.3,Yes,No,4
+TKT-FY-00543,2025-09-07,Chat,Billing & Invoices,Rohan Chatterjee,18,1.6,No,No,3
+TKT-FY-00544,2026-01-27,Outbound Follow-up,Technical Issue,Rohan Chatterjee,194,5.1,No,Yes,5
+TKT-FY-00545,2026-07-05,Inbound Call,Billing & Invoices,Ankit Verma,14,2.0,No,Yes,5
+TKT-FY-00546,2025-11-24,Inbound Call,Billing & Invoices,Ankit Verma,2,7.0,Yes,No,3
+TKT-FY-00547,2026-11-04,Inbound Call,Contract Renewal,Faizan Ali,13,11.2,No,Yes,4
+TKT-FY-00548,2025-05-30,Chat,Account Onboarding,Ankit Verma,9,7.2,No,Yes,3
+TKT-FY-00549,2026-02-28,Chat,Billing & Invoices,Zoya Naushad,2,2.2,No,Yes,4
+TKT-FY-00550,2025-04-21,Email,Billing & Invoices,Sneha Das,193,1.1,No,No,3
+TKT-FY-00551,2026-04-03,Outbound Follow-up,Account Onboarding,Faizan Ali,169,3.1,No,Yes,5
+TKT-FY-00552,2025-05-16,Outbound Follow-up,Contract Renewal,Priya Nair,134,16.0,No,Yes,4
+TKT-FY-00553,2025-05-08,Outbound Follow-up,General Query,Zoya Naushad,91,5.2,No,Yes,5
+TKT-FY-00554,2025-07-18,Outbound Follow-up,Billing & Invoices,Sneha Das,135,6.5,No,No,3
+TKT-FY-00555,2025-09-01,Outbound Follow-up,Billing & Invoices,Ankit Verma,63,0.4,Yes,No,3
+TKT-FY-00556,2025-10-18,Outbound Follow-up,Account Onboarding,Sneha Das,150,5.3,No,Yes,4
+TKT-FY-00557,2025-11-20,Chat,Technical Issue,Ankit Verma,5,7.2,No,Yes,5
+TKT-FY-00558,2026-11-05,Inbound Call,General Query,Priya Nair,4,11.9,No,Yes,5
+TKT-FY-00559,2026-05-08,Inbound Call,Account Onboarding,Zoya Naushad,22,6.2,No,Yes,2
+TKT-FY-00560,2025-04-16,Email,Billing & Invoices,Ankit Verma,41,2.6,No,Yes,5
+TKT-FY-00561,2025-04-10,Inbound Call,Billing & Invoices,Faizan Ali,3,1.1,No,Yes,5
+TKT-FY-00562,2026-02-21,Chat,Account Onboarding,Zoya Naushad,3,6.2,Yes,No,5
+TKT-FY-00563,2025-08-26,Chat,Billing & Invoices,Rohan Chatterjee,22,5.5,No,No,4
+TKT-FY-00564,2025-06-04,Outbound Follow-up,Account Onboarding,Sneha Das,81,14.6,Yes,No,3
+TKT-FY-00565,2025-12-01,Inbound Call,Contract Renewal,Sneha Das,19,19.5,No,Yes,4
+TKT-FY-00566,2025-06-13,Inbound Call,Technical Issue,Rohan Chatterjee,13,3.8,No,No,5
+TKT-FY-00567,2026-04-08,Inbound Call,Billing & Invoices,Ankit Verma,4,5.1,Yes,No,4
+TKT-FY-00568,2025-12-10,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,61,6.5,No,Yes,2
+TKT-FY-00569,2025-07-19,Outbound Follow-up,Account Onboarding,Zoya Naushad,185,4.3,No,Yes,5
+TKT-FY-00570,2026-11-16,Email,General Query,Sneha Das,154,12.1,No,Yes,5
+TKT-FY-00571,2026-05-22,Outbound Follow-up,General Query,Rohan Chatterjee,36,21.6,Yes,No,3
+TKT-FY-00572,2026-09-24,Outbound Follow-up,Billing & Invoices,Faizan Ali,38,1.0,No,Yes,5
+TKT-FY-00573,2026-06-14,Email,Account Onboarding,Ankit Verma,75,10.4,No,No,4
+TKT-FY-00574,2025-12-08,Inbound Call,General Query,Rohan Chatterjee,4,8.2,No,No,4
+TKT-FY-00575,2025-11-23,Inbound Call,General Query,Rohan Chatterjee,22,5.3,No,No,4
+TKT-FY-00576,2025-06-07,Outbound Follow-up,General Query,Rohan Chatterjee,112,5.6,No,Yes,5
+TKT-FY-00577,2026-03-18,Email,Technical Issue,Zoya Naushad,130,4.1,No,Yes,4
+TKT-FY-00578,2026-06-19,Chat,Technical Issue,Rohan Chatterjee,12,2.3,No,Yes,5
+TKT-FY-00579,2025-12-11,Inbound Call,Billing & Invoices,Ankit Verma,18,6.1,Yes,No,4
+TKT-FY-00580,2026-01-01,inbound call,Billing & Invoices,Zoya Naushad,15,0.9,No,Yes,4
+TKT-FY-00581,2025-10-03,Chat,General Query,Sneha Das,20,22.8,No,Yes,2
+TKT-FY-00582,2026-01-08,Chat,Billing & Invoices,Faizan Ali,4,2.7,No,Yes,5
+TKT-FY-00583,2026-04-08,Email,Technical Issue,Faizan Ali,45,3.1,No,Yes,4
+TKT-FY-00584,2025-05-02,Outbound Follow-up,General Query,Sneha Das,35,4.0,No,No,4
+TKT-FY-00585,2026-11-19,Inbound Call,General Query,Faizan Ali,17,11.8,No,Yes,5
+TKT-FY-00586,2025-10-13,Inbound Call,General Query,Ankit Verma,10,21.7,Yes,No,4
+TKT-FY-00587,2026-01-12,Email,Account Onboarding,Sneha Das,99,5.0,No,Yes,5
+TKT-FY-00588,2025-07-24,Outbound Follow-up,Billing & Invoices,Ankit Verma,70,3.7,No,Yes,4
+TKT-FY-00589,2026-09-15,Email,Contract Renewal,Zoya Naushad,100,16.3,No,Yes,5
+TKT-FY-00590,2025-04-14,Inbound Call,Billing & Invoices,Rohan Chatterjee,18,1.8,No,Yes,5
+TKT-FY-00591,2026-05-30,Email,General Query,Priya Nair,170,12.3,No,Yes,5
+TKT-FY-00592,2026-07-13,Inbound Call,Billing & Invoices,Priya Nair,16,2.5,No,Yes,3
+TKT-FY-00593,2026-06-05,Chat,Technical Issue,Rohan Chatterjee,9,15.2,Yes,No,2
+TKT-FY-00594,2025-08-04,Chat,Billing & Invoices,Priya Nair,13,5.9,No,No,
+TKT-FY-00595,2026-10-20,Inbound Call,Contract Renewal,Priya Nair,6,40.1,No,Yes,2
+TKT-FY-00596,2026-10-27,Email,Account Onboarding,Sneha Das,138,2.3,No,No,3
+TKT-FY-00597,2025-04-16,Email,Technical Issue,Ankit Verma,116,8.9,Yes,No,2
+TKT-FY-00598,2026-10-22,Inbound Call,Billing & Invoices,Zoya Naushad,19,2.7,No,Yes,4
+TKT-FY-00599,2026-04-03,Email,Contract Renewal,Faizan Ali,117,17.0,No,Yes,
+TKT-FY-00600,2025-10-28,Inbound Call,Contract Renewal,Sneha Das,4,20.5,No,Yes,3
+TKT-FY-00601,2026-06-18,Outbound Follow-up,Technical Issue,Ankit Verma,60,4.9,No,Yes,4
+TKT-FY-00602,2025-10-22,Email,Technical Issue,Zoya Naushad,26,7.0,No,Yes,5
+TKT-FY-00603,2025-06-23,Inbound Call,Technical Issue,Priya Nair,19,6.4,No,Yes,5
+TKT-FY-00604,2025-08-15,Inbound Call,Billing & Invoices,Priya Nair,22,2.0,No,Yes,4
+TKT-FY-00605,2026-05-25,Inbound Call,Billing & Invoices,Priya Nair,17,0.6,No,Yes,5
+TKT-FY-00606,2026-04-18,Outbound Follow-up,Contract Renewal,Zoya Naushad,120,14.1,No,No,4
+TKT-FY-00607,2026-09-17,Inbound Call,General Query,Zoya Naushad,10,10.3,No,No,5
+TKT-FY-00608,2025-05-17,Inbound Call,Technical Issue,Rohan Chatterjee,5,1.9,No,Yes,5
+TKT-FY-00609,2025-09-12,Chat,Account Onboarding,Zoya Naushad,19,9.6,Yes,No,4
+TKT-FY-00610,2026-01-21,Inbound Call,Contract Renewal,Rohan Chatterjee,5,12.7,No,Yes,5
+TKT-FY-00611,2026-11-02,Email,Account Onboarding,Faizan Ali,54,10.5,No,No,
+TKT-FY-00612,2025-10-29,Chat,General Query,Ankit Verma,21,14.8,No,Yes,3
+TKT-FY-00613,2025-06-18,Chat,Billing & Invoices,Rohan Chatterjee,11,4.9,Yes,No,4
+TKT-FY-00614,2025-05-18,Outbound Follow-up,Technical Issue,Zoya Naushad,75,13.8,Yes,No,1
+TKT-FY-00615,2025-09-02,Inbound Call,General Query,Zoya Naushad,5,14.1,No,Yes,4
+TKT-FY-00616,2025-05-26,Chat,Contract Renewal,Sneha Das,13,19.8,No,Yes,3
+TKT-FY-00617,2026-08-12,Inbound Call,General Query,Faizan Ali,8,3.9,No,No,5
+TKT-FY-00618,2026-10-13,Chat,General Query,Faizan Ali,20,10.8,No,Yes,4
+TKT-FY-00619,2026-02-08,Outbound Follow-up,Billing & Invoices,Priya Nair,56,2.2,No,Yes,5
+TKT-FY-00620,2025-05-20,Outbound Follow-up,Billing & Invoices,Priya Nair,141,1.5,No,Yes,4
+TKT-FY-00621,2026-09-03,Inbound Call,Technical Issue,Ankit Verma,13,15.2,Yes,No,3
+TKT-FY-00622,2026-05-06,Inbound Call,Billing & Invoices,Ankit Verma,14,3.7,No,Yes,4
+TKT-FY-00623,2025-07-31,Inbound Call,Account Onboarding,Ankit Verma,5,5.5,No,Yes,5
+TKT-FY-00624,2026-07-06,Chat,Contract Renewal,Priya Nair,17,21.8,No,Yes,4
+TKT-FY-00625,2025-06-14,Outbound Follow-up,General Query,Faizan Ali,59,26.8,No,No,3
+TKT-FY-00626,2025-10-16,Inbound Call,Account Onboarding,Zoya Naushad,4,6.5,No,Yes,4
+TKT-FY-00627,2026-02-02,Email,General Query,Sneha Das,164,27.1,No,No,4
+TKT-FY-00628,2025-12-26,Inbound Call,Billing & Invoices,Sneha Das,11,1.0,No,Yes,5
+TKT-FY-00629,2026-03-13,Outbound Follow-up,Account Onboarding,Faizan Ali,163,6.1,No,Yes,4
+TKT-FY-00630,2026-11-12,Email,Account Onboarding,Priya Nair,107,18.6,Yes,No,4
+TKT-FY-00631,2026-03-23,Chat,General Query,Zoya Naushad,15,6.5,No,Yes,5
+TKT-FY-00632,2026-03-27,Chat,Billing & Invoices,Priya Nair,5,0.5,No,Yes,4
+TKT-FY-00633,2026-10-01,Inbound Call,Billing & Invoices,Ankit Verma,20,5.5,Yes,No,1
+TKT-FY-00634,2026-01-23,Chat,Account Onboarding,Priya Nair,17,9.0,No,Yes,4
+TKT-FY-00635,2026-01-28,Inbound Call,Technical Issue,Sneha Das,8,1.1,No,Yes,5
+TKT-FY-00636,2025-05-27,Email,Billing & Invoices,Priya Nair,94,7.0,Yes,No,4
+TKT-FY-00637,2026-05-02,Inbound Call,General Query,Priya Nair,15,5.9,No,Yes,5
+TKT-FY-00638,2026-02-28,Inbound Call,Account Onboarding,Sneha Das,7,3.4,No,Yes,5
+TKT-FY-00639,2026-02-19,Email,Technical Issue,Ankit Verma,169,1.2,No,Yes,5
+TKT-FY-00640,2026-07-10,Outbound Follow-up,General Query,Zoya Naushad,187,7.2,No,Yes,5
+TKT-FY-00641,2025-12-03,Inbound Call,Billing & Invoices,Zoya Naushad,9,1.5,No,Yes,5
+TKT-FY-00642,2025-08-01,Inbound Call,Billing & Invoices,Priya Nair,10,1.0,No,Yes,1
+TKT-FY-00643,2026-09-07,Inbound Call,General Query,Priya Nair,4,7.1,No,Yes,5
+TKT-FY-00644,2026-06-16,Inbound Call,Billing & Invoices,Sneha Das,18,2.2,No,Yes,4
+TKT-FY-00645,2026-09-21,Inbound Call,Account Onboarding,Priya Nair,12,8.7,No,Yes,4
+TKT-FY-00646,2025-06-04,Inbound Call,Contract Renewal,Ankit Verma,15,14.4,No,Yes,4
+TKT-FY-00647,2025-12-15,Chat,General Query,Priya Nair,6,11.3,No,No,5
+TKT-FY-00648,2026-08-26,Chat,Technical Issue,Zoya Naushad,9,3.4,No,Yes,5
+TKT-FY-00649,2026-02-20,Inbound Call,Technical Issue,Ankit Verma,2,3.5,No,Yes,5
+TKT-FY-00650,2025-08-22,Inbound Call,Technical Issue,Rohan Chatterjee,16,6.8,No,Yes,
+TKT-FY-00651,2026-09-10,Outbound Follow-up,General Query,Ankit Verma,110,13.5,No,Yes,4
+TKT-FY-00652,2025-10-31,Email,Technical Issue,Sneha Das,108,1.0,Yes,No,5
+TKT-FY-00653,2026-07-27,Inbound Call,Billing & Invoices,Rohan Chatterjee,22,2.4,No,Yes,5
+TKT-FY-00654,2026-05-01,Inbound Call,Technical Issue,Faizan Ali,15,3.0,No,Yes,5
+TKT-FY-00655,2026-08-17,Inbound Call,Billing & Invoices,Ankit Verma,13,7.2,No,Yes,4
+TKT-FY-00656,2026-04-29,Chat,Billing & Invoices,Zoya Naushad,16,6.7,Yes,No,3
+TKT-FY-00657,2025-09-06,Inbound Call,Contract Renewal,Rohan Chatterjee,20,17.1,No,Yes,5
+TKT-FY-00658,2025-06-11,Chat,Billing & Invoices,Priya Nair,11,1.7,No,Yes,5
+TKT-FY-00659,2026-06-17,Inbound Call,General Query,Ankit Verma,6,30.1,Yes,No,2
+TKT-FY-00660,2026-03-22,Chat, General Query ,Zoya Naushad,17,6.0,No,Yes,5
+TKT-FY-00661,2026-06-23,Inbound Call,Billing & Invoices,Sneha Das,3,7.4,Yes,No,3
+TKT-FY-00662,2026-05-14,Email,Account Onboarding,Zoya Naushad,26,7.5,No,Yes,5
+TKT-FY-00663,2026-03-07,Email,Billing & Invoices,Rohan Chatterjee,153,1.6,No,No,4
+TKT-FY-00664,2025-09-06,Inbound Call,Billing & Invoices,Rohan Chatterjee,17,3.2,No,Yes,5
+TKT-FY-00665,2026-04-09,Inbound Call,General Query,Ankit Verma,7,15.1,No,No,5
+TKT-FY-00666,2026-07-30,Inbound Call,Billing & Invoices,Zoya Naushad,9,6.0,Yes,No,1
+TKT-FY-00667,2026-09-28,Outbound Follow-up,Billing & Invoices,Priya Nair,168,2.1,No,Yes,3
+TKT-FY-00668,2026-09-11,Inbound Call,Technical Issue,Faizan Ali,18,4.6,No,Yes,1
+TKT-FY-00669,2026-07-12,Inbound Call,General Query,Zoya Naushad,9,10.8,No,No,5
+TKT-FY-00670,2025-11-26,Email,Contract Renewal,Zoya Naushad,107,4.1,No,Yes,5
+TKT-FY-00671,2026-03-29,Inbound Call,General Query,Zoya Naushad,22,7.8,No,Yes,5
+TKT-FY-00672,2025-06-18,Inbound Call,Technical Issue,Priya Nair,12,5.9,No,Yes,4
+TKT-FY-00673,2025-08-25,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,66,1.8,No,Yes,4
+TKT-FY-00674,2026-08-02,Chat,Technical Issue,Priya Nair,21,13.0,No,Yes,3
+TKT-FY-00675,2026-03-09,Outbound Follow-up,Billing & Invoices,Ankit Verma,119,1.9,No,No,4
+TKT-FY-00676,2025-08-15,Chat,Account Onboarding,Ankit Verma,18,6.6,No,Yes,4
+TKT-FY-00677,2025-06-30,Inbound Call,Account Onboarding,Priya Nair,9,4.2,Yes,No,2
+TKT-FY-00678,2025-06-05,Outbound Follow-up,General Query,Ankit Verma,194,12.7,No,Yes,1
+TKT-FY-00679,2026-06-25,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,125,5.8,No,Yes,3
+TKT-FY-00680,2026-08-05,Inbound Call,Contract Renewal,Rohan Chatterjee,8,17.6,No,Yes,4
+TKT-FY-00681,2025-04-04,Inbound Call,Billing & Invoices,Faizan Ali,17,1.8,No,Yes,4
+TKT-FY-00682,2026-08-09,Email,General Query,Faizan Ali,126,2.8,No,Yes,5
+TKT-FY-00683,2025-07-24,Inbound Call,Billing & Invoices,Faizan Ali,6,1.9,No,Yes,4
+TKT-FY-00684,2026-01-08,Outbound Follow-up,General Query,Zoya Naushad,67,11.6,No,Yes,
+TKT-FY-00685,2025-12-30,Inbound Call,Billing & Invoices,Sneha Das,14,4.5,Yes,No,5
+TKT-FY-00686,2026-08-31,Chat,Account Onboarding,Faizan Ali,19,1.6,No,Yes,5
+TKT-FY-00687,2026-10-04,Outbound Follow-up,Billing & Invoices,Zoya Naushad,160,6.3,Yes,No,3
+TKT-FY-00688,2026-09-24,Inbound Call,General Query,Faizan Ali,13,7.5,No,Yes,4
+TKT-FY-00689,2026-02-04,Email,Contract Renewal,Priya Nair,179,17.0,No,Yes,4
+TKT-FY-00690,2025-12-10,Chat,Account Onboarding,Priya Nair,17,9.8,No,Yes,5
+TKT-FY-00691,2025-06-18,Inbound Call,Billing & Invoices,Ankit Verma,5,3.6,No,Yes,5
+TKT-FY-00692,2025-11-05,Inbound Call,General Query,Rohan Chatterjee,7,13.8,Yes,No,4
+TKT-FY-00693,2026-04-12,Inbound Call,Account Onboarding,Ankit Verma,10,9.2,No,Yes,5
+TKT-FY-00694,2026-09-02,Email,Account Onboarding,Zoya Naushad,37,5.7,No,Yes,3
+TKT-FY-00695,2026-04-07,Inbound Call,Technical Issue,Zoya Naushad,18,12.7,No,No,3
+TKT-FY-00696,2026-02-03,Chat,Technical Issue,Rohan Chatterjee,22,6.4,No,Yes,5
+TKT-FY-00697,2025-04-04,Outbound Follow-up,General Query,Sneha Das,68,6.7,No,Yes,3
+TKT-FY-00698,2026-07-03,Outbound Follow-up,Technical Issue,Rohan Chatterjee,134,3.6,No,Yes,4
+TKT-FY-00699,2025-04-18,Inbound Call,Technical Issue,Faizan Ali,18,1.4,No,Yes,3
+TKT-FY-00700,2026-07-07,Chat,Contract Renewal,Rohan Chatterjee,20,37.8,No,Yes,3
+TKT-FY-00701,2026-05-20,Email,Technical Issue,Faizan Ali,105,0.9,No,Yes,5
+TKT-FY-00702,2025-12-29,Inbound Call,Contract Renewal,Sneha Das,21,16.6,No,Yes,3
+TKT-FY-00703,2025-10-01,Inbound Call,General Query,Ankit Verma,6,9.0,No,Yes,4
+TKT-FY-00704,2026-04-22,Inbound Call,Billing & Invoices,Sneha Das,20,3.2,No,Yes,5
+TKT-FY-00705,2026-08-26,Inbound Call,Account Onboarding,Priya Nair,5,19.2,Yes,No,3
+TKT-FY-00706,2026-01-01,Inbound Call,Technical Issue,Sneha Das,20,7.2,No,Yes,4
+TKT-FY-00707,2026-05-12,Chat,Account Onboarding,Rohan Chatterjee,14,3.7,No,Yes,4
+TKT-FY-00708,2025-05-30,Chat,General Query,Ankit Verma,4,7.4,No,Yes,5
+TKT-FY-00709,2025-12-02,Email,General Query,Ankit Verma,92,10.3,No,Yes,5
+TKT-FY-00710,2025-12-10,Inbound Call,Billing & Invoices,Rohan Chatterjee,17,0.8,No,Yes,4
+TKT-FY-00711,2026-01-14,Chat,Billing & Invoices,Sneha Das,13,0.8,No,No,4
+TKT-FY-00712,2026-02-13,Inbound Call,General Query,Priya Nair,11,2.0,No,Yes,5
+TKT-FY-00713,2025-10-03,Inbound Call,Billing & Invoices,Faizan Ali,17,6.2,Yes,No,3
+TKT-FY-00714,2025-10-06,Outbound Follow-up,Contract Renewal,Ankit Verma,146,19.4,No,No,5
+TKT-FY-00715,2026-05-12,Inbound Call,Technical Issue,Priya Nair,4,5.3,No,Yes,4
+TKT-FY-00716,2026-11-05,Outbound Follow-up,Technical Issue,Faizan Ali,47,5.6,No,Yes,4
+TKT-FY-00717,2025-06-16,Email,Billing & Invoices,Sneha Das,163,0.6,No,Yes,5
+TKT-FY-00718,2025-06-12,Email,Billing & Invoices,Zoya Naushad,95,1.2,No,Yes,5
+TKT-FY-00719,2026-04-06,Outbound Follow-up,Account Onboarding,Ankit Verma,30,3.0,Yes,No,4
+TKT-FY-00720,2025-05-26,Inbound Call,Account Onboarding,Priya Nair,6,9.0,No,Yes,2
+TKT-FY-00721,2026-11-06,Inbound Call,Billing & Invoices,Zoya Naushad,11,1.5,No,Yes,5
+TKT-FY-00722,2025-06-13,Inbound Call,Billing & Invoices,Sneha Das,20,6.1,Yes,No,2
+TKT-FY-00723,2025-10-11,Email,General Query,Ankit Verma,32,4.8,No,Yes,5
+TKT-FY-00724,2025-08-28,Email,Account Onboarding,Rohan Chatterjee,102,5.7,No,Yes,3
+TKT-FY-00725,2026-02-24,Inbound Call,Technical Issue,Sneha Das,15,4.6,Yes,No,5
+TKT-FY-00726,2026-04-14,Chat,Contract Renewal,Zoya Naushad,3,12.2,No,Yes,4
+TKT-FY-00727,2026-04-21,Email,Technical Issue,Priya Nair,36,12.1,Yes,No,3
+TKT-FY-00728,2026-08-19,Chat,Account Onboarding,Priya Nair,15,6.3,No,Yes,5
+TKT-FY-00729,2026-11-18,Chat,General Query,Rohan Chatterjee,12,7.9,No,No,5
+TKT-FY-00730,2025-04-02,Outbound Follow-up,Billing & Invoices,Zoya Naushad,69,3.4,No,Yes,5
+TKT-FY-00731,2026-05-01,Inbound Call,General Query,Faizan Ali,16,6.4,No,Yes,3
+TKT-FY-00732,2026-07-13,Chat,Contract Renewal,Zoya Naushad,16,6.3,Yes,No,5
+TKT-FY-00733,2026-05-20,Chat,General Query,Zoya Naushad,21,12.6,No,Yes,2
+TKT-FY-00734,2026-01-26,Chat,Account Onboarding,Rohan Chatterjee,2,9.6,No,Yes,4
+TKT-FY-00735,2026-03-03,Chat,Technical Issue,Faizan Ali,21,1.2,No,No,4
+TKT-FY-00736,2025-08-18,Email,Technical Issue,Priya Nair,74,1.0,No,Yes,5
+TKT-FY-00737,2026-09-21,Inbound Call,Contract Renewal,Faizan Ali,22,44.3,Yes,No,2
+TKT-FY-00738,2026-05-20,Outbound Follow-up,General Query,Sneha Das,36,4.7,No,Yes,1
+TKT-FY-00739,2025-07-28,Inbound Call,Contract Renewal,Zoya Naushad,9,11.0,No,Yes,4
+TKT-FY-00740,2026-04-16,Inbound Call,Billing & Invoices,Ankit Verma,2,2.5,No,Yes,4
+TKT-FY-00741,2025-10-25,Inbound Call,Technical Issue,Sneha Das,9,6.1,No,Yes,4
+TKT-FY-00742,2025-05-22,Inbound Call,Contract Renewal,Ankit Verma,12,16.5,No,No,2
+TKT-FY-00743,2026-04-07,Outbound Follow-up,Billing & Invoices,Faizan Ali,39,1.4,No,No,4
+TKT-FY-00744,2026-04-01,Chat,Account Onboarding,Ankit Verma,14,5.6,No,No,5
+TKT-FY-00745,2025-04-16,Email,General Query,Rohan Chatterjee,52,9.7,No,Yes,4
+TKT-FY-00746,2026-04-23,Inbound Call,General Query,Ankit Verma,21,4.9,No,No,4
+TKT-FY-00747,2026-11-06,Inbound Call,General Query,Sneha Das,6,5.8,No,Yes,
+TKT-FY-00748,2026-03-24,Chat,Billing & Invoices,Rohan Chatterjee,18,2.3,Yes,No,5
+TKT-FY-00749,2026-04-26,Inbound Call,Technical Issue,Priya Nair,8,5.5,No,Yes,4
+TKT-FY-00750,2026-11-09,Email,General Query,Priya Nair,66,28.7,No,Yes,3
+TKT-FY-00751,2026-01-09,Inbound Call,Billing & Invoices,Faizan Ali,12,1.7,No,Yes,
+TKT-FY-00752,2025-04-07,Inbound Call,Billing & Invoices,Zoya Naushad,6,1.1,No,Yes,2
+TKT-FY-00753,2025-07-30,Inbound Call,Billing & Invoices,Priya Nair,7,2.3,No,No,5
+TKT-FY-00754,2025-04-14,Chat,Billing & Invoices,Faizan Ali,5,1.1,No,Yes,3
+TKT-FY-00755,2026-02-16,Email,Contract Renewal,Faizan Ali,41,43.1,Yes,No,3
+TKT-FY-00756,2026-05-28,Inbound Call,Account Onboarding,Faizan Ali,9,9.0,No,Yes,3
+TKT-FY-00757,2025-08-29,Chat,Technical Issue,Rohan Chatterjee,18,6.8,No,No,5
+TKT-FY-00758,2025-05-10,Email,General Query,Faizan Ali,155,8.7,No,Yes,4
+TKT-FY-00759,2026-11-03,Outbound Follow-up,General Query,Ankit Verma,188,9.5,Yes,No,4
+TKT-FY-00760,2026-09-08,Outbound Follow-up,Billing & Invoices,Ankit Verma,121,3.6,No,Yes,3
+TKT-FY-00761,2025-12-27,Inbound Call,Billing & Invoices,Zoya Naushad,16,1.5,No,Yes,4
+TKT-FY-00762,2025-09-14,Inbound Call,Billing & Invoices,Rohan Chatterjee,10,1.6,No,Yes,5
+TKT-FY-00763,2026-07-23,Inbound Call,Billing & Invoices,Zoya Naushad,13,5.1,Yes,No,2
+TKT-FY-00764,2026-08-10,Chat,Technical Issue,Rohan Chatterjee,21,7.6,No,Yes,1
+TKT-FY-00765,2025-09-30,Inbound Call,Technical Issue,Ankit Verma,14,6.0,Yes,No,5
+TKT-FY-00766,2026-11-02,Outbound Follow-up,Billing & Invoices,Faizan Ali,78,2.2,No,Yes,4
+TKT-FY-00767,2026-07-27,Inbound Call,Technical Issue,Ankit Verma,15,11.5,Yes,No,3
+TKT-FY-00768,2025-06-18,Chat,Billing & Invoices,Faizan Ali,13,1.8,No,Yes,4
+TKT-FY-00769,2025-10-16,Inbound Call,Account Onboarding,Zoya Naushad,6,10.9,No,Yes,5
+TKT-FY-00770,2026-09-10,Outbound Follow-up,Billing & Invoices,Ankit Verma,41,1.0,No,Yes,5
+TKT-FY-00771,2025-05-27,Inbound Call,Account Onboarding,Rohan Chatterjee,3,7.4,Yes,No,5
+TKT-FY-00772,2025-11-21,Inbound Call,Billing & Invoices,Faizan Ali,18,4.7,Yes,No,4
+TKT-FY-00773,2025-12-07,Inbound Call,Contract Renewal,Rohan Chatterjee,19,17.6,No,Yes,5
+TKT-FY-00774,2025-10-06,Chat,Account Onboarding,Rohan Chatterjee,21,4.4,No,Yes,4
+TKT-FY-00775,2026-11-25,Outbound Follow-up,Billing & Invoices,Ankit Verma,179,2.2,No,Yes,4
+TKT-FY-00776,2026-06-23,Inbound Call,Account Onboarding,Ankit Verma,13,8.5,No,Yes,3
+TKT-FY-00777,2025-08-30,Email,Technical Issue,Ankit Verma,123,2.0,No,Yes,4
+TKT-FY-00778,2026-09-13,Inbound Call,Contract Renewal,Sneha Das,11,3.8,No,Yes,4
+TKT-FY-00779,2026-07-08,Inbound Call,Contract Renewal,Zoya Naushad,5,18.3,No,No,2
+TKT-FY-00780,2025-04-17,Chat,Account Onboarding,Faizan Ali,16,8.8,No,Yes,
+TKT-FY-00781,2025-06-09,Inbound Call,General Query,Faizan Ali,16,2.5,No,Yes,3
+TKT-FY-00782,2026-08-13,Inbound Call,Billing & Invoices,Zoya Naushad,21,5.4,Yes,No,1
+TKT-FY-00783,2026-07-09,Chat,General Query,Ankit Verma,13,11.3,No,Yes,2
+TKT-FY-00784,2026-04-22,Email,Account Onboarding,Faizan Ali,193,5.2,No,No,
+TKT-FY-00785,2026-07-15,Inbound Call,Contract Renewal,Priya Nair,9,2.7,Yes,No,
+TKT-FY-00786,2026-08-13,Chat,Account Onboarding,Rohan Chatterjee,5,9.7,No,No,3
+TKT-FY-00787,2025-10-16,Email,Account Onboarding,Sneha Das,78,5.2,No,Yes,4
+TKT-FY-00788,2025-04-09,Chat,General Query,Ankit Verma,8,2.5,No,Yes,3
+TKT-FY-00789,2025-08-12,Inbound Call,Technical Issue,Ankit Verma,5,6.2,No,Yes,3
+TKT-FY-00790,2025-10-15,Chat,Account Onboarding,Faizan Ali,6,7.7,No,Yes,4
+TKT-FY-00791,2025-10-21,Email,Contract Renewal,Ankit Verma,122,17.5,No,Yes,
+TKT-FY-00792,2025-04-14,Inbound Call,General Query,Faizan Ali,15,10.0,Yes,No,4
+TKT-FY-00793,2025-07-02,Inbound Call,Account Onboarding,Rohan Chatterjee,21,5.7,No,No,5
+TKT-FY-00794,2025-04-24,Outbound Follow-up,Account Onboarding,Priya Nair,31,8.7,No,Yes,5
+TKT-FY-00795,2026-11-23,Chat,Account Onboarding,Rohan Chatterjee,21,6.5,No,Yes,4
+TKT-FY-00796,2026-11-02,Inbound Call,Account Onboarding,Rohan Chatterjee,8,14.3,Yes,No,2
+TKT-FY-00797,2026-02-03,Outbound Follow-up,Technical Issue,Priya Nair,67,2.5,No,Yes,4
+TKT-FY-00798,2026-04-22,Inbound Call,Technical Issue,Ankit Verma,4,3.2,No,Yes,5
+TKT-FY-00799,2025-12-21,Inbound Call,Technical Issue,Ankit Verma,2,3.7,No,Yes,4
+TKT-FY-00800,2026-03-03,Inbound Call,General Query,Ankit Verma,11,6.7,No,No,4
+TKT-FY-00801,2025-07-03,Inbound Call,Billing & Invoices,Sneha Das,13,3.5,No,Yes,4
+TKT-FY-00802,2026-04-27,Email,Billing & Invoices,Zoya Naushad,56,2.3,No,Yes,5
+TKT-FY-00803,2026-06-15,Email,Account Onboarding,Faizan Ali,119,7.8,No,Yes,2
+TKT-FY-00804,2026-08-09,Chat,Account Onboarding,Zoya Naushad,22,7.4,No,No,4
+TKT-FY-00805,2026-05-09,Inbound Call,Billing & Invoices,Zoya Naushad,22,1.7,No,Yes,5
+TKT-FY-00806,2026-09-16,Inbound Call,Technical Issue,Priya Nair,11,4.4,No,Yes,5
+TKT-FY-00807,2026-10-15,Inbound Call,Billing & Invoices,Sneha Das,13,1.3,No,Yes,1
+TKT-FY-00808,2025-07-12,Outbound Follow-up,Billing & Invoices,Zoya Naushad,131,2.6,No,No,5
+TKT-FY-00809,2025-07-30,Inbound Call,General Query,Zoya Naushad,16,4.5,No,Yes,3
+TKT-FY-00810,2026-11-20,Outbound Follow-up,General Query,Sneha Das,52,3.9,No,Yes,4
+TKT-FY-00811,2026-03-23,Outbound Follow-up,General Query,Zoya Naushad,27,27.0,Yes,No,5
+TKT-FY-00812,2025-05-29,Email,Technical Issue,Ankit Verma,179,7.3,No,Yes,5
+TKT-FY-00813,2025-10-22,Chat,Contract Renewal,Priya Nair,9,16.0,No,No,4
+TKT-FY-00814,2025-06-01,Outbound Follow-up,Technical Issue,Ankit Verma,60,9.3,Yes,No,4
+TKT-FY-00815,2025-08-29,Outbound Follow-up,Account Onboarding,Faizan Ali,146,7.9,Yes,No,5
+TKT-FY-00816,2025-10-14,Chat,General Query,Zoya Naushad,12,4.8,No,Yes,4
+TKT-FY-00817,2026-10-25,Outbound Follow-up,Contract Renewal,Faizan Ali,50,8.4,No,No,4
+TKT-FY-00818,2026-09-04,Email,Billing & Invoices,Ankit Verma,47,2.7,No,Yes,4
+TKT-FY-00819,2025-06-10,Chat,Account Onboarding,Rohan Chatterjee,8,10.8,No,No,2
+TKT-FY-00820,2026-10-19,Inbound Call,Contract Renewal,Priya Nair,9,16.0,No,Yes,5
+TKT-FY-00821,2026-04-21,Outbound Follow-up,Billing & Invoices,Faizan Ali,110,3.6,No,Yes,4
+TKT-FY-00822,2026-06-11,Chat,Technical Issue,Faizan Ali,22,7.4,No,Yes,4
+TKT-FY-00823,2025-06-07,Inbound Call,Technical Issue,Rohan Chatterjee,5,1.7,No,Yes,4
+TKT-FY-00824,2026-03-26,Inbound Call,Technical Issue,Ankit Verma,12,6.2,No,No,5
+TKT-FY-00825,2025-06-04,Inbound Call,General Query,Ankit Verma,12,14.4,No,Yes,5
+TKT-FY-00826,2025-06-28,Chat,Technical Issue,Faizan Ali,3,2.9,No,No,5
+TKT-FY-00827,2026-01-16,Inbound Call,General Query,Faizan Ali,14,27.8,Yes,No,4
+TKT-FY-00828,2026-10-21,Inbound Call,Account Onboarding,Zoya Naushad,7,8.6,No,Yes,3
+TKT-FY-00829,2025-04-14,Outbound Follow-up,General Query,Faizan Ali,146,11.9,No,Yes,5
+TKT-FY-00830,2025-07-28,Email,General Query,Rohan Chatterjee,107,9.5,No,Yes,4
+TKT-FY-00831,2025-07-09,Inbound Call,General Query,Ankit Verma,11,4.5,No,Yes,4
+TKT-FY-00832,2026-09-04,Inbound Call,Account Onboarding,Rohan Chatterjee,14,5.6,No,Yes,5
+TKT-FY-00833,2025-07-19,Inbound Call,Billing & Invoices,Sneha Das,22,1.9,No,Yes,3
+TKT-FY-00834,2025-11-28,Inbound Call,Account Onboarding,Rohan Chatterjee,22,9.1,No,Yes,4
+TKT-FY-00835,2026-08-12,Outbound Follow-up,General Query,Faizan Ali,138,3.2,No,Yes,4
+TKT-FY-00836,2025-04-15,Email,Contract Renewal,Ankit Verma,95,4.3,No,Yes,5
+TKT-FY-00837,2025-09-29,Inbound Call,Billing & Invoices,Zoya Naushad,19,7.0,Yes,No,3
+TKT-FY-00838,2026-08-08,Outbound Follow-up,Billing & Invoices,Sneha Das,162,3.1,No,Yes,5
+TKT-FY-00839,2025-07-20,Email,Account Onboarding,Zoya Naushad,167,4.4,Yes,No,5
+TKT-FY-00840,2025-05-24,Inbound Call,Technical Issue,Zoya Naushad,4,4.2,No,Yes,5
+TKT-FY-00841,2025-04-01,Inbound Call,Billing & Invoices,Sneha Das,11,1.9,No,Yes,5
+TKT-FY-00842,2025-11-01,Email,General Query,Faizan Ali,50,2.2,Yes,No,5
+TKT-FY-00843,2025-08-10,Inbound Call,Account Onboarding,Rohan Chatterjee,20,2.5,No,No,4
+TKT-FY-00844,2026-10-02,Outbound Follow-up,General Query,Priya Nair,133,3.5,No,Yes,5
+TKT-FY-00845,2026-04-29,Chat,General Query,Faizan Ali,22,9.8,No,No,4
+TKT-FY-00846,2025-04-16,Email,General Query,Priya Nair,56,10.9,No,Yes,5
+TKT-FY-00847,2026-07-18,Inbound Call,Technical Issue,Rohan Chatterjee,10,11.0,No,No,2
+TKT-FY-00848,2026-06-18,Inbound Call,Account Onboarding,Ankit Verma,5,8.3,No,Yes,5
+TKT-FY-00849,2025-07-14,Outbound Follow-up,Billing & Invoices,Faizan Ali,161,3.4,No,Yes,5
+TKT-FY-00850,2026-06-09,Chat,Billing & Invoices,Ankit Verma,20,0.6,No,Yes,4
+TKT-FY-00851,2026-04-06,Chat,General Query,Ankit Verma,13,8.4,No,Yes,5
+TKT-FY-00852,2026-08-10,Inbound Call,Account Onboarding,Zoya Naushad,11,4.4,No,No,5
+TKT-FY-00853,2025-07-10,Inbound Call,Billing & Invoices,Priya Nair,19,3.1,Yes,No,5
+TKT-FY-00854,2026-10-20,Inbound Call,General Query,Sneha Das,19,7.1,No,Yes,5
+TKT-FY-00855,2026-06-02,Chat,General Query,Faizan Ali,18,2.2,No,No,5
+TKT-FY-00856,2026-10-03,Inbound Call,Billing & Invoices,Rohan Chatterjee,18,0.6,No,No,4
+TKT-FY-00857,2026-05-19,Email,Technical Issue,Zoya Naushad,99,2.8,No,Yes,4
+TKT-FY-00858,2025-10-03,Chat,General Query,Zoya Naushad,16,13.1,Yes,No,
+TKT-FY-00859,2026-01-06,Inbound Call,General Query,Zoya Naushad,13,4.1,No,No,3
+TKT-FY-00860,2026-02-08,Inbound Call,General Query,Ankit Verma,2,10.5,No,Yes,4
+TKT-FY-00861,2025-07-21,Inbound Call,Billing & Invoices,Ankit Verma,16,5.6,Yes,No,4
+TKT-FY-00862,2025-07-30,Inbound Call,General Query,Rohan Chatterjee,14,6.1,Yes,No,5
+TKT-FY-00863,2026-11-06,Inbound Call,Billing & Invoices,Ankit Verma,19,2.7,No,Yes,4
+TKT-FY-00864,2026-06-17,Chat,Technical Issue,Ankit Verma,6,9.2,Yes,No,3
+TKT-FY-00865,2026-07-12,Inbound Call,Billing & Invoices,Priya Nair,15,2.9,No,Yes,5
+TKT-FY-00866,2025-08-29,Inbound Call,Technical Issue,Rohan Chatterjee,9,1.6,No,Yes,4
+TKT-FY-00867,2026-01-14,Inbound Call,Account Onboarding,Sneha Das,21,11.3,No,Yes,3
+TKT-FY-00868,2025-04-24,Inbound Call,Contract Renewal,Ankit Verma,2,4.3,Yes,No,4
+TKT-FY-00869,2026-04-21,Inbound Call,Billing & Invoices,Ankit Verma,17,5.8,Yes,No,2
+TKT-FY-00870,2026-10-27,chat,General Query,Priya Nair,3,1.6,No,Yes,4
+TKT-FY-00871,2026-04-06,Outbound Follow-up,Billing & Invoices,Ankit Verma,118,0.8,No,Yes,3
+TKT-FY-00872,2025-11-06,Inbound Call,Technical Issue,Sneha Das,18,2.4,No,Yes,3
+TKT-FY-00873,2026-04-20,Email,Billing & Invoices,Sneha Das,192,1.1,No,No,5
+TKT-FY-00874,2025-10-01,Outbound Follow-up,Contract Renewal,Rohan Chatterjee,161,3.3,No,Yes,5
+TKT-FY-00875,2026-09-02,Email,Contract Renewal,Priya Nair,139,4.8,No,Yes,5
+TKT-FY-00876,2026-07-27,Inbound Call,Account Onboarding,Faizan Ali,6,10.9,No,Yes,5
+TKT-FY-00877,2026-01-27,Email,Technical Issue,Zoya Naushad,67,4.3,No,Yes,4
+TKT-FY-00878,2025-04-03,Email,Billing & Invoices,Faizan Ali,27,3.1,No,Yes,4
+TKT-FY-00879,2025-08-13,Chat,General Query,Zoya Naushad,7,8.9,No,Yes,4
+TKT-FY-00880,2025-06-20,Inbound Call, Account Onboarding ,Rohan Chatterjee,8,1.2,No,Yes,3
+TKT-FY-00881,2026-06-04,Email,General Query,Rohan Chatterjee,129,5.6,No,Yes,
+TKT-FY-00882,2025-11-03,Chat,Contract Renewal,Rohan Chatterjee,10,13.4,No,Yes,3
+TKT-FY-00883,2026-06-29,Outbound Follow-up,Contract Renewal,Priya Nair,185,13.6,No,Yes,5
+TKT-FY-00884,2026-08-05,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,136,3.5,No,Yes,5
+TKT-FY-00885,2025-07-24,Outbound Follow-up,Contract Renewal,Rohan Chatterjee,190,8.7,No,Yes,3
+TKT-FY-00886,2025-06-27,Outbound Follow-up,General Query,Faizan Ali,128,8.8,No,Yes,4
+TKT-FY-00887,2025-04-14,Inbound Call,Technical Issue,Faizan Ali,3,13.7,Yes,No,3
+TKT-FY-00888,2026-07-27,Inbound Call,Contract Renewal,Zoya Naushad,19,9.3,No,Yes,4
+TKT-FY-00889,2025-12-27,Inbound Call,General Query,Ankit Verma,6,9.0,No,Yes,
+TKT-FY-00890,2025-04-28,Email,General Query,Sneha Das,131,14.0,Yes,No,3
+TKT-FY-00891,2026-05-05,Inbound Call,Contract Renewal,Faizan Ali,14,17.0,No,Yes,4
+TKT-FY-00892,2026-11-04,Inbound Call,General Query,Sneha Das,12,14.2,No,Yes,3
+TKT-FY-00893,2026-02-17,Email,Billing & Invoices,Ankit Verma,63,2.7,No,Yes,4
+TKT-FY-00894,2026-01-29,Inbound Call,Contract Renewal,Faizan Ali,4,20.0,No,Yes,3
+TKT-FY-00895,2025-12-29,Outbound Follow-up,Technical Issue,Zoya Naushad,172,5.7,No,Yes,5
+TKT-FY-00896,2025-11-01,Outbound Follow-up,General Query,Faizan Ali,130,10.3,No,Yes,4
+TKT-FY-00897,2026-03-02,Email,General Query,Sneha Das,162,6.8,No,Yes,5
+TKT-FY-00898,2026-06-30,Chat,Billing & Invoices,Priya Nair,2,7.1,Yes,No,1
+TKT-FY-00899,2025-06-06,Inbound Call,General Query,Rohan Chatterjee,11,13.0,No,Yes,4
+TKT-FY-00900,2025-08-15,Chat,Billing & Invoices,Faizan Ali,6,0.5,No,Yes,5
+TKT-FY-00901,2025-05-15,Email,Technical Issue,Zoya Naushad,62,1.3,No,Yes,3
+TKT-FY-00902,2025-07-21,Chat,Billing & Invoices,Sneha Das,11,2.9,No,Yes,
+TKT-FY-00903,2025-06-07,Inbound Call,Contract Renewal,Zoya Naushad,21,12.7,Yes,No,5
+TKT-FY-00904,2026-09-16,Email,Account Onboarding,Priya Nair,171,8.4,No,No,4
+TKT-FY-00905,2026-11-17,Inbound Call,Technical Issue,Ankit Verma,21,11.1,No,Yes,3
+TKT-FY-00906,2026-01-16,Chat,Account Onboarding,Ankit Verma,7,16.3,Yes,No,1
+TKT-FY-00907,2025-11-07,Inbound Call,Billing & Invoices,Priya Nair,7,0.6,No,Yes,4
+TKT-FY-00908,2026-04-24,Inbound Call,General Query,Zoya Naushad,20,9.3,No,No,5
+TKT-FY-00909,2025-04-06,Inbound Call,Technical Issue,Ankit Verma,18,5.9,No,Yes,3
+TKT-FY-00910,2025-12-04,Chat,General Query,Sneha Das,6,27.6,Yes,No,1
+TKT-FY-00911,2025-07-08,Chat,General Query,Faizan Ali,4,4.7,No,Yes,5
+TKT-FY-00912,2026-11-26,Email,General Query,Faizan Ali,180,14.3,No,Yes,4
+TKT-FY-00913,2026-09-03,Outbound Follow-up,Billing & Invoices,Faizan Ali,124,7.6,Yes,No,3
+TKT-FY-00914,2026-11-27,Inbound Call,Technical Issue,Rohan Chatterjee,11,7.4,No,No,4
+TKT-FY-00915,2026-10-21,Inbound Call,Billing & Invoices,Sneha Das,13,0.6,No,Yes,5
+TKT-FY-00916,2026-07-09,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,56,6.2,No,Yes,5
+TKT-FY-00917,2026-05-20,Outbound Follow-up,General Query,Sneha Das,105,10.9,No,Yes,5
+TKT-FY-00918,2026-04-13,Chat,Billing & Invoices,Rohan Chatterjee,19,7.1,Yes,No,2
+TKT-FY-00919,2025-05-15,Outbound Follow-up,Technical Issue,Faizan Ali,48,4.0,No,Yes,3
+TKT-FY-00920,2025-06-05,Outbound Follow-up,Technical Issue,Rohan Chatterjee,127,3.0,No,Yes,4
+TKT-FY-00921,2025-09-17,Inbound Call,Account Onboarding,Ankit Verma,6,4.5,Yes,No,4
+TKT-FY-00922,2026-10-23,Inbound Call,Technical Issue,Ankit Verma,8,14.3,No,Yes,1
+TKT-FY-00923,2025-05-13,Outbound Follow-up,Billing & Invoices,Faizan Ali,140,2.2,No,Yes,3
+TKT-FY-00924,2026-10-01,Inbound Call,Contract Renewal,Priya Nair,7,21.6,No,Yes,5
+TKT-FY-00925,2025-12-23,Chat,Account Onboarding,Zoya Naushad,19,7.3,No,Yes,4
+TKT-FY-00926,2026-11-23,Chat,Technical Issue,Faizan Ali,12,14.5,No,Yes,3
+TKT-FY-00927,2025-09-08,Chat,Billing & Invoices,Ankit Verma,6,2.6,No,No,3
+TKT-FY-00928,2026-05-29,Inbound Call,Account Onboarding,Rohan Chatterjee,13,3.1,No,Yes,4
+TKT-FY-00929,2025-10-01,Inbound Call,General Query,Zoya Naushad,17,7.8,No,Yes,4
+TKT-FY-00930,2026-07-10,Inbound Call,Contract Renewal,Ankit Verma,15,13.7,No,Yes,5
+TKT-FY-00931,2026-05-20,Chat,General Query,Sneha Das,5,12.6,No,Yes,4
+TKT-FY-00932,2026-01-28,Email,Contract Renewal,Zoya Naushad,187,14.3,Yes,No,4
+TKT-FY-00933,2025-08-14,Outbound Follow-up,Account Onboarding,Zoya Naushad,75,10.9,No,Yes,5
+TKT-FY-00934,2026-04-28,Chat,General Query,Priya Nair,9,5.2,No,Yes,5
+TKT-FY-00935,2026-05-15,Inbound Call,Contract Renewal,Ankit Verma,3,27.7,Yes,No,4
+TKT-FY-00936,2026-04-01,Inbound Call,Billing & Invoices,Sneha Das,15,3.7,No,Yes,5
+TKT-FY-00937,2026-03-18,Inbound Call,Contract Renewal,Ankit Verma,7,8.9,No,Yes,3
+TKT-FY-00938,2025-06-11,Email,Technical Issue,Faizan Ali,91,1.9,No,No,
+TKT-FY-00939,2025-04-08,Email,Billing & Invoices,Sneha Das,164,0.7,No,Yes,4
+TKT-FY-00940,2026-04-20,Inbound Call,Billing & Invoices,Faizan Ali,9,2.2,No,Yes,5
+TKT-FY-00941,2026-05-07,Inbound Call,Billing & Invoices,Rohan Chatterjee,22,7.6,No,Yes,1
+TKT-FY-00942,2025-09-08,Inbound Call,Billing & Invoices,Ankit Verma,13,1.1,No,Yes,4
+TKT-FY-00943,2026-04-16,Inbound Call,Account Onboarding,Ankit Verma,12,5.8,No,Yes,5
+TKT-FY-00944,2026-04-20,Inbound Call,Billing & Invoices,Priya Nair,13,2.5,No,No,5
+TKT-FY-00945,2025-07-28,Inbound Call,General Query,Sneha Das,18,4.5,No,Yes,
+TKT-FY-00946,2025-06-24,Inbound Call,Technical Issue,Rohan Chatterjee,10,2.2,No,Yes,4
+TKT-FY-00947,2026-08-06,Outbound Follow-up,General Query,Ankit Verma,74,4.3,No,Yes,3
+TKT-FY-00948,2026-07-28,Email,General Query,Rohan Chatterjee,149,7.7,No,Yes,3
+TKT-FY-00949,2025-11-20,Inbound Call,Account Onboarding,Priya Nair,22,5.8,No,Yes,4
+TKT-FY-00950,2026-04-03,Chat,Contract Renewal,Sneha Das,13,4.7,No,Yes,4
+TKT-FY-00951,2025-08-10,Inbound Call,General Query,Priya Nair,5,26.1,No,Yes,2
+TKT-FY-00952,2025-05-11,Inbound Call,Account Onboarding,Sneha Das,8,4.0,No,Yes,3
+TKT-FY-00953,2026-09-26,Outbound Follow-up,Account Onboarding,Ankit Verma,106,3.2,Yes,No,2
+TKT-FY-00954,2025-09-15,Inbound Call,Billing & Invoices,Rohan Chatterjee,21,1.7,No,Yes,5
+TKT-FY-00955,2026-11-23,Outbound Follow-up,General Query,Ankit Verma,34,14.1,Yes,No,3
+TKT-FY-00956,2025-05-28,Outbound Follow-up,Technical Issue,Priya Nair,106,3.5,No,Yes,4
+TKT-FY-00957,2026-05-29,Outbound Follow-up,General Query,Faizan Ali,56,14.4,No,Yes,3
+TKT-FY-00958,2026-11-26,Chat,Technical Issue,Rohan Chatterjee,7,13.4,No,Yes,
+TKT-FY-00959,2026-05-25,Inbound Call,General Query,Zoya Naushad,5,20.7,Yes,No,4
+TKT-FY-00960,2025-11-18,Chat,Billing & Invoices,Rohan Chatterjee,20,0.8,No,Yes,5
+TKT-FY-00961,2025-12-08,Outbound Follow-up,Account Onboarding,Sneha Das,160,6.1,No,Yes,4
+TKT-FY-00962,2025-05-26,Inbound Call,Account Onboarding,Priya Nair,19,3.7,No,Yes,3
+TKT-FY-00963,2026-01-27,Inbound Call,Billing & Invoices,Rohan Chatterjee,16,1.0,No,Yes,4
+TKT-FY-00964,2026-09-05,Inbound Call,Account Onboarding,Faizan Ali,6,2.3,No,Yes,4
+TKT-FY-00965,2026-04-13,Inbound Call,Technical Issue,Rohan Chatterjee,4,1.9,No,Yes,3
+TKT-FY-00966,2026-09-16,Chat,Billing & Invoices,Zoya Naushad,16,4.6,No,Yes,1
+TKT-FY-00967,2025-12-19,Inbound Call,General Query,Ankit Verma,18,7.6,No,No,5
+TKT-FY-00968,2025-07-28,Inbound Call,General Query,Sneha Das,10,8.3,No,Yes,5
+TKT-FY-00969,2025-08-12,Inbound Call,Contract Renewal,Sneha Das,10,13.3,No,Yes,4
+TKT-FY-00970,2025-11-26,Inbound Call,Technical Issue,Faizan Ali,10,2.0,No,Yes,4
+TKT-FY-00971,2025-04-02,Inbound Call,General Query,Faizan Ali,21,5.8,No,Yes,3
+TKT-FY-00972,2025-07-23,Outbound Follow-up,Billing & Invoices,Zoya Naushad,195,1.5,No,Yes,5
+TKT-FY-00973,2026-09-02,Email,General Query,Ankit Verma,174,28.6,Yes,No,1
+TKT-FY-00974,2026-05-20,Inbound Call,Technical Issue,Sneha Das,18,9.5,Yes,No,3
+TKT-FY-00975,2026-01-01,Chat,General Query,Sneha Das,10,5.0,No,Yes,4
+TKT-FY-00976,2026-02-10,Chat,Technical Issue,Sneha Das,17,13.1,Yes,No,4
+TKT-FY-00977,2026-05-07,Inbound Call,General Query,Zoya Naushad,9,11.1,No,Yes,5
+TKT-FY-00978,2025-11-17,Inbound Call,Contract Renewal,Faizan Ali,19,11.6,No,Yes,5
+TKT-FY-00979,2026-09-23,Outbound Follow-up,Account Onboarding,Priya Nair,104,7.1,No,Yes,5
+TKT-FY-00980,2026-03-11,Inbound Call,General Query,Zoya Naushad,17,3.6,No,Yes,4
+TKT-FY-00981,2025-07-08,Outbound Follow-up,General Query,Priya Nair,28,4.6,No,No,1
+TKT-FY-00982,2025-11-01,Inbound Call,Billing & Invoices,Rohan Chatterjee,13,3.1,No,Yes,5
+TKT-FY-00983,2026-06-09,Inbound Call,Contract Renewal,Rohan Chatterjee,15,4.0,No,Yes,5
+TKT-FY-00984,2026-04-23,Outbound Follow-up,General Query,Zoya Naushad,91,9.7,No,Yes,5
+TKT-FY-00985,2025-06-24,Inbound Call,General Query,Ankit Verma,19,5.7,No,Yes,3
+TKT-FY-00986,2026-07-21,Outbound Follow-up,Billing & Invoices,Sneha Das,138,2.1,No,Yes,4
+TKT-FY-00987,2026-11-07,Outbound Follow-up,Billing & Invoices,Sneha Das,31,1.8,No,Yes,4
+TKT-FY-00988,2026-02-06,Inbound Call,Account Onboarding,Sneha Das,11,21.2,Yes,No,3
+TKT-FY-00989,2026-07-09,Email,General Query,Zoya Naushad,46,28.0,Yes,No,1
+TKT-FY-00990,2025-09-24,Outbound Follow-up,Account Onboarding,Zoya Naushad,56,8.1,No,No,3
+TKT-FY-00991,2026-06-25,Outbound Follow-up,Billing & Invoices,Faizan Ali,188,1.4,No,Yes,
+TKT-FY-00992,2026-01-21,Chat,Billing & Invoices,Zoya Naushad,2,7.2,Yes,No,1
+TKT-FY-00993,2025-04-15,Email,General Query,Zoya Naushad,56,8.2,No,Yes,4
+TKT-FY-00994,2026-04-08,Outbound Follow-up,Technical Issue,Sneha Das,56,5.1,No,Yes,3
+TKT-FY-00995,2026-06-26,Email,Billing & Invoices,Ankit Verma,99,0.7,No,Yes,4
+TKT-FY-00996,2026-07-31,Outbound Follow-up,General Query,Ankit Verma,62,22.9,Yes,No,
+TKT-FY-00997,2025-10-02,Chat,Account Onboarding,Faizan Ali,21,10.5,No,No,4
+TKT-FY-00998,2025-04-07,Inbound Call,General Query,Sneha Das,8,11.2,No,No,4
+TKT-FY-00999,2026-06-12,Inbound Call,General Query,Rohan Chatterjee,10,10.6,No,No,4
+TKT-FY-01000,2026-11-08,Email,Account Onboarding,Sneha Das,154,6.6,No,Yes,4
+TKT-FY-01001,2026-04-12,Outbound Follow-up,Billing & Invoices,Zoya Naushad,65,6.6,Yes,No,2
+TKT-FY-01002,2025-08-19,Chat,Technical Issue,Zoya Naushad,7,3.4,No,Yes,4
+TKT-FY-01003,2025-04-23,Chat,Billing & Invoices,Priya Nair,21,0.5,No,No,3
+TKT-FY-01004,2026-04-23,Email,Billing & Invoices,Priya Nair,150,1.4,No,No,5
+TKT-FY-01005,2025-07-27,Email,Billing & Invoices,Faizan Ali,49,7.0,No,Yes,1
+TKT-FY-01006,2025-07-22,Chat,Contract Renewal,Faizan Ali,22,6.3,No,Yes,4
+TKT-FY-01007,2026-09-30,Inbound Call,Technical Issue,Ankit Verma,15,6.7,No,No,3
+TKT-FY-01008,2026-01-29,Inbound Call,Account Onboarding,Priya Nair,2,10.8,No,Yes,3
+TKT-FY-01009,2026-09-14,Inbound Call,Billing & Invoices,Sneha Das,9,3.6,No,Yes,5
+TKT-FY-01010,2025-06-07,Outbound Follow-up,Contract Renewal,Priya Nair,192,31.6,Yes,No,4
+TKT-FY-01011,2025-06-24,Email,Technical Issue,Priya Nair,194,1.2,No,Yes,5
+TKT-FY-01012,2026-08-22,Inbound Call,General Query,Zoya Naushad,15,9.9,No,Yes,4
+TKT-FY-01013,2025-04-26,Inbound Call,General Query,Rohan Chatterjee,22,8.1,No,Yes,5
+TKT-FY-01014,2025-04-16,Inbound Call,General Query,Ankit Verma,2,2.3,No,Yes,4
+TKT-FY-01015,2025-06-23,Outbound Follow-up,Billing & Invoices,Sneha Das,119,1.6,No,Yes,1
+TKT-FY-01016,2025-12-08,Email,Account Onboarding,Zoya Naushad,88,2.0,No,Yes,4
+TKT-FY-01017,2026-05-05,Inbound Call,Contract Renewal,Rohan Chatterjee,21,15.8,No,No,4
+TKT-FY-01018,2026-06-04,Inbound Call,Contract Renewal,Rohan Chatterjee,16,21.6,No,Yes,4
+TKT-FY-01019,2025-09-10,Chat,Account Onboarding,Zoya Naushad,3,5.4,No,Yes,5
+TKT-FY-01020,2026-08-26,Email,Billing & Invoices,Faizan Ali,166,5.7,No,Yes,3
+TKT-FY-01021,2026-01-02,Inbound Call,Billing & Invoices,Zoya Naushad,10,1.7,No,No,5
+TKT-FY-01022,2026-01-27,Outbound Follow-up,General Query,Zoya Naushad,82,4.1,No,No,4
+TKT-FY-01023,2025-10-29,Inbound Call,Contract Renewal,Priya Nair,10,14.5,No,Yes,4
+TKT-FY-01024,2025-12-17,Chat,Contract Renewal,Zoya Naushad,5,21.8,No,Yes,4
+TKT-FY-01025,2025-12-15,Chat,Account Onboarding,Sneha Das,10,5.1,No,Yes,1
+TKT-FY-01026,2026-07-31,Inbound Call,Billing & Invoices,Rohan Chatterjee,19,2.3,Yes,No,4
+TKT-FY-01027,2025-09-01,Chat,Technical Issue,Sneha Das,2,12.3,Yes,No,2
+TKT-FY-01028,2026-01-07,Outbound Follow-up,Billing & Invoices,Zoya Naushad,116,3.3,No,No,4
+TKT-FY-01029,2026-04-07,Inbound Call,Contract Renewal,Ankit Verma,7,18.4,No,Yes,3
+TKT-FY-01030,2026-09-14,Chat,Billing & Invoices,Zoya Naushad,22,6.6,No,No,1
+TKT-FY-01031,2026-06-10,Inbound Call,Contract Renewal,Zoya Naushad,13,3.3,No,No,3
+TKT-FY-01032,2025-05-18,Inbound Call,General Query,Priya Nair,15,22.4,Yes,No,
+TKT-FY-01033,2026-04-06,Inbound Call,General Query,Ankit Verma,22,14.4,No,No,4
+TKT-FY-01034,2025-07-01,Email,Billing & Invoices,Sneha Das,79,2.1,No,Yes,4
+TKT-FY-01035,2025-08-09,Email,Billing & Invoices,Faizan Ali,63,3.8,No,No,4
+TKT-FY-01036,2026-02-02,Email,Account Onboarding,Faizan Ali,132,2.4,No,Yes,5
+TKT-FY-01037,2026-02-11,Inbound Call,General Query,Sneha Das,11,6.1,No,Yes,4
+TKT-FY-01038,2026-11-13,Chat,General Query,Faizan Ali,15,6.4,No,Yes,5
+TKT-FY-01039,2025-12-30,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,162,3.5,No,Yes,5
+TKT-FY-01040,2025-10-26,Inbound Call,Billing & Invoices,Ankit Verma,18,2.4,No,Yes,5
+TKT-FY-01041,2025-04-10,Inbound Call,General Query,Sneha Das,17,3.3,Yes,No,5
+TKT-FY-01042,2026-11-24,Inbound Call,General Query,Sneha Das,14,6.4,No,Yes,3
+TKT-FY-01043,2026-09-29,Inbound Call,Account Onboarding,Sneha Das,5,1.7,No,Yes,4
+TKT-FY-01044,2025-12-30,Outbound Follow-up,General Query,Ankit Verma,59,11.4,No,Yes,3
+TKT-FY-01045,2025-04-05,Email,General Query,Faizan Ali,141,7.6,No,Yes,3
+TKT-FY-01046,2025-09-29,Inbound Call,Billing & Invoices,Sneha Das,18,3.3,No,Yes,3
+TKT-FY-01047,2025-06-26,Chat,Contract Renewal,Faizan Ali,8,8.1,No,Yes,3
+TKT-FY-01048,2025-09-23,Outbound Follow-up,General Query,Rohan Chatterjee,98,5.1,No,No,4
+TKT-FY-01049,2025-05-29,Email,Technical Issue,Rohan Chatterjee,32,1.1,No,Yes,4
+TKT-FY-01050,2026-08-14,Inbound Call,Billing & Invoices,Sneha Das,15,2.2,No,Yes,5
+TKT-FY-01051,2026-08-28,Outbound Follow-up,Contract Renewal,Ankit Verma,92,5.2,No,Yes,5
+TKT-FY-01052,2026-06-28,Inbound Call,Technical Issue,Priya Nair,7,2.7,No,Yes,5
+TKT-FY-01053,2025-10-09,Inbound Call,General Query,Faizan Ali,18,13.0,No,Yes,
+TKT-FY-01054,2026-04-22,Inbound Call,General Query,Sneha Das,14,4.6,No,Yes,3
+TKT-FY-01055,2026-01-28,Inbound Call,Billing & Invoices,Zoya Naushad,18,2.9,Yes,No,4
+TKT-FY-01056,2025-08-05,Inbound Call,Billing & Invoices,Faizan Ali,10,2.5,No,Yes,5
+TKT-FY-01057,2026-09-17,Inbound Call,Technical Issue,Faizan Ali,17,5.1,No,Yes,4
+TKT-FY-01058,2026-11-09,Inbound Call,General Query,Ankit Verma,12,7.4,No,Yes,4
+TKT-FY-01059,2025-11-29,Inbound Call,Technical Issue,Ankit Verma,17,5.5,Yes,No,4
+TKT-FY-01060,2026-09-01,Outbound Follow-up,Billing & Invoices,Priya Nair,91,1.8,No,Yes,2
+TKT-FY-01061,2026-01-21,Inbound Call,General Query,Zoya Naushad,11,4.6,No,Yes,3
+TKT-FY-01062,2026-11-11,Email,General Query,Sneha Das,163,26.5,No,Yes,4
+TKT-FY-01063,2026-03-03,Chat,Billing & Invoices,Rohan Chatterjee,13,3.7,No,Yes,4
+TKT-FY-01064,2025-07-08,Inbound Call,General Query,Rohan Chatterjee,19,14.4,Yes,No,
+TKT-FY-01065,2026-10-26,Inbound Call,General Query,Ankit Verma,3,5.7,No,Yes,4
+TKT-FY-01066,2025-06-15,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,94,2.0,No,Yes,2
+TKT-FY-01067,2026-06-26,Email,Account Onboarding,Rohan Chatterjee,49,9.3,No,Yes,4
+TKT-FY-01068,2026-02-06,Inbound Call,General Query,Ankit Verma,8,14.8,No,Yes,4
+TKT-FY-01069,2025-12-04,Inbound Call,General Query,Faizan Ali,19,6.8,No,Yes,5
+TKT-FY-01070,2026-06-10,Outbound Follow-up,Billing & Invoices,Zoya Naushad,126,1.9,No,No,3
+TKT-FY-01071,2026-04-20,Inbound Call,Billing & Invoices,Rohan Chatterjee,8,2.1,No,No,4
+TKT-FY-01072,2026-06-15,Email,Technical Issue,Zoya Naushad,151,2.9,No,No,4
+TKT-FY-01073,2025-12-04,Inbound Call,General Query,Rohan Chatterjee,19,9.0,No,Yes,5
+TKT-FY-01074,2026-02-08,Chat,Contract Renewal,Zoya Naushad,5,4.0,No,No,3
+TKT-FY-01075,2025-07-30,Inbound Call,Billing & Invoices,Ankit Verma,17,7.0,Yes,No,3
+TKT-FY-01076,2025-11-30,Inbound Call,Billing & Invoices,Priya Nair,10,2.5,No,Yes,4
+TKT-FY-01077,2025-08-04,Email,Contract Renewal,Priya Nair,157,12.0,No,Yes,5
+TKT-FY-01078,2026-10-18,Inbound Call,General Query,Ankit Verma,2,4.0,No,Yes,
+TKT-FY-01079,2026-06-02,Inbound Call,Account Onboarding,Sneha Das,16,1.8,No,No,4
+TKT-FY-01080,2025-08-16,Chat,Billing & Invoices,Rohan Chatterjee,10,3.5,No,Yes,5
+TKT-FY-01081,2026-10-21,Email,Account Onboarding,Faizan Ali,76,14.1,No,Yes,4
+TKT-FY-01082,2026-03-24,Outbound Follow-up,General Query,Sneha Das,179,12.6,No,Yes,3
+TKT-FY-01083,2026-07-21,Inbound Call,Billing & Invoices,Sneha Das,6,6.0,Yes,No,5
+TKT-FY-01084,2025-06-23,Outbound Follow-up,General Query,Ankit Verma,108,11.9,No,Yes,5
+TKT-FY-01085,2025-11-03,Email,General Query,Zoya Naushad,179,14.6,No,Yes,5
+TKT-FY-01086,2026-03-08,Outbound Follow-up,Account Onboarding,Priya Nair,55,5.6,No,No,4
+TKT-FY-01087,2026-05-13,Chat,General Query,Sneha Das,19,14.1,No,Yes,5
+TKT-FY-01088,2025-07-29,Inbound Call,General Query,Zoya Naushad,20,2.9,No,Yes,5
+TKT-FY-01089,2025-04-21,Inbound Call,Account Onboarding,Ankit Verma,3,8.4,No,No,2
+TKT-FY-01090,2026-06-11,Outbound Follow-up,Contract Renewal,Faizan Ali,141,12.1,No,Yes,2
+TKT-FY-01091,2025-04-18,Chat,Billing & Invoices,Faizan Ali,7,0.8,No,Yes,5
+TKT-FY-01092,2025-05-08,Inbound Call,Technical Issue,Priya Nair,8,5.8,No,Yes,5
+TKT-FY-01093,2025-07-13,Email,Technical Issue,Priya Nair,157,13.0,Yes,No,1
+TKT-FY-01094,2025-07-28,Email,Billing & Invoices,Priya Nair,46,4.6,Yes,No,3
+TKT-FY-01095,2026-04-22,Inbound Call,General Query,Sneha Das,13,7.9,No,No,3
+TKT-FY-01096,2026-10-12,Inbound Call,Technical Issue,Rohan Chatterjee,12,7.4,No,Yes,4
+TKT-FY-01097,2025-05-20,Chat,Contract Renewal,Priya Nair,22,20.0,No,Yes,4
+TKT-FY-01098,2025-09-22,Inbound Call,Billing & Invoices,Priya Nair,15,5.1,No,Yes,2
+TKT-FY-01099,2026-01-23,Email,General Query,Faizan Ali,158,10.2,No,No,4
+TKT-FY-01100,2026-02-23,Inbound Call, Contract Renewal ,Ankit Verma,13,16.3,No,Yes,4
+TKT-FY-01101,2026-06-27,Inbound Call,Billing & Invoices,Rohan Chatterjee,10,5.3,No,Yes,3
+TKT-FY-01102,2025-10-14,Email,General Query,Sneha Das,33,3.0,No,Yes,4
+TKT-FY-01103,2025-10-22,Inbound Call,Billing & Invoices,Priya Nair,11,6.2,No,Yes,3
+TKT-FY-01104,2026-06-19,Outbound Follow-up,Technical Issue,Priya Nair,120,4.1,No,No,4
+TKT-FY-01105,2026-10-22,Email,Billing & Invoices,Ankit Verma,93,1.8,Yes,No,5
+TKT-FY-01106,2026-09-22,Chat,Contract Renewal,Rohan Chatterjee,20,5.0,No,Yes,4
+TKT-FY-01107,2026-07-11,Inbound Call,General Query,Rohan Chatterjee,16,18.6,No,No,2
+TKT-FY-01108,2025-05-26,Inbound Call,Billing & Invoices,Sneha Das,13,5.0,Yes,No,2
+TKT-FY-01109,2025-08-08,Outbound Follow-up,Account Onboarding,Ankit Verma,87,2.2,No,Yes,5
+TKT-FY-01110,2026-09-29,Chat,Technical Issue,Ankit Verma,21,1.3,No,Yes,4
+TKT-FY-01111,2026-04-06,Inbound Call,General Query,Priya Nair,18,9.9,No,Yes,3
+TKT-FY-01112,2025-07-24,Inbound Call,General Query,Zoya Naushad,12,4.0,No,Yes,4
+TKT-FY-01113,2025-09-07,Outbound Follow-up,Billing & Invoices,Ankit Verma,157,2.0,No,Yes,5
+TKT-FY-01114,2026-08-03,Inbound Call,Billing & Invoices,Rohan Chatterjee,20,2.7,Yes,No,5
+TKT-FY-01115,2025-12-14,Inbound Call,General Query,Priya Nair,22,12.6,No,Yes,5
+TKT-FY-01116,2026-08-27,Inbound Call,Billing & Invoices,Rohan Chatterjee,15,1.7,No,No,5
+TKT-FY-01117,2026-03-26,Inbound Call,General Query,Sneha Das,16,7.9,Yes,No,4
+TKT-FY-01118,2025-05-01,Email,Account Onboarding,Priya Nair,133,4.2,No,Yes,4
+TKT-FY-01119,2025-04-11,Inbound Call,General Query,Zoya Naushad,21,11.6,No,Yes,4
+TKT-FY-01120,2025-06-16,Inbound Call,Account Onboarding,Ankit Verma,10,5.9,No,Yes,5
+TKT-FY-01121,2026-08-13,Email,General Query,Zoya Naushad,108,3.6,No,Yes,4
+TKT-FY-01122,2026-11-18,Inbound Call,General Query,Faizan Ali,11,1.9,No,Yes,5
+TKT-FY-01123,2026-08-24,Outbound Follow-up,Contract Renewal,Rohan Chatterjee,171,8.6,No,Yes,5
+TKT-FY-01124,2025-11-14,Outbound Follow-up,Billing & Invoices,Ankit Verma,95,3.0,No,Yes,5
+TKT-FY-01125,2026-05-19,Inbound Call,Billing & Invoices,Rohan Chatterjee,2,2.6,No,Yes,5
+TKT-FY-01126,2025-05-29,Inbound Call,Billing & Invoices,Priya Nair,9,5.4,No,Yes,2
+TKT-FY-01127,2025-11-24,Email,Billing & Invoices,Priya Nair,106,1.9,No,Yes,5
+TKT-FY-01128,2026-05-15,Inbound Call,General Query,Faizan Ali,20,10.2,No,Yes,5
+TKT-FY-01129,2025-11-11,Inbound Call,Technical Issue,Ankit Verma,16,12.7,Yes,No,3
+TKT-FY-01130,2026-11-28,Inbound Call,Technical Issue,Priya Nair,19,7.5,No,Yes,5
+TKT-FY-01131,2025-06-15,Outbound Follow-up,Billing & Invoices,Zoya Naushad,171,3.3,No,Yes,4
+TKT-FY-01132,2025-11-01,Inbound Call,General Query,Sneha Das,10,6.5,No,Yes,5
+TKT-FY-01133,2025-10-11,Email,General Query,Rohan Chatterjee,128,7.9,No,Yes,3
+TKT-FY-01134,2025-09-23,Email,Technical Issue,Ankit Verma,192,14.6,Yes,No,5
+TKT-FY-01135,2025-12-07,Chat,Billing & Invoices,Rohan Chatterjee,6,2.1,No,Yes,2
+TKT-FY-01136,2026-04-07,Inbound Call,Account Onboarding,Ankit Verma,4,1.4,No,Yes,4
+TKT-FY-01137,2025-07-28,Inbound Call,General Query,Faizan Ali,9,14.3,No,Yes,5
+TKT-FY-01138,2025-08-05,Outbound Follow-up,General Query,Faizan Ali,179,4.9,No,Yes,5
+TKT-FY-01139,2026-08-24,Inbound Call,General Query,Faizan Ali,4,16.9,No,Yes,1
+TKT-FY-01140,2025-12-10,Inbound Call,Contract Renewal,Sneha Das,5,14.8,No,Yes,5
+TKT-FY-01141,2025-05-07,Outbound Follow-up,Technical Issue,Faizan Ali,35,5.7,No,Yes,3
+TKT-FY-01142,2025-06-29,Inbound Call,Technical Issue,Sneha Das,5,3.3,No,No,4
+TKT-FY-01143,2025-09-09,Inbound Call,Account Onboarding,Zoya Naushad,16,6.2,No,Yes,4
+TKT-FY-01144,2026-07-24,Chat,General Query,Priya Nair,21,18.4,Yes,No,
+TKT-FY-01145,2026-09-18,Email,General Query,Priya Nair,103,3.8,No,Yes,4
+TKT-FY-01146,2026-06-28,Chat,Billing & Invoices,Sneha Das,11,1.3,No,Yes,3
+TKT-FY-01147,2025-04-08,Inbound Call,Technical Issue,Faizan Ali,18,5.0,No,Yes,5
+TKT-FY-01148,2025-10-09,Inbound Call,General Query,Ankit Verma,22,8.7,No,Yes,
+TKT-FY-01149,2026-10-29,Inbound Call,Billing & Invoices,Rohan Chatterjee,9,6.4,No,Yes,3
+TKT-FY-01150,2026-04-24,Inbound Call,Technical Issue,Sneha Das,9,3.3,Yes,No,5
+TKT-FY-01151,2026-02-03,Inbound Call,Account Onboarding,Sneha Das,19,11.1,Yes,No,4
+TKT-FY-01152,2025-09-03,Chat,Billing & Invoices,Faizan Ali,9,6.7,Yes,No,2
+TKT-FY-01153,2025-09-16,Chat,Billing & Invoices,Zoya Naushad,6,0.6,No,Yes,4
+TKT-FY-01154,2026-02-22,Inbound Call,General Query,Faizan Ali,4,3.2,No,Yes,4
+TKT-FY-01155,2026-01-22,Email,Billing & Invoices,Ankit Verma,53,1.9,No,Yes,5
+TKT-FY-01156,2026-11-26,Inbound Call,Technical Issue,Sneha Das,10,2.0,No,Yes,4
+TKT-FY-01157,2026-09-10,Inbound Call,General Query,Faizan Ali,19,10.1,No,Yes,1
+TKT-FY-01158,2026-09-27,Email,General Query,Rohan Chatterjee,70,22.5,Yes,No,3
+TKT-FY-01159,2026-04-24,Email,Technical Issue,Rohan Chatterjee,52,2.2,No,Yes,3
+TKT-FY-01160,2025-09-30,email,Billing & Invoices,Faizan Ali,64,1.1,No,No,5
+TKT-FY-01161,2025-10-16,Email,Contract Renewal,Faizan Ali,177,18.3,No,Yes,5
+TKT-FY-01162,2025-10-02,Inbound Call,General Query,Faizan Ali,13,5.9,No,Yes,1
+TKT-FY-01163,2026-10-26,Inbound Call,Contract Renewal,Priya Nair,22,22.3,No,No,4
+TKT-FY-01164,2026-06-11,Inbound Call,Technical Issue,Zoya Naushad,12,3.4,No,Yes,5
+TKT-FY-01165,2025-12-24,Inbound Call,Billing & Invoices,Rohan Chatterjee,7,2.0,No,Yes,2
+TKT-FY-01166,2026-05-07,Chat,Contract Renewal,Faizan Ali,17,22.5,No,No,4
+TKT-FY-01167,2026-02-23,Outbound Follow-up,Contract Renewal,Zoya Naushad,145,17.7,No,Yes,3
+TKT-FY-01168,2025-07-01,Inbound Call,Account Onboarding,Sneha Das,4,4.5,No,Yes,5
+TKT-FY-01169,2026-05-25,Inbound Call,Technical Issue,Zoya Naushad,12,3.3,No,Yes,4
+TKT-FY-01170,2025-08-18,Inbound Call,General Query,Faizan Ali,10,11.8,Yes,No,4
+TKT-FY-01171,2025-11-28,Outbound Follow-up,Technical Issue,Sneha Das,40,4.3,Yes,No,2
+TKT-FY-01172,2026-02-02,Inbound Call,Technical Issue,Ankit Verma,11,5.1,No,Yes,5
+TKT-FY-01173,2026-02-18,Email,Technical Issue,Zoya Naushad,171,4.9,No,Yes,4
+TKT-FY-01174,2025-09-16,Outbound Follow-up,Contract Renewal,Faizan Ali,63,3.9,No,Yes,5
+TKT-FY-01175,2026-08-13,Outbound Follow-up,Contract Renewal,Ankit Verma,172,15.1,No,No,3
+TKT-FY-01176,2026-09-03,Email,Account Onboarding,Priya Nair,161,8.0,No,Yes,5
+TKT-FY-01177,2026-09-10,Inbound Call,Billing & Invoices,Rohan Chatterjee,8,0.7,No,Yes,
+TKT-FY-01178,2025-06-17,Inbound Call,Contract Renewal,Priya Nair,12,15.8,No,No,4
+TKT-FY-01179,2026-10-13,Inbound Call,Billing & Invoices,Ankit Verma,5,1.7,No,Yes,4
+TKT-FY-01180,2025-12-29,Outbound Follow-up,Billing & Invoices,Ankit Verma,176,0.7,No,Yes,3
+TKT-FY-01181,2026-07-06,Inbound Call,Contract Renewal,Faizan Ali,21,22.7,No,Yes,4
+TKT-FY-01182,2026-01-16,Email,Billing & Invoices,Ankit Verma,29,7.0,Yes,No,2
+TKT-FY-01183,2026-10-28,Inbound Call,General Query,Faizan Ali,11,11.1,No,Yes,1
+TKT-FY-01184,2026-11-09,Chat,Account Onboarding,Priya Nair,3,3.7,No,No,5
+TKT-FY-01185,2026-07-09,Inbound Call,Account Onboarding,Rohan Chatterjee,11,5.4,No,No,5
+TKT-FY-01186,2026-06-26,Chat,Billing & Invoices,Zoya Naushad,7,5.1,Yes,No,4
+TKT-FY-01187,2026-04-14,Inbound Call,Technical Issue,Priya Nair,2,1.0,No,Yes,4
+TKT-FY-01188,2026-03-31,Email,Billing & Invoices,Zoya Naushad,28,1.2,No,No,4
+TKT-FY-01189,2025-12-09,Email,General Query,Sneha Das,188,23.1,No,Yes,5
+TKT-FY-01190,2026-05-12,Inbound Call,General Query,Faizan Ali,20,4.6,No,Yes,3
+TKT-FY-01191,2025-05-28,Outbound Follow-up,General Query,Sneha Das,51,5.0,No,Yes,4
+TKT-FY-01192,2026-03-26,Email,Account Onboarding,Priya Nair,58,5.0,No,Yes,5
+TKT-FY-01193,2026-07-31,Chat,Billing & Invoices,Rohan Chatterjee,7,6.5,No,Yes,
+TKT-FY-01194,2026-01-19,Inbound Call,Billing & Invoices,Sneha Das,14,1.1,No,Yes,4
+TKT-FY-01195,2026-07-13,Inbound Call,General Query,Rohan Chatterjee,10,13.5,No,Yes,5
+TKT-FY-01196,2026-07-09,Inbound Call,Billing & Invoices,Priya Nair,15,3.7,No,Yes,3
+TKT-FY-01197,2026-03-02,Inbound Call,Billing & Invoices,Priya Nair,11,2.3,No,Yes,3
+TKT-FY-01198,2026-08-13,Email,Billing & Invoices,Faizan Ali,81,1.1,No,Yes,4
+TKT-FY-01199,2026-02-18,Inbound Call,Technical Issue,Priya Nair,19,7.2,No,Yes,3
+TKT-FY-01200,2026-04-22,Email,Billing & Invoices,Faizan Ali,63,3.6,No,Yes,5
+TKT-FY-01201,2025-12-01,Outbound Follow-up,Contract Renewal,Ankit Verma,146,5.2,No,No,4
+TKT-FY-01202,2025-10-07,Chat,Account Onboarding,Zoya Naushad,3,2.6,No,No,5
+TKT-FY-01203,2026-11-17,Outbound Follow-up,Technical Issue,Faizan Ali,132,2.1,No,No,4
+TKT-FY-01204,2026-09-26,Inbound Call,Technical Issue,Sneha Das,6,1.8,No,Yes,4
+TKT-FY-01205,2026-02-13,Chat,Account Onboarding,Rohan Chatterjee,16,2.5,No,Yes,5
+TKT-FY-01206,2026-10-07,Inbound Call,Technical Issue,Zoya Naushad,14,2.5,No,Yes,5
+TKT-FY-01207,2026-09-09,Outbound Follow-up,Technical Issue,Rohan Chatterjee,158,15.2,Yes,No,2
+TKT-FY-01208,2026-09-12,Chat,General Query,Faizan Ali,15,10.3,No,Yes,4
+TKT-FY-01209,2025-09-01,Email,General Query,Faizan Ali,89,2.7,No,Yes,4
+TKT-FY-01210,2026-03-26,Chat,General Query,Faizan Ali,17,13.0,No,Yes,4
+TKT-FY-01211,2026-04-02,Email,Technical Issue,Faizan Ali,50,1.6,No,Yes,5
+TKT-FY-01212,2025-12-14,Outbound Follow-up,Account Onboarding,Zoya Naushad,113,5.7,No,Yes,
+TKT-FY-01213,2025-11-29,Chat,Technical Issue,Ankit Verma,2,2.0,No,Yes,4
+TKT-FY-01214,2025-04-17,Outbound Follow-up,Technical Issue,Priya Nair,116,3.1,No,Yes,2
+TKT-FY-01215,2026-01-05,Chat,General Query,Rohan Chatterjee,8,13.3,No,Yes,5
+TKT-FY-01216,2025-07-14,Outbound Follow-up,Technical Issue,Priya Nair,115,5.8,No,Yes,3
+TKT-FY-01217,2026-06-15,Chat,General Query,Sneha Das,17,11.9,No,Yes,4
+TKT-FY-01218,2025-12-23,Inbound Call,Technical Issue,Rohan Chatterjee,12,9.8,Yes,No,3
+TKT-FY-01219,2025-09-29,Email,General Query,Ankit Verma,183,4.3,No,Yes,4
+TKT-FY-01220,2025-09-08,Chat,General Query,Priya Nair,14,6.8,No,Yes,5
+TKT-FY-01221,2026-04-09,Inbound Call,General Query,Rohan Chatterjee,16,4.9,No,Yes,
+TKT-FY-01222,2025-08-15,Chat,Contract Renewal,Rohan Chatterjee,9,19.0,No,Yes,5
+TKT-FY-01223,2026-01-20,Outbound Follow-up,General Query,Sneha Das,170,4.1,No,Yes,5
+TKT-FY-01224,2025-11-22,Inbound Call,Account Onboarding,Priya Nair,10,4.9,No,Yes,3
+TKT-FY-01225,2026-05-27,Inbound Call,Technical Issue,Faizan Ali,9,4.7,No,Yes,5
+TKT-FY-01226,2026-02-20,Inbound Call,Technical Issue,Sneha Das,9,5.7,No,Yes,4
+TKT-FY-01227,2026-03-16,Inbound Call,General Query,Ankit Verma,17,2.5,No,No,5
+TKT-FY-01228,2026-09-28,Outbound Follow-up,Technical Issue,Rohan Chatterjee,41,1.2,No,Yes,5
+TKT-FY-01229,2026-06-09,Outbound Follow-up,General Query,Rohan Chatterjee,126,7.7,No,Yes,4
+TKT-FY-01230,2026-09-16,Outbound Follow-up,Billing & Invoices,Sneha Das,175,0.4,No,Yes,3
+TKT-FY-01231,2026-11-17,Email,Billing & Invoices,Ankit Verma,66,1.2,No,Yes,3
+TKT-FY-01232,2026-05-01,Outbound Follow-up,Technical Issue,Priya Nair,47,11.2,No,Yes,3
+TKT-FY-01233,2026-08-30,Inbound Call,Billing & Invoices,Priya Nair,7,3.4,No,Yes,4
+TKT-FY-01234,2026-11-22,Chat,Billing & Invoices,Ankit Verma,5,0.5,No,Yes,4
+TKT-FY-01235,2025-07-12,Email,Billing & Invoices,Priya Nair,123,3.1,No,Yes,3
+TKT-FY-01236,2026-04-23,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,113,6.6,Yes,No,2
+TKT-FY-01237,2025-12-25,Inbound Call,General Query,Ankit Verma,2,14.3,No,Yes,5
+TKT-FY-01238,2026-10-22,Inbound Call,General Query,Rohan Chatterjee,20,13.8,No,Yes,5
+TKT-FY-01239,2026-10-23,Chat,Account Onboarding,Ankit Verma,16,8.0,No,Yes,5
+TKT-FY-01240,2026-01-25,Outbound Follow-up,Billing & Invoices,Zoya Naushad,147,3.5,No,Yes,4
+TKT-FY-01241,2026-05-10,Inbound Call,Contract Renewal,Sneha Das,20,13.0,No,Yes,3
+TKT-FY-01242,2026-07-09,Inbound Call,Contract Renewal,Ankit Verma,14,4.1,Yes,No,4
+TKT-FY-01243,2026-04-07,Inbound Call,General Query,Priya Nair,3,2.2,No,Yes,5
+TKT-FY-01244,2026-02-25,Chat,General Query,Zoya Naushad,19,29.9,Yes,No,3
+TKT-FY-01245,2026-08-15,Chat,Technical Issue,Faizan Ali,18,2.0,No,Yes,3
+TKT-FY-01246,2026-10-31,Inbound Call,Account Onboarding,Zoya Naushad,8,7.0,No,No,5
+TKT-FY-01247,2025-06-10,Inbound Call,Billing & Invoices,Rohan Chatterjee,12,3.8,No,Yes,2
+TKT-FY-01248,2025-06-26,Inbound Call,Account Onboarding,Priya Nair,15,8.4,No,Yes,5
+TKT-FY-01249,2026-10-09,Outbound Follow-up,Account Onboarding,Ankit Verma,130,9.8,No,Yes,1
+TKT-FY-01250,2026-05-27,Inbound Call,Account Onboarding,Ankit Verma,6,3.5,No,No,4
+TKT-FY-01251,2025-07-21,Inbound Call,Billing & Invoices,Faizan Ali,10,2.8,No,Yes,5
+TKT-FY-01252,2025-09-07,Inbound Call,General Query,Rohan Chatterjee,4,8.4,No,Yes,3
+TKT-FY-01253,2025-08-18,Outbound Follow-up,Billing & Invoices,Faizan Ali,42,6.4,Yes,No,3
+TKT-FY-01254,2025-04-25,Email,Technical Issue,Rohan Chatterjee,78,1.1,Yes,No,5
+TKT-FY-01255,2025-09-01,Inbound Call,General Query,Rohan Chatterjee,22,21.8,No,Yes,2
+TKT-FY-01256,2026-06-14,Inbound Call,Technical Issue,Zoya Naushad,9,2.8,No,Yes,3
+TKT-FY-01257,2025-05-10,Email,General Query,Sneha Das,68,6.0,Yes,No,5
+TKT-FY-01258,2025-04-04,Inbound Call,Account Onboarding,Ankit Verma,20,3.5,No,Yes,5
+TKT-FY-01259,2026-10-07,Email,Account Onboarding,Priya Nair,182,10.5,No,Yes,5
+TKT-FY-01260,2026-04-23,Outbound Follow-up,Contract Renewal,Rohan Chatterjee,141,9.7,No,Yes,5
+TKT-FY-01261,2026-11-30,Inbound Call,General Query,Zoya Naushad,15,3.6,No,Yes,4
+TKT-FY-01262,2025-12-01,Chat,General Query,Ankit Verma,15,7.9,No,Yes,4
+TKT-FY-01263,2026-05-11,Inbound Call,Technical Issue,Rohan Chatterjee,9,9.8,Yes,No,3
+TKT-FY-01264,2026-04-13,Outbound Follow-up,Account Onboarding,Ankit Verma,120,3.4,No,No,4
+TKT-FY-01265,2026-08-20,Email,General Query,Rohan Chatterjee,80,13.7,No,Yes,5
+TKT-FY-01266,2025-04-15,Inbound Call,General Query,Faizan Ali,7,11.7,No,No,5
+TKT-FY-01267,2025-07-30,Outbound Follow-up,General Query,Rohan Chatterjee,58,8.2,No,Yes,5
+TKT-FY-01268,2025-04-22,Inbound Call,Technical Issue,Zoya Naushad,2,14.3,Yes,No,2
+TKT-FY-01269,2026-10-01,Inbound Call,Technical Issue,Rohan Chatterjee,11,3.3,No,Yes,4
+TKT-FY-01270,2026-06-03,Inbound Call,General Query,Sneha Das,7,3.7,No,Yes,3
+TKT-FY-01271,2026-03-03,Outbound Follow-up,Account Onboarding,Priya Nair,88,8.0,No,Yes,3
+TKT-FY-01272,2025-11-18,Outbound Follow-up,General Query,Zoya Naushad,175,12.7,No,Yes,5
+TKT-FY-01273,2026-11-12,Chat,Account Onboarding,Priya Nair,4,1.9,No,Yes,3
+TKT-FY-01274,2026-11-26,Chat,Billing & Invoices,Faizan Ali,12,3.1,No,Yes,4
+TKT-FY-01275,2026-04-14,Email,General Query,Rohan Chatterjee,118,4.2,No,Yes,4
+TKT-FY-01276,2026-10-05,Inbound Call,Account Onboarding,Faizan Ali,11,11.4,No,Yes,5
+TKT-FY-01277,2026-05-07,Inbound Call,Account Onboarding,Rohan Chatterjee,21,18.4,Yes,No,3
+TKT-FY-01278,2025-11-24,Chat,Account Onboarding,Faizan Ali,14,9.4,No,Yes,4
+TKT-FY-01279,2026-10-27,Chat,General Query,Rohan Chatterjee,17,2.7,No,Yes,5
+TKT-FY-01280,2026-09-07,Inbound Call,Billing & Invoices,Rohan Chatterjee,5,5.0,Yes,No,2
+TKT-FY-01281,2025-05-23,Inbound Call,Billing & Invoices,Zoya Naushad,12,2.5,No,Yes,4
+TKT-FY-01282,2026-09-14,Chat,Billing & Invoices,Zoya Naushad,3,1.1,No,No,5
+TKT-FY-01283,2025-04-03,Chat,Billing & Invoices,Zoya Naushad,4,2.5,No,Yes,4
+TKT-FY-01284,2026-06-04,Outbound Follow-up,General Query,Faizan Ali,176,2.4,No,No,3
+TKT-FY-01285,2025-06-27,Email,Account Onboarding,Rohan Chatterjee,56,2.0,No,Yes,3
+TKT-FY-01286,2026-04-22,Email,General Query,Ankit Verma,154,4.6,No,Yes,1
+TKT-FY-01287,2026-09-25,Chat,General Query,Rohan Chatterjee,4,23.4,No,Yes,3
+TKT-FY-01288,2026-09-30,Outbound Follow-up,Billing & Invoices,Faizan Ali,47,3.0,No,Yes,5
+TKT-FY-01289,2026-03-13,Chat,Technical Issue,Ankit Verma,13,4.1,No,Yes,5
+TKT-FY-01290,2025-07-25,Email,Billing & Invoices,Faizan Ali,115,3.4,No,Yes,4
+TKT-FY-01291,2026-09-11,Outbound Follow-up,General Query,Rohan Chatterjee,123,1.9,No,Yes,5
+TKT-FY-01292,2025-11-30,Inbound Call,General Query,Faizan Ali,7,14.5,No,No,4
+TKT-FY-01293,2025-07-30,Outbound Follow-up,General Query,Priya Nair,165,4.2,No,Yes,5
+TKT-FY-01294,2026-01-22,Chat,Billing & Invoices,Zoya Naushad,4,2.8,No,No,4
+TKT-FY-01295,2025-08-11,Outbound Follow-up,Billing & Invoices,Priya Nair,186,6.5,No,No,2
+TKT-FY-01296,2026-06-16,Chat,Technical Issue,Priya Nair,20,1.2,No,Yes,4
+TKT-FY-01297,2025-08-20,Inbound Call,Account Onboarding,Ankit Verma,10,7.1,No,Yes,4
+TKT-FY-01298,2026-04-21,Inbound Call,Account Onboarding,Sneha Das,9,3.7,No,Yes,5
+TKT-FY-01299,2025-11-20,Inbound Call,Account Onboarding,Zoya Naushad,18,7.3,No,Yes,4
+TKT-FY-01300,2026-07-18,Inbound Call,Account Onboarding,Priya Nair,3,3.5,Yes,No,5
+TKT-FY-01301,2026-03-09,Inbound Call,Contract Renewal,Ankit Verma,12,13.3,No,Yes,5
+TKT-FY-01302,2025-06-13,Chat,Billing & Invoices,Rohan Chatterjee,18,1.4,No,Yes,1
+TKT-FY-01303,2025-09-07,Inbound Call,General Query,Zoya Naushad,22,7.3,No,Yes,4
+TKT-FY-01304,2025-11-19,Inbound Call,Account Onboarding,Priya Nair,5,5.9,No,Yes,5
+TKT-FY-01305,2025-10-14,Inbound Call,Billing & Invoices,Priya Nair,19,0.9,No,Yes,
+TKT-FY-01306,2025-12-22,Inbound Call,General Query,Priya Nair,21,2.1,No,Yes,5
+TKT-FY-01307,2025-05-05,Chat,Account Onboarding,Ankit Verma,4,2.6,No,No,3
+TKT-FY-01308,2025-11-06,Inbound Call,General Query,Ankit Verma,12,8.3,No,Yes,4
+TKT-FY-01309,2025-07-04,Inbound Call,Technical Issue,Ankit Verma,7,14.6,Yes,No,3
+TKT-FY-01310,2026-03-06,Inbound Call,Account Onboarding,Faizan Ali,9,1.6,No,Yes,3
+TKT-FY-01311,2025-10-13,Outbound Follow-up,Technical Issue,Faizan Ali,126,13.6,Yes,No,3
+TKT-FY-01312,2026-03-02,Inbound Call,Billing & Invoices,Zoya Naushad,8,6.0,Yes,No,4
+TKT-FY-01313,2026-02-04,Inbound Call,General Query,Rohan Chatterjee,19,25.2,Yes,No,2
+TKT-FY-01314,2025-11-24,Inbound Call,Technical Issue,Priya Nair,12,14.5,Yes,No,3
+TKT-FY-01315,2025-12-28,Chat,Account Onboarding,Ankit Verma,8,1.6,No,Yes,4
+TKT-FY-01316,2026-03-13,Chat,General Query,Faizan Ali,8,12.7,No,No,4
+TKT-FY-01317,2026-09-21,Inbound Call,Billing & Invoices,Zoya Naushad,11,7.1,No,Yes,2
+TKT-FY-01318,2026-11-21,Email,Technical Issue,Ankit Verma,147,2.7,No,Yes,5
+TKT-FY-01319,2026-09-21,Inbound Call,Account Onboarding,Zoya Naushad,10,4.3,No,Yes,2
+TKT-FY-01320,2025-08-10,Inbound Call, Contract Renewal ,Faizan Ali,13,33.3,Yes,No,4
+TKT-FY-01321,2025-10-01,Inbound Call,General Query,Rohan Chatterjee,5,11.7,No,No,4
+TKT-FY-01322,2025-04-09,Inbound Call,Technical Issue,Ankit Verma,20,2.7,Yes,No,3
+TKT-FY-01323,2026-05-27,Inbound Call,Billing & Invoices,Faizan Ali,14,6.0,No,Yes,1
+TKT-FY-01324,2025-05-09,Inbound Call,Account Onboarding,Faizan Ali,17,3.9,No,Yes,5
+TKT-FY-01325,2026-08-07,Chat,Billing & Invoices,Sneha Das,15,2.8,No,Yes,4
+TKT-FY-01326,2025-05-24,Inbound Call,General Query,Ankit Verma,19,10.6,No,Yes,5
+TKT-FY-01327,2025-10-29,Inbound Call,Account Onboarding,Priya Nair,16,9.0,No,Yes,5
+TKT-FY-01328,2025-12-05,Outbound Follow-up,Billing & Invoices,Priya Nair,60,1.6,No,Yes,3
+TKT-FY-01329,2025-04-27,Email,Contract Renewal,Faizan Ali,62,13.4,No,No,3
+TKT-FY-01330,2026-08-11,Inbound Call,Technical Issue,Ankit Verma,4,6.8,No,Yes,4
+TKT-FY-01331,2025-09-03,Email,Account Onboarding,Rohan Chatterjee,83,9.2,No,Yes,4
+TKT-FY-01332,2026-10-23,Email,Account Onboarding,Ankit Verma,81,8.8,No,Yes,5
+TKT-FY-01333,2025-07-04,Chat,Contract Renewal,Rohan Chatterjee,2,22.2,No,Yes,5
+TKT-FY-01334,2025-10-04,Outbound Follow-up,General Query,Rohan Chatterjee,163,14.5,No,No,4
+TKT-FY-01335,2026-08-18,Chat,Billing & Invoices,Priya Nair,16,1.8,No,Yes,4
+TKT-FY-01336,2025-11-23,Inbound Call,General Query,Sneha Das,20,10.2,No,Yes,4
+TKT-FY-01337,2025-10-31,Inbound Call,Account Onboarding,Ankit Verma,19,5.5,No,Yes,5
+TKT-FY-01338,2026-11-27,Outbound Follow-up,Billing & Invoices,Ankit Verma,47,2.2,No,Yes,5
+TKT-FY-01339,2026-01-02,Chat,General Query,Sneha Das,17,20.8,No,Yes,1
+TKT-FY-01340,2025-06-18,Chat,Technical Issue,Sneha Das,16,9.7,Yes,No,4
+TKT-FY-01341,2026-02-20,Chat,Billing & Invoices,Sneha Das,5,2.1,No,Yes,4
+TKT-FY-01342,2025-10-20,Inbound Call,Account Onboarding,Zoya Naushad,8,3.7,No,Yes,3
+TKT-FY-01343,2025-11-17,Inbound Call,Billing & Invoices,Priya Nair,20,1.2,No,Yes,3
+TKT-FY-01344,2025-06-24,Chat,Contract Renewal,Sneha Das,20,35.0,No,Yes,2
+TKT-FY-01345,2026-02-25,Outbound Follow-up,General Query,Priya Nair,136,7.3,No,Yes,4
+TKT-FY-01346,2025-12-01,Inbound Call,Contract Renewal,Rohan Chatterjee,5,26.3,Yes,No,3
+TKT-FY-01347,2026-02-27,Email,General Query,Zoya Naushad,193,7.2,No,Yes,3
+TKT-FY-01348,2026-06-02,Inbound Call,General Query,Sneha Das,2,10.7,No,No,3
+TKT-FY-01349,2026-10-13,Outbound Follow-up,Technical Issue,Rohan Chatterjee,194,4.1,No,Yes,4
+TKT-FY-01350,2026-08-03,Inbound Call,Account Onboarding,Sneha Das,6,1.9,No,Yes,4
+TKT-FY-01351,2026-07-03,Chat,General Query,Rohan Chatterjee,10,11.8,Yes,No,4
+TKT-FY-01352,2025-07-27,Chat,Contract Renewal,Ankit Verma,16,20.1,No,No,5
+TKT-FY-01353,2026-09-24,Chat,Technical Issue,Faizan Ali,7,4.3,No,No,4
+TKT-FY-01354,2026-03-09,Chat,Contract Renewal,Rohan Chatterjee,22,30.4,Yes,No,5
+TKT-FY-01355,2025-10-26,Email,Account Onboarding,Priya Nair,145,5.1,No,Yes,5
+TKT-FY-01356,2026-04-04,Chat,Technical Issue,Rohan Chatterjee,17,5.5,No,Yes,3
+TKT-FY-01357,2026-04-19,Inbound Call,Technical Issue,Sneha Das,18,7.1,No,Yes,5
+TKT-FY-01358,2025-07-26,Inbound Call,General Query,Ankit Verma,10,7.4,No,Yes,3
+TKT-FY-01359,2026-07-13,Inbound Call,Billing & Invoices,Faizan Ali,13,2.3,No,Yes,3
+TKT-FY-01360,2026-06-15,Inbound Call,Account Onboarding,Rohan Chatterjee,21,9.7,No,Yes,4
+TKT-FY-01361,2026-01-20,Inbound Call,Contract Renewal,Ankit Verma,19,7.6,No,No,4
+TKT-FY-01362,2025-11-26,Inbound Call,Billing & Invoices,Priya Nair,17,3.8,No,Yes,3
+TKT-FY-01363,2025-05-01,Outbound Follow-up,Account Onboarding,Ankit Verma,177,5.7,No,No,5
+TKT-FY-01364,2026-11-27,Inbound Call,Technical Issue,Priya Nair,5,2.6,No,Yes,4
+TKT-FY-01365,2026-09-25,Email,Billing & Invoices,Zoya Naushad,111,2.8,No,Yes,5
+TKT-FY-01366,2026-07-02,Email,General Query,Rohan Chatterjee,63,24.6,No,Yes,3
+TKT-FY-01367,2025-04-11,Inbound Call,Billing & Invoices,Faizan Ali,21,1.3,No,No,4
+TKT-FY-01368,2026-01-05,Inbound Call,Contract Renewal,Rohan Chatterjee,10,29.5,Yes,No,3
+TKT-FY-01369,2025-11-22,Inbound Call,Billing & Invoices,Zoya Naushad,15,1.9,No,Yes,4
+TKT-FY-01370,2026-02-24,Inbound Call,Billing & Invoices,Faizan Ali,17,3.4,No,No,4
+TKT-FY-01371,2025-12-26,Inbound Call,General Query,Faizan Ali,4,11.1,No,Yes,4
+TKT-FY-01372,2025-12-03,Inbound Call,Account Onboarding,Rohan Chatterjee,14,6.0,Yes,No,4
+TKT-FY-01373,2026-05-30,Outbound Follow-up,Account Onboarding,Zoya Naushad,124,4.9,Yes,No,4
+TKT-FY-01374,2025-12-15,Outbound Follow-up,General Query,Rohan Chatterjee,93,15.2,No,No,5
+TKT-FY-01375,2026-03-31,Inbound Call,Technical Issue,Ankit Verma,13,10.0,No,Yes,2
+TKT-FY-01376,2026-02-15,Inbound Call,General Query,Priya Nair,6,5.4,No,Yes,4
+TKT-FY-01377,2025-08-20,Inbound Call,Account Onboarding,Sneha Das,22,10.1,No,Yes,4
+TKT-FY-01378,2025-12-15,Inbound Call,Billing & Invoices,Rohan Chatterjee,21,0.6,No,Yes,3
+TKT-FY-01379,2026-01-07,Inbound Call,Technical Issue,Rohan Chatterjee,19,2.5,Yes,No,5
+TKT-FY-01380,2026-02-07,Inbound Call,General Query,Zoya Naushad,14,2.3,No,No,5
+TKT-FY-01381,2026-03-16,Inbound Call,General Query,Ankit Verma,7,11.3,No,Yes,5
+TKT-FY-01382,2025-06-23,Inbound Call,General Query,Ankit Verma,14,11.5,No,Yes,4
+TKT-FY-01383,2026-07-23,Email,Account Onboarding,Faizan Ali,128,6.5,No,Yes,5
+TKT-FY-01384,2025-08-04,Email,Contract Renewal,Priya Nair,54,10.8,No,Yes,3
+TKT-FY-01385,2025-04-10,Outbound Follow-up,Technical Issue,Rohan Chatterjee,140,6.2,No,Yes,4
+TKT-FY-01386,2025-04-10,Inbound Call,Contract Renewal,Priya Nair,17,16.9,No,Yes,5
+TKT-FY-01387,2025-08-28,Inbound Call,Contract Renewal,Zoya Naushad,11,9.6,No,Yes,3
+TKT-FY-01388,2025-09-26,Email,Account Onboarding,Zoya Naushad,147,15.9,Yes,No,1
+TKT-FY-01389,2025-06-02,Chat,Account Onboarding,Priya Nair,3,14.8,Yes,No,
+TKT-FY-01390,2025-12-02,Email,General Query,Sneha Das,108,2.3,No,No,4
+TKT-FY-01391,2026-07-09,Inbound Call,Account Onboarding,Sneha Das,20,11.4,No,Yes,5
+TKT-FY-01392,2026-06-20,Chat,General Query,Rohan Chatterjee,8,6.8,No,No,5
+TKT-FY-01393,2025-07-28,Email,Billing & Invoices,Rohan Chatterjee,134,1.3,No,No,5
+TKT-FY-01394,2025-09-09,Outbound Follow-up,Technical Issue,Rohan Chatterjee,144,1.9,No,No,5
+TKT-FY-01395,2025-10-27,Chat,Contract Renewal,Ankit Verma,10,13.6,No,Yes,4
+TKT-FY-01396,2025-07-04,Chat,Technical Issue,Sneha Das,18,6.3,No,Yes,4
+TKT-FY-01397,2025-09-13,Email,General Query,Faizan Ali,128,24.7,No,Yes,4
+TKT-FY-01398,2025-08-12,Inbound Call,General Query,Rohan Chatterjee,5,8.5,No,Yes,4
+TKT-FY-01399,2025-08-26,Email,General Query,Faizan Ali,41,14.2,Yes,No,4
+TKT-FY-01400,2025-12-09,Inbound Call,General Query,Priya Nair,5,8.2,No,Yes,4
+TKT-FY-01401,2025-12-18,Inbound Call,General Query,Sneha Das,7,9.7,No,Yes,3
+TKT-FY-01402,2026-06-24,Inbound Call,Account Onboarding,Ankit Verma,4,9.3,No,No,4
+TKT-FY-01403,2025-04-21,Inbound Call,Contract Renewal,Priya Nair,13,4.2,No,Yes,5
+TKT-FY-01404,2025-05-21,Inbound Call,Account Onboarding,Rohan Chatterjee,7,9.6,No,Yes,5
+TKT-FY-01405,2025-05-14,Email,General Query,Zoya Naushad,143,5.1,No,Yes,5
+TKT-FY-01406,2026-05-25,Inbound Call,General Query,Priya Nair,7,12.6,No,Yes,5
+TKT-FY-01407,2025-12-01,Inbound Call,Technical Issue,Priya Nair,12,11.6,Yes,No,4
+TKT-FY-01408,2025-06-30,Outbound Follow-up,Billing & Invoices,Faizan Ali,43,5.5,Yes,No,3
+TKT-FY-01409,2025-12-06,Chat,Account Onboarding,Faizan Ali,19,4.3,No,Yes,4
+TKT-FY-01410,2025-11-24,Inbound Call,Billing & Invoices,Zoya Naushad,10,3.2,No,Yes,5
+TKT-FY-01411,2025-12-30,Inbound Call,Technical Issue,Faizan Ali,15,7.3,No,Yes,5
+TKT-FY-01412,2025-07-09,Inbound Call,General Query,Ankit Verma,12,13.6,No,Yes,5
+TKT-FY-01413,2026-06-14,Outbound Follow-up,Billing & Invoices,Zoya Naushad,186,1.6,No,Yes,5
+TKT-FY-01414,2026-11-12,Inbound Call,Billing & Invoices,Priya Nair,18,1.7,No,Yes,3
+TKT-FY-01415,2026-07-13,Chat,Technical Issue,Ankit Verma,20,4.5,No,No,4
+TKT-FY-01416,2026-04-17,Inbound Call,General Query,Ankit Verma,16,9.9,No,Yes,4
+TKT-FY-01417,2025-09-30,Chat,Technical Issue,Rohan Chatterjee,20,2.6,No,No,4
+TKT-FY-01418,2025-11-28,Outbound Follow-up,Billing & Invoices,Zoya Naushad,95,3.5,No,No,5
+TKT-FY-01419,2026-07-12,Inbound Call,Technical Issue,Faizan Ali,3,4.7,No,Yes,5
+TKT-FY-01420,2026-10-16,Outbound Follow-up,Account Onboarding,Priya Nair,70,3.2,No,No,5
+TKT-FY-01421,2025-04-14,Inbound Call,Contract Renewal,Faizan Ali,10,8.4,No,No,5
+TKT-FY-01422,2025-11-06,Inbound Call,General Query,Sneha Das,19,2.6,No,No,5
+TKT-FY-01423,2025-05-11,Inbound Call,Contract Renewal,Zoya Naushad,16,12.6,No,Yes,4
+TKT-FY-01424,2026-04-09,Inbound Call,General Query,Zoya Naushad,13,12.6,No,Yes,
+TKT-FY-01425,2026-10-09,Inbound Call,Contract Renewal,Rohan Chatterjee,6,13.1,No,Yes,5
+TKT-FY-01426,2025-10-31,Inbound Call,Technical Issue,Ankit Verma,5,6.1,No,No,4
+TKT-FY-01427,2026-03-24,Chat,Billing & Invoices,Faizan Ali,9,3.6,No,Yes,4
+TKT-FY-01428,2025-11-11,Inbound Call,Billing & Invoices,Rohan Chatterjee,2,0.5,No,Yes,5
+TKT-FY-01429,2025-04-05,Inbound Call,Technical Issue,Zoya Naushad,6,4.8,No,No,4
+TKT-FY-01430,2026-11-28,Chat,Technical Issue,Zoya Naushad,21,6.1,No,Yes,4
+TKT-FY-01431,2025-04-24,Inbound Call,Billing & Invoices,Priya Nair,6,3.2,No,Yes,5
+TKT-FY-01432,2026-11-16,Inbound Call,Billing & Invoices,Priya Nair,11,0.5,No,Yes,3
+TKT-FY-01433,2026-02-14,Email,Technical Issue,Priya Nair,54,10.3,Yes,No,2
+TKT-FY-01434,2025-08-08,Inbound Call,Billing & Invoices,Priya Nair,11,2.3,No,Yes,4
+TKT-FY-01435,2026-03-18,Chat,Account Onboarding,Sneha Das,11,5.3,No,Yes,3
+TKT-FY-01436,2025-10-20,Chat,Billing & Invoices,Zoya Naushad,5,2.4,No,Yes,4
+TKT-FY-01437,2026-02-24,Inbound Call,Billing & Invoices,Sneha Das,9,5.0,Yes,No,4
+TKT-FY-01438,2026-04-20,Inbound Call,General Query,Faizan Ali,6,14.6,No,Yes,1
+TKT-FY-01439,2026-02-13,Inbound Call,Account Onboarding,Faizan Ali,8,3.6,No,Yes,5
+TKT-FY-01440,2025-09-25,Inbound Call,General Query,Sneha Das,15,5.5,No,Yes,4
+TKT-FY-01441,2026-04-30,Outbound Follow-up,Billing & Invoices,Zoya Naushad,128,2.9,No,Yes,5
+TKT-FY-01442,2026-11-10,Inbound Call,Billing & Invoices,Zoya Naushad,9,2.9,No,Yes,4
+TKT-FY-01443,2026-11-05,Email,Billing & Invoices,Rohan Chatterjee,53,0.4,No,Yes,5
+TKT-FY-01444,2026-07-23,Inbound Call,General Query,Ankit Verma,14,10.9,No,Yes,4
+TKT-FY-01445,2025-11-02,Chat,Technical Issue,Faizan Ali,9,7.3,No,Yes,3
+TKT-FY-01446,2026-07-20,Inbound Call,Technical Issue,Sneha Das,11,9.2,Yes,No,2
+TKT-FY-01447,2026-07-13,Outbound Follow-up,Technical Issue,Sneha Das,41,3.2,No,Yes,4
+TKT-FY-01448,2026-01-16,Outbound Follow-up,General Query,Ankit Verma,81,3.4,No,Yes,5
+TKT-FY-01449,2026-03-03,Chat,Contract Renewal,Zoya Naushad,10,13.0,No,Yes,5
+TKT-FY-01450,2026-06-29,inbound call,Billing & Invoices,Zoya Naushad,9,1.3,No,Yes,5
+TKT-FY-01451,2026-03-16,Email,Contract Renewal,Faizan Ali,152,2.5,No,Yes,4
+TKT-FY-01452,2026-03-12,Inbound Call,General Query,Rohan Chatterjee,5,11.4,No,Yes,3
+TKT-FY-01453,2025-12-01,Email,Account Onboarding,Priya Nair,49,7.6,No,Yes,4
+TKT-FY-01454,2026-07-07,Email,General Query,Rohan Chatterjee,135,1.8,No,Yes,4
+TKT-FY-01455,2025-04-28,Outbound Follow-up,General Query,Faizan Ali,43,30.3,Yes,No,2
+TKT-FY-01456,2025-08-09,Inbound Call,Billing & Invoices,Priya Nair,2,1.8,No,Yes,5
+TKT-FY-01457,2025-05-27,Inbound Call,Account Onboarding,Zoya Naushad,10,6.7,No,Yes,5
+TKT-FY-01458,2026-02-24,Chat,Technical Issue,Faizan Ali,2,4.1,No,Yes,3
+TKT-FY-01459,2026-02-02,Inbound Call,Contract Renewal,Priya Nair,2,9.5,No,Yes,2
+TKT-FY-01460,2025-05-30,Chat,Account Onboarding,Faizan Ali,10,9.6,No,No,5
+TKT-FY-01461,2025-07-30,Inbound Call,General Query,Faizan Ali,16,3.4,No,Yes,5
+TKT-FY-01462,2026-09-18,Inbound Call,Technical Issue,Ankit Verma,6,6.5,No,Yes,2
+TKT-FY-01463,2025-07-16,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,79,5.8,Yes,No,2
+TKT-FY-01464,2026-06-09,Chat,Account Onboarding,Faizan Ali,18,10.7,No,Yes,5
+TKT-FY-01465,2025-07-05,Email,General Query,Sneha Das,80,7.4,No,Yes,4
+TKT-FY-01466,2025-08-09,Chat,Technical Issue,Zoya Naushad,8,3.4,No,Yes,3
+TKT-FY-01467,2026-05-28,Inbound Call,Billing & Invoices,Faizan Ali,19,0.8,No,Yes,5
+TKT-FY-01468,2025-06-22,Email,Billing & Invoices,Rohan Chatterjee,57,0.6,No,Yes,4
+TKT-FY-01469,2025-05-21,Email,General Query,Priya Nair,91,3.5,No,Yes,4
+TKT-FY-01470,2026-08-03,Inbound Call,Account Onboarding,Zoya Naushad,18,5.7,No,Yes,5
+TKT-FY-01471,2026-01-06,Chat,General Query,Priya Nair,2,16.7,Yes,No,1
+TKT-FY-01472,2026-08-06,Inbound Call,Billing & Invoices,Rohan Chatterjee,22,0.7,No,Yes,5
+TKT-FY-01473,2026-02-23,Inbound Call,Billing & Invoices,Faizan Ali,21,5.0,Yes,No,1
+TKT-FY-01474,2026-10-09,Chat,General Query,Priya Nair,10,9.0,No,Yes,4
+TKT-FY-01475,2026-02-12,Inbound Call,Billing & Invoices,Priya Nair,18,0.5,No,No,2
+TKT-FY-01476,2026-03-31,Inbound Call,Account Onboarding,Rohan Chatterjee,14,4.7,No,Yes,4
+TKT-FY-01477,2026-03-09,Inbound Call,General Query,Priya Nair,18,6.0,No,Yes,5
+TKT-FY-01478,2025-11-15,Inbound Call,Account Onboarding,Zoya Naushad,22,5.3,No,Yes,4
+TKT-FY-01479,2025-11-03,Inbound Call,Technical Issue,Faizan Ali,18,8.9,Yes,No,1
+TKT-FY-01480,2025-11-25,Email,Billing & Invoices,Sneha Das,160,1.3,No,Yes,4
+TKT-FY-01481,2026-01-14,Inbound Call,General Query,Ankit Verma,8,2.5,No,No,5
+TKT-FY-01482,2026-04-13,Inbound Call,Technical Issue,Sneha Das,20,5.3,No,Yes,
+TKT-FY-01483,2026-09-18,Chat,Billing & Invoices,Faizan Ali,18,0.8,No,Yes,2
+TKT-FY-01484,2025-11-24,Chat,General Query,Priya Nair,13,13.4,Yes,No,4
+TKT-FY-01485,2026-05-18,Inbound Call,Account Onboarding,Rohan Chatterjee,11,10.0,No,Yes,4
+TKT-FY-01486,2026-07-27,Inbound Call,General Query,Sneha Das,18,1.9,No,No,5
+TKT-FY-01487,2026-02-10,Inbound Call,General Query,Rohan Chatterjee,16,11.1,No,Yes,5
+TKT-FY-01488,2026-11-26,Inbound Call,Billing & Invoices,Rohan Chatterjee,8,3.2,No,Yes,5
+TKT-FY-01489,2025-06-14,Chat,Billing & Invoices,Rohan Chatterjee,5,6.7,Yes,No,4
+TKT-FY-01490,2025-06-16,Inbound Call,Account Onboarding,Rohan Chatterjee,9,7.6,No,Yes,4
+TKT-FY-01491,2025-08-16,Outbound Follow-up,Technical Issue,Faizan Ali,44,7.0,No,Yes,4
+TKT-FY-01492,2025-11-24,Outbound Follow-up,Contract Renewal,Ankit Verma,166,13.1,Yes,No,4
+TKT-FY-01493,2025-04-16,Inbound Call,Account Onboarding,Priya Nair,15,2.5,No,Yes,4
+TKT-FY-01494,2026-01-13,Chat,General Query,Faizan Ali,11,9.7,No,Yes,5
+TKT-FY-01495,2026-05-20,Outbound Follow-up,General Query,Priya Nair,59,2.6,No,Yes,5
+TKT-FY-01496,2026-03-17,Inbound Call,General Query,Rohan Chatterjee,9,8.1,No,Yes,4
+TKT-FY-01497,2025-07-14,Chat,Billing & Invoices,Rohan Chatterjee,21,0.9,No,Yes,3
+TKT-FY-01498,2025-09-03,Inbound Call,Account Onboarding,Faizan Ali,11,6.7,No,No,2
+TKT-FY-01499,2026-07-27,Inbound Call,General Query,Ankit Verma,15,12.4,Yes,No,3
+TKT-FY-01500,2025-06-18,Inbound Call,Contract Renewal,Rohan Chatterjee,3,6.5,No,Yes,5
+TKT-FY-01501,2025-04-17,Inbound Call,Account Onboarding,Zoya Naushad,12,3.4,No,Yes,4
+TKT-FY-01502,2025-05-02,Outbound Follow-up,General Query,Rohan Chatterjee,136,8.2,No,Yes,5
+TKT-FY-01503,2026-04-14,Email,Technical Issue,Priya Nair,35,10.5,Yes,No,5
+TKT-FY-01504,2026-07-20,Inbound Call,General Query,Ankit Verma,19,8.8,No,Yes,5
+TKT-FY-01505,2025-06-16,Inbound Call,Account Onboarding,Ankit Verma,2,1.7,No,Yes,5
+TKT-FY-01506,2025-09-22,Inbound Call,Contract Renewal,Faizan Ali,16,14.3,No,Yes,5
+TKT-FY-01507,2026-04-16,Email,Account Onboarding,Ankit Verma,193,6.8,No,Yes,5
+TKT-FY-01508,2026-11-19,Outbound Follow-up,Billing & Invoices,Sneha Das,100,6.9,Yes,No,3
+TKT-FY-01509,2025-06-30,Email,Billing & Invoices,Zoya Naushad,153,2.3,No,Yes,5
+TKT-FY-01510,2025-06-05,Inbound Call,General Query,Rohan Chatterjee,15,9.2,No,Yes,5
+TKT-FY-01511,2026-01-13,Outbound Follow-up,Account Onboarding,Ankit Verma,131,1.5,No,Yes,5
+TKT-FY-01512,2026-06-16,Email,Account Onboarding,Priya Nair,194,4.9,No,Yes,5
+TKT-FY-01513,2026-07-06,Inbound Call,Technical Issue,Priya Nair,15,1.6,No,Yes,4
+TKT-FY-01514,2026-03-02,Inbound Call,General Query,Priya Nair,19,7.5,No,Yes,4
+TKT-FY-01515,2025-12-04,Inbound Call,Contract Renewal,Rohan Chatterjee,2,18.9,No,Yes,5
+TKT-FY-01516,2026-08-05,Inbound Call,Account Onboarding,Zoya Naushad,10,9.1,No,No,5
+TKT-FY-01517,2026-08-31,Inbound Call,Account Onboarding,Zoya Naushad,2,2.9,No,No,4
+TKT-FY-01518,2026-04-01,Outbound Follow-up,Billing & Invoices,Zoya Naushad,54,3.0,No,No,5
+TKT-FY-01519,2025-10-21,Inbound Call,Billing & Invoices,Zoya Naushad,14,2.5,No,Yes,5
+TKT-FY-01520,2025-10-13,Outbound Follow-up,General Query,Rohan Chatterjee,186,13.5,No,Yes,2
+TKT-FY-01521,2025-11-11,Chat,General Query,Zoya Naushad,17,9.7,No,No,5
+TKT-FY-01522,2026-06-17,Outbound Follow-up,Account Onboarding,Sneha Das,60,6.9,No,Yes,5
+TKT-FY-01523,2026-10-14,Inbound Call,Contract Renewal,Sneha Das,21,40.9,Yes,No,3
+TKT-FY-01524,2025-09-08,Inbound Call,Billing & Invoices,Ankit Verma,9,4.9,No,Yes,4
+TKT-FY-01525,2025-12-01,Outbound Follow-up,Account Onboarding,Zoya Naushad,143,21.3,No,No,1
+TKT-FY-01526,2025-06-09,Outbound Follow-up,Billing & Invoices,Sneha Das,106,6.0,Yes,No,1
+TKT-FY-01527,2025-08-11,Inbound Call,Contract Renewal,Sneha Das,11,14.5,No,No,2
+TKT-FY-01528,2026-09-09,Inbound Call,General Query,Zoya Naushad,15,15.1,No,Yes,3
+TKT-FY-01529,2026-01-12,Inbound Call,Contract Renewal,Ankit Verma,17,5.9,No,No,3
+TKT-FY-01530,2026-01-26,Email,General Query,Rohan Chatterjee,51,5.2,No,Yes,4
+TKT-FY-01531,2026-08-19,Chat,Account Onboarding,Ankit Verma,9,10.0,No,Yes,3
+TKT-FY-01532,2026-02-09,Email,Account Onboarding,Priya Nair,129,14.9,No,No,3
+TKT-FY-01533,2026-06-12,Outbound Follow-up,General Query,Zoya Naushad,141,2.4,No,Yes,4
+TKT-FY-01534,2026-08-05,Inbound Call,General Query,Zoya Naushad,14,2.7,No,Yes,4
+TKT-FY-01535,2025-07-07,Outbound Follow-up,Account Onboarding,Faizan Ali,118,16.0,No,Yes,2
+TKT-FY-01536,2025-05-15,Chat,Technical Issue,Rohan Chatterjee,4,1.7,No,Yes,5
+TKT-FY-01537,2026-03-06,Email,Technical Issue,Priya Nair,85,4.9,No,Yes,
+TKT-FY-01538,2025-07-07,Inbound Call,Technical Issue,Zoya Naushad,21,2.4,No,Yes,5
+TKT-FY-01539,2025-09-01,Inbound Call,Account Onboarding,Priya Nair,21,8.7,No,Yes,4
+TKT-FY-01540,2025-12-31,Email, General Query ,Zoya Naushad,192,6.5,No,Yes,4
+TKT-FY-01541,2025-07-29,Chat,Billing & Invoices,Sneha Das,16,3.1,No,No,5
+TKT-FY-01542,2026-01-27,Email,General Query,Sneha Das,63,9.4,No,Yes,5
+TKT-FY-01543,2025-06-18,Email,Account Onboarding,Ankit Verma,34,6.6,No,No,5
+TKT-FY-01544,2026-07-27,Inbound Call,Billing & Invoices,Priya Nair,2,3.4,No,Yes,4
+TKT-FY-01545,2026-01-04,Inbound Call,Billing & Invoices,Zoya Naushad,7,2.2,No,Yes,4
+TKT-FY-01546,2026-10-21,Outbound Follow-up,General Query,Ankit Verma,75,12.8,No,Yes,5
+TKT-FY-01547,2026-05-21,Chat,Account Onboarding,Priya Nair,14,3.5,No,Yes,4
+TKT-FY-01548,2025-06-02,Outbound Follow-up,Billing & Invoices,Zoya Naushad,108,6.9,No,No,2
+TKT-FY-01549,2026-11-11,Inbound Call,General Query,Sneha Das,9,4.6,No,Yes,4
+TKT-FY-01550,2026-11-25,Email,Billing & Invoices,Faizan Ali,125,0.5,No,Yes,5
+TKT-FY-01551,2026-03-06,Inbound Call,Account Onboarding,Ankit Verma,11,3.5,No,Yes,5
+TKT-FY-01552,2026-02-06,Email,Billing & Invoices,Zoya Naushad,148,1.0,No,Yes,4
+TKT-FY-01553,2026-07-28,Inbound Call,Technical Issue,Rohan Chatterjee,14,3.0,No,Yes,3
+TKT-FY-01554,2026-06-18,Inbound Call,Account Onboarding,Rohan Chatterjee,15,9.8,No,Yes,5
+TKT-FY-01555,2025-04-28,Email,General Query,Rohan Chatterjee,189,5.5,No,No,3
+TKT-FY-01556,2025-11-20,Email,Contract Renewal,Zoya Naushad,176,13.9,No,Yes,1
+TKT-FY-01557,2025-11-06,Inbound Call,Technical Issue,Sneha Das,19,3.2,No,No,5
+TKT-FY-01558,2026-08-06,Outbound Follow-up,General Query,Priya Nair,174,12.4,No,Yes,3
+TKT-FY-01559,2026-01-26,Inbound Call,General Query,Faizan Ali,10,6.2,No,Yes,4
+TKT-FY-01560,2026-06-09,Email,General Query,Sneha Das,57,10.0,No,No,5
+TKT-FY-01561,2025-04-16,Inbound Call,Contract Renewal,Zoya Naushad,6,10.0,No,Yes,5
+TKT-FY-01562,2025-06-19,Inbound Call,Technical Issue,Priya Nair,4,3.0,No,Yes,4
+TKT-FY-01563,2026-06-24,Chat,Billing & Invoices,Priya Nair,11,2.2,No,Yes,4
+TKT-FY-01564,2026-01-29,Chat,Contract Renewal,Rohan Chatterjee,15,15.4,No,Yes,3
+TKT-FY-01565,2025-04-04,Inbound Call,Technical Issue,Faizan Ali,7,2.8,No,No,5
+TKT-FY-01566,2026-06-05,Inbound Call,Technical Issue,Rohan Chatterjee,4,12.6,No,Yes,1
+TKT-FY-01567,2026-06-24,Inbound Call,General Query,Ankit Verma,10,4.4,No,Yes,5
+TKT-FY-01568,2025-12-02,Chat,Billing & Invoices,Ankit Verma,7,3.5,No,Yes,4
+TKT-FY-01569,2026-04-17,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,171,1.5,No,Yes,5
+TKT-FY-01570,2026-01-01,Chat,Account Onboarding,Faizan Ali,5,6.8,No,Yes,4
+TKT-FY-01571,2025-05-09,Chat,Billing & Invoices,Ankit Verma,8,2.6,No,Yes,4
+TKT-FY-01572,2025-07-15,Email,Contract Renewal,Sneha Das,79,20.4,No,Yes,5
+TKT-FY-01573,2026-03-23,Chat,General Query,Sneha Das,19,13.8,No,Yes,5
+TKT-FY-01574,2026-09-03,Email,Billing & Invoices,Sneha Das,103,0.8,No,Yes,4
+TKT-FY-01575,2025-07-08,Outbound Follow-up,General Query,Zoya Naushad,171,13.4,No,Yes,5
+TKT-FY-01576,2025-06-10,Outbound Follow-up,Account Onboarding,Sneha Das,137,18.4,Yes,No,2
+TKT-FY-01577,2026-05-12,Email,General Query,Sneha Das,152,4.5,No,Yes,5
+TKT-FY-01578,2026-10-28,Email,General Query,Rohan Chatterjee,32,11.8,No,Yes,5
+TKT-FY-01579,2026-09-08,Email,Billing & Invoices,Zoya Naushad,36,2.3,No,Yes,4
+TKT-FY-01580,2026-02-03,Email,General Query,Faizan Ali,78,11.4,No,Yes,4
+TKT-FY-01581,2026-02-20,Inbound Call,Technical Issue,Zoya Naushad,8,15.1,Yes,No,1
+TKT-FY-01582,2026-03-16,Email,General Query,Ankit Verma,42,13.5,No,Yes,5
+TKT-FY-01583,2025-05-27,Inbound Call,Account Onboarding,Rohan Chatterjee,20,8.0,No,Yes,5
+TKT-FY-01584,2026-02-06,Inbound Call,Account Onboarding,Rohan Chatterjee,2,11.3,No,Yes,5
+TKT-FY-01585,2025-06-10,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,63,5.0,No,Yes,4
+TKT-FY-01586,2025-06-24,Inbound Call,Account Onboarding,Faizan Ali,4,5.1,No,Yes,5
+TKT-FY-01587,2025-04-21,Inbound Call,Technical Issue,Faizan Ali,18,7.1,No,Yes,2
+TKT-FY-01588,2026-03-15,Outbound Follow-up,General Query,Rohan Chatterjee,162,19.0,No,Yes,1
+TKT-FY-01589,2026-07-22,Inbound Call,Billing & Invoices,Priya Nair,2,2.7,No,No,1
+TKT-FY-01590,2026-05-11,Inbound Call,Billing & Invoices,Priya Nair,14,7.1,Yes,No,2
+TKT-FY-01591,2026-11-11,Chat,General Query,Zoya Naushad,22,29.4,No,Yes,3
+TKT-FY-01592,2026-08-15,Inbound Call,Billing & Invoices,Ankit Verma,5,5.1,No,Yes,4
+TKT-FY-01593,2025-06-19,Inbound Call,General Query,Zoya Naushad,6,30.3,No,Yes,2
+TKT-FY-01594,2026-01-27,Inbound Call,Billing & Invoices,Sneha Das,3,2.9,No,Yes,4
+TKT-FY-01595,2025-06-18,Inbound Call,General Query,Zoya Naushad,12,14.6,No,Yes,1
+TKT-FY-01596,2026-06-02,Inbound Call,Billing & Invoices,Zoya Naushad,5,5.6,No,Yes,3
+TKT-FY-01597,2025-12-15,Inbound Call,Account Onboarding,Priya Nair,16,9.1,No,Yes,5
+TKT-FY-01598,2025-09-01,Inbound Call,Billing & Invoices,Priya Nair,16,0.8,No,Yes,4
+TKT-FY-01599,2025-04-24,Inbound Call,Technical Issue,Faizan Ali,15,1.5,No,Yes,3
+TKT-FY-01600,2026-02-09,Email,Billing & Invoices,Zoya Naushad,118,0.9,Yes,No,5
+TKT-FY-01601,2026-06-03,Outbound Follow-up,Billing & Invoices,Sneha Das,35,0.7,Yes,No,4
+TKT-FY-01602,2026-11-11,Inbound Call,General Query,Sneha Das,10,4.3,No,No,1
+TKT-FY-01603,2025-12-22,Inbound Call,General Query,Sneha Das,13,11.2,No,Yes,4
+TKT-FY-01604,2025-10-21,Chat,Technical Issue,Rohan Chatterjee,21,6.4,No,Yes,4
+TKT-FY-01605,2025-11-26,Inbound Call,Billing & Invoices,Sneha Das,4,3.2,No,Yes,
+TKT-FY-01606,2026-11-18,Outbound Follow-up,General Query,Zoya Naushad,104,10.1,Yes,No,3
+TKT-FY-01607,2025-12-29,Outbound Follow-up,Account Onboarding,Zoya Naushad,89,20.2,Yes,No,4
+TKT-FY-01608,2026-03-03,Chat,Account Onboarding,Faizan Ali,22,7.1,No,Yes,4
+TKT-FY-01609,2025-07-14,Inbound Call,Account Onboarding,Sneha Das,3,4.2,No,Yes,4
+TKT-FY-01610,2026-04-05,Outbound Follow-up,Account Onboarding,Faizan Ali,41,7.2,No,Yes,4
+TKT-FY-01611,2025-09-25,Outbound Follow-up,Contract Renewal,Zoya Naushad,63,8.2,Yes,No,4
+TKT-FY-01612,2025-08-20,Inbound Call,Technical Issue,Ankit Verma,7,5.5,No,Yes,4
+TKT-FY-01613,2025-06-09,Email,General Query,Zoya Naushad,42,14.0,No,Yes,5
+TKT-FY-01614,2025-04-16,Outbound Follow-up,Billing & Invoices,Ankit Verma,163,0.8,No,Yes,5
+TKT-FY-01615,2026-04-20,Chat,Account Onboarding,Zoya Naushad,19,9.4,No,Yes,4
+TKT-FY-01616,2026-03-30,Email,General Query,Rohan Chatterjee,53,22.7,Yes,No,3
+TKT-FY-01617,2026-03-24,Inbound Call,Contract Renewal,Sneha Das,2,19.8,No,Yes,4
+TKT-FY-01618,2025-06-24,Inbound Call,General Query,Priya Nair,18,14.2,No,Yes,4
+TKT-FY-01619,2025-04-08,Inbound Call,Billing & Invoices,Zoya Naushad,10,1.8,No,Yes,3
+TKT-FY-01620,2025-07-24,Email,Billing & Invoices,Sneha Das,128,6.5,Yes,No,4
+TKT-FY-01621,2026-05-16,Email,General Query,Rohan Chatterjee,178,9.2,No,Yes,4
+TKT-FY-01622,2026-11-30,Outbound Follow-up,Account Onboarding,Zoya Naushad,93,16.2,No,Yes,3
+TKT-FY-01623,2025-11-03,Inbound Call,General Query,Sneha Das,22,8.2,No,Yes,4
+TKT-FY-01624,2026-06-15,Inbound Call,Billing & Invoices,Ankit Verma,20,3.1,No,Yes,2
+TKT-FY-01625,2026-04-03,Outbound Follow-up,Account Onboarding,Priya Nair,181,6.8,No,Yes,4
+TKT-FY-01626,2026-02-06,Inbound Call,Billing & Invoices,Zoya Naushad,6,0.7,No,Yes,5
+TKT-FY-01627,2026-08-17,Outbound Follow-up,General Query,Sneha Das,57,30.0,No,Yes,3
+TKT-FY-01628,2025-08-18,Inbound Call,Contract Renewal,Rohan Chatterjee,10,5.5,No,Yes,3
+TKT-FY-01629,2025-04-14,Inbound Call,Billing & Invoices,Zoya Naushad,8,0.8,No,Yes,5
+TKT-FY-01630,2026-11-23,Chat,Technical Issue,Rohan Chatterjee,15,9.9,No,Yes,1
+TKT-FY-01631,2025-09-02,Email,General Query,Ankit Verma,110,11.1,No,Yes,5
+TKT-FY-01632,2026-01-27,Inbound Call,Billing & Invoices,Zoya Naushad,15,0.5,No,Yes,
+TKT-FY-01633,2026-03-12,Outbound Follow-up,Technical Issue,Ankit Verma,148,7.1,No,Yes,5
+TKT-FY-01634,2026-03-16,Email,Account Onboarding,Sneha Das,163,8.6,No,Yes,3
+TKT-FY-01635,2025-05-19,Inbound Call,General Query,Zoya Naushad,9,10.1,No,Yes,4
+TKT-FY-01636,2026-04-11,Email,Account Onboarding,Rohan Chatterjee,173,7.5,No,Yes,4
+TKT-FY-01637,2026-09-26,Inbound Call,General Query,Sneha Das,10,12.5,Yes,No,3
+TKT-FY-01638,2026-03-31,Inbound Call,Billing & Invoices,Faizan Ali,17,1.2,No,Yes,3
+TKT-FY-01639,2026-01-14,Outbound Follow-up,Account Onboarding,Zoya Naushad,83,6.7,No,Yes,4
+TKT-FY-01640,2025-12-07,Chat,Account Onboarding,Zoya Naushad,18,4.5,No,Yes,
+TKT-FY-01641,2025-04-15,Chat,Account Onboarding,Priya Nair,6,11.1,No,No,5
+TKT-FY-01642,2026-05-21,Inbound Call,Technical Issue,Faizan Ali,19,3.7,No,Yes,3
+TKT-FY-01643,2026-08-13,Inbound Call,General Query,Priya Nair,17,6.2,No,Yes,4
+TKT-FY-01644,2025-10-12,Inbound Call,Billing & Invoices,Sneha Das,21,4.9,No,Yes,4
+TKT-FY-01645,2026-09-03,Inbound Call,Technical Issue,Priya Nair,11,11.2,Yes,No,2
+TKT-FY-01646,2025-05-03,Chat,Contract Renewal,Ankit Verma,7,4.8,No,Yes,4
+TKT-FY-01647,2026-11-09,Outbound Follow-up,Account Onboarding,Ankit Verma,104,9.0,No,Yes,3
+TKT-FY-01648,2026-06-06,Inbound Call,Billing & Invoices,Sneha Das,10,2.2,No,No,5
+TKT-FY-01649,2025-04-09,Outbound Follow-up,Account Onboarding,Ankit Verma,148,11.3,No,Yes,5
+TKT-FY-01650,2026-10-26,Outbound Follow-up,Contract Renewal,Zoya Naushad,94,22.7,No,Yes,5
+TKT-FY-01651,2025-05-16,Chat,Billing & Invoices,Rohan Chatterjee,3,5.3,No,Yes,3
+TKT-FY-01652,2026-06-18,Email,Billing & Invoices,Sneha Das,114,2.6,No,Yes,4
+TKT-FY-01653,2025-06-15,Email,Account Onboarding,Rohan Chatterjee,153,3.8,No,Yes,2
+TKT-FY-01654,2026-10-28,Inbound Call,General Query,Priya Nair,11,6.2,No,Yes,3
+TKT-FY-01655,2026-10-28,Inbound Call,Contract Renewal,Ankit Verma,11,14.9,No,Yes,5
+TKT-FY-01656,2026-08-10,Inbound Call,General Query,Ankit Verma,8,5.6,No,Yes,2
+TKT-FY-01657,2026-09-11,Email,General Query,Faizan Ali,68,13.8,No,No,5
+TKT-FY-01658,2025-05-12,Outbound Follow-up,Contract Renewal,Zoya Naushad,90,15.4,Yes,No,5
+TKT-FY-01659,2025-08-18,Chat,Account Onboarding,Rohan Chatterjee,10,3.5,No,Yes,
+TKT-FY-01660,2026-09-05,Chat,Technical Issue,Faizan Ali,5,5.7,No,Yes,5
+TKT-FY-01661,2026-08-26,Inbound Call,Contract Renewal,Priya Nair,10,16.1,No,Yes,4
+TKT-FY-01662,2026-08-12,Inbound Call,Account Onboarding,Ankit Verma,21,5.8,No,No,5
+TKT-FY-01663,2026-10-07,Chat,Account Onboarding,Rohan Chatterjee,22,2.7,No,Yes,5
+TKT-FY-01664,2026-06-22,Email,Account Onboarding,Ankit Verma,175,9.1,No,Yes,4
+TKT-FY-01665,2026-11-22,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,147,9.8,No,Yes,5
+TKT-FY-01666,2026-09-07,Email,Account Onboarding,Ankit Verma,89,2.5,No,Yes,4
+TKT-FY-01667,2026-02-12,Inbound Call,Account Onboarding,Zoya Naushad,6,11.3,No,Yes,5
+TKT-FY-01668,2026-10-27,Email,Billing & Invoices,Rohan Chatterjee,157,3.5,No,Yes,3
+TKT-FY-01669,2025-04-28,Inbound Call,Billing & Invoices,Rohan Chatterjee,7,0.5,No,Yes,3
+TKT-FY-01670,2026-10-07,Email,Technical Issue,Sneha Das,167,5.4,No,No,5
+TKT-FY-01671,2025-07-25,Outbound Follow-up,Technical Issue,Priya Nair,40,2.4,No,Yes,5
+TKT-FY-01672,2025-05-22,Email,Technical Issue,Ankit Verma,95,5.9,No,Yes,4
+TKT-FY-01673,2026-09-10,Email,General Query,Faizan Ali,50,19.3,Yes,No,3
+TKT-FY-01674,2025-07-21,Inbound Call,Technical Issue,Priya Nair,12,4.8,No,No,
+TKT-FY-01675,2026-05-25,Outbound Follow-up,General Query,Faizan Ali,124,2.9,Yes,No,5
+TKT-FY-01676,2025-09-30,Inbound Call,Account Onboarding,Faizan Ali,9,1.2,No,Yes,5
+TKT-FY-01677,2026-10-11,Inbound Call,Technical Issue,Ankit Verma,3,0.9,No,Yes,4
+TKT-FY-01678,2025-09-26,Inbound Call,General Query,Faizan Ali,20,7.1,No,Yes,
+TKT-FY-01679,2025-08-21,Outbound Follow-up,Account Onboarding,Sneha Das,187,6.0,No,Yes,5
+TKT-FY-01680,2025-11-08,Inbound Call,Technical Issue,Ankit Verma,7,6.5,No,Yes,
+TKT-FY-01681,2026-03-29,Inbound Call,Billing & Invoices,Zoya Naushad,6,2.8,No,Yes,4
+TKT-FY-01682,2026-03-07,Inbound Call,General Query,Priya Nair,4,1.7,No,Yes,3
+TKT-FY-01683,2025-05-15,Outbound Follow-up,General Query,Sneha Das,105,3.2,No,Yes,5
+TKT-FY-01684,2026-01-23,Outbound Follow-up,Account Onboarding,Zoya Naushad,49,9.3,No,No,5
+TKT-FY-01685,2025-12-02,Inbound Call,General Query,Rohan Chatterjee,7,14.4,No,Yes,5
+TKT-FY-01686,2026-09-20,Inbound Call,Technical Issue,Priya Nair,10,1.5,No,Yes,5
+TKT-FY-01687,2025-04-28,Outbound Follow-up,Technical Issue,Rohan Chatterjee,25,1.8,No,Yes,5
+TKT-FY-01688,2025-04-11,Chat,Billing & Invoices,Faizan Ali,14,6.7,Yes,No,1
+TKT-FY-01689,2025-07-14,Inbound Call,General Query,Ankit Verma,7,14.1,No,Yes,4
+TKT-FY-01690,2025-05-06,Outbound Follow-up,General Query,Sneha Das,71,5.2,No,No,3
+TKT-FY-01691,2026-10-26,Email,Contract Renewal,Priya Nair,26,3.6,No,Yes,5
+TKT-FY-01692,2025-05-26,Email,General Query,Zoya Naushad,181,7.9,No,Yes,4
+TKT-FY-01693,2025-12-17,Chat,Contract Renewal,Faizan Ali,13,19.1,No,No,3
+TKT-FY-01694,2025-04-21,Inbound Call,Technical Issue,Sneha Das,12,0.8,No,Yes,5
+TKT-FY-01695,2026-09-17,Email,Technical Issue,Sneha Das,108,2.3,No,Yes,4
+TKT-FY-01696,2026-03-05,Inbound Call,Technical Issue,Ankit Verma,13,10.2,No,Yes,5
+TKT-FY-01697,2026-07-27,Email,Contract Renewal,Ankit Verma,76,18.9,No,Yes,3
+TKT-FY-01698,2025-09-04,Inbound Call,Billing & Invoices,Sneha Das,21,2.7,No,Yes,5
+TKT-FY-01699,2026-07-27,Inbound Call,General Query,Sneha Das,9,14.1,No,No,5
+TKT-FY-01700,2025-12-22,Chat,General Query,Rohan Chatterjee,20,15.1,No,Yes,4
+TKT-FY-01701,2026-02-27,Inbound Call,General Query,Rohan Chatterjee,14,12.4,No,Yes,3
+TKT-FY-01702,2025-04-29,Inbound Call,Billing & Invoices,Ankit Verma,10,1.7,No,Yes,5
+TKT-FY-01703,2025-07-07,Email,Billing & Invoices,Zoya Naushad,177,7.4,No,No,2
+TKT-FY-01704,2025-04-17,Email,Billing & Invoices,Rohan Chatterjee,50,3.8,No,Yes,5
+TKT-FY-01705,2026-05-24,Inbound Call,General Query,Priya Nair,16,2.3,No,No,
+TKT-FY-01706,2026-06-11,Inbound Call,Contract Renewal,Priya Nair,10,4.1,No,No,3
+TKT-FY-01707,2025-12-23,Inbound Call,Technical Issue,Sneha Das,13,1.2,No,Yes,5
+TKT-FY-01708,2025-05-19,Inbound Call,General Query,Faizan Ali,7,6.3,No,Yes,4
+TKT-FY-01709,2026-09-25,Inbound Call,Billing & Invoices,Priya Nair,3,2.1,No,Yes,4
+TKT-FY-01710,2026-03-02,Inbound Call,Account Onboarding,Sneha Das,13,10.5,No,Yes,5
+TKT-FY-01711,2025-09-23,Chat,Account Onboarding,Priya Nair,2,10.4,No,Yes,2
+TKT-FY-01712,2025-08-09,Inbound Call,General Query,Faizan Ali,11,24.0,Yes,No,5
+TKT-FY-01713,2026-11-25,Inbound Call,Contract Renewal,Sneha Das,7,9.7,No,Yes,4
+TKT-FY-01714,2025-06-29,Inbound Call,General Query,Zoya Naushad,3,8.2,No,No,
+TKT-FY-01715,2026-03-14,Email,Billing & Invoices,Sneha Das,124,2.0,Yes,No,4
+TKT-FY-01716,2026-01-17,Inbound Call,Account Onboarding,Rohan Chatterjee,8,7.0,No,Yes,4
+TKT-FY-01717,2025-08-15,Inbound Call,General Query,Ankit Verma,14,13.1,No,No,4
+TKT-FY-01718,2025-04-07,Outbound Follow-up,Billing & Invoices,Ankit Verma,105,7.3,Yes,No,3
+TKT-FY-01719,2025-07-21,Inbound Call,Account Onboarding,Faizan Ali,20,2.7,No,Yes,3
+TKT-FY-01720,2026-06-23,Inbound Call,Account Onboarding,Faizan Ali,15,1.7,No,Yes,4
+TKT-FY-01721,2025-12-09,Inbound Call,General Query,Rohan Chatterjee,5,6.9,No,No,4
+TKT-FY-01722,2026-05-19,Outbound Follow-up,General Query,Sneha Das,167,9.0,No,Yes,3
+TKT-FY-01723,2026-06-23,Outbound Follow-up,General Query,Ankit Verma,36,13.1,No,Yes,1
+TKT-FY-01724,2026-05-28,Outbound Follow-up,General Query,Sneha Das,72,22.9,Yes,No,
+TKT-FY-01725,2026-03-30,Inbound Call,Contract Renewal,Zoya Naushad,4,19.6,No,Yes,
+TKT-FY-01726,2025-07-24,Chat,Contract Renewal,Zoya Naushad,22,17.2,No,Yes,5
+TKT-FY-01727,2026-02-12,Outbound Follow-up,Technical Issue,Faizan Ali,118,3.7,No,Yes,4
+TKT-FY-01728,2026-03-02,Inbound Call,Technical Issue,Priya Nair,20,5.5,No,Yes,4
+TKT-FY-01729,2025-04-28,Inbound Call,Technical Issue,Priya Nair,9,6.0,No,Yes,5
+TKT-FY-01730,2026-04-06,Inbound Call,General Query,Sneha Das,17,12.5,No,Yes,2
+TKT-FY-01731,2025-05-29,Email,Billing & Invoices,Faizan Ali,147,4.7,Yes,No,3
+TKT-FY-01732,2026-04-16,Inbound Call,Billing & Invoices,Rohan Chatterjee,3,1.3,No,Yes,3
+TKT-FY-01733,2026-07-01,Email,Technical Issue,Zoya Naushad,132,7.3,No,Yes,5
+TKT-FY-01734,2026-06-23,Chat,Billing & Invoices,Zoya Naushad,22,4.7,No,Yes,3
+TKT-FY-01735,2026-01-29,Inbound Call,Account Onboarding,Zoya Naushad,9,3.2,No,Yes,4
+TKT-FY-01736,2026-09-22,Outbound Follow-up,General Query,Rohan Chatterjee,25,12.8,No,Yes,5
+TKT-FY-01737,2026-01-04,Inbound Call,General Query,Sneha Das,5,4.6,No,Yes,5
+TKT-FY-01738,2025-05-26,Chat,Contract Renewal,Faizan Ali,4,10.1,No,Yes,5
+TKT-FY-01739,2026-02-18,Inbound Call,Contract Renewal,Zoya Naushad,10,22.1,No,Yes,4
+TKT-FY-01740,2025-07-01,inbound call,Technical Issue,Rohan Chatterjee,5,0.9,Yes,No,5
+TKT-FY-01741,2026-11-11,Outbound Follow-up,Technical Issue,Ankit Verma,142,6.8,Yes,No,4
+TKT-FY-01742,2025-07-02,Email,General Query,Ankit Verma,117,5.7,No,Yes,5
+TKT-FY-01743,2025-12-25,Outbound Follow-up,General Query,Rohan Chatterjee,103,4.2,No,Yes,
+TKT-FY-01744,2026-04-29,Outbound Follow-up,Billing & Invoices,Rohan Chatterjee,58,1.7,No,Yes,5
+TKT-FY-01745,2025-09-03,Outbound Follow-up,Account Onboarding,Faizan Ali,112,6.9,No,Yes,4
+TKT-FY-01746,2026-02-07,Inbound Call,General Query,Ankit Verma,21,10.0,No,Yes,4
+TKT-FY-01747,2025-10-07,Chat,Billing & Invoices,Sneha Das,20,1.3,No,Yes,3
+TKT-FY-01748,2026-11-10,Inbound Call,Contract Renewal,Rohan Chatterjee,13,9.8,No,Yes,5
+TKT-FY-01749,2025-04-22,Chat,General Query,Zoya Naushad,13,8.8,No,Yes,4
+TKT-FY-01750,2026-01-09,Chat,General Query,Faizan Ali,20,8.4,No,Yes,5
+TKT-FY-01751,2026-11-25,Chat,Technical Issue,Faizan Ali,12,3.3,No,Yes,5
+TKT-FY-01752,2025-11-26,Chat,Account Onboarding,Sneha Das,14,1.8,No,Yes,4
+TKT-FY-01753,2025-11-12,Email,Account Onboarding,Zoya Naushad,171,9.8,No,Yes,5
+TKT-FY-01754,2025-07-22,Outbound Follow-up,Account Onboarding,Priya Nair,120,5.3,No,Yes,4
+TKT-FY-01755,2026-01-01,Inbound Call,Billing & Invoices,Priya Nair,20,1.3,No,Yes,5
+TKT-FY-01756,2026-11-02,Chat,Account Onboarding,Rohan Chatterjee,9,2.8,No,No,5
+TKT-FY-01757,2025-08-08,Inbound Call,General Query,Ankit Verma,9,7.8,No,Yes,2
+TKT-FY-01758,2026-04-29,Chat,Billing & Invoices,Sneha Das,13,0.9,No,Yes,3
+TKT-FY-01759,2026-10-20,Inbound Call,General Query,Rohan Chatterjee,13,10.5,No,No,4
+TKT-FY-01760,2026-01-06,Inbound Call, Technical Issue ,Faizan Ali,17,11.8,Yes,No,3
+TKT-FY-01761,2026-08-10,Inbound Call,Account Onboarding,Ankit Verma,12,9.6,No,Yes,4
+TKT-FY-01762,2025-12-01,Inbound Call,General Query,Rohan Chatterjee,16,20.4,Yes,No,4
+TKT-FY-01763,2026-04-19,Inbound Call,Technical Issue,Ankit Verma,19,14.7,Yes,No,3
+TKT-FY-01764,2025-04-28,Inbound Call,Contract Renewal,Ankit Verma,7,3.7,No,Yes,3
+TKT-FY-01765,2025-12-16,Email,General Query,Sneha Das,56,4.6,No,Yes,4
+TKT-FY-01766,2025-07-09,Inbound Call,Billing & Invoices,Rohan Chatterjee,14,1.6,No,Yes,5
+TKT-FY-01767,2026-04-01,Inbound Call,Account Onboarding,Faizan Ali,17,4.7,No,Yes,5
+TKT-FY-01768,2026-05-07,Inbound Call,Contract Renewal,Rohan Chatterjee,7,16.5,No,Yes,5
+TKT-FY-01769,2026-04-03,Inbound Call,Billing & Invoices,Priya Nair,17,3.2,No,Yes,3
+TKT-FY-01770,2025-12-15,Inbound Call,General Query,Zoya Naushad,17,13.9,No,Yes,4
+TKT-FY-01771,2026-01-28,Inbound Call,Technical Issue,Rohan Chatterjee,8,1.5,No,No,5
+TKT-FY-01772,2026-11-02,Email,Billing & Invoices,Sneha Das,168,1.0,No,Yes,5
+TKT-FY-01773,2025-12-22,Chat,Technical Issue,Sneha Das,10,4.1,No,Yes,4
+TKT-FY-01774,2026-11-12,Inbound Call,Contract Renewal,Rohan Chatterjee,6,21.2,No,Yes,4
+TKT-FY-01775,2026-11-29,Inbound Call,Account Onboarding,Faizan Ali,20,9.5,No,Yes,5
+TKT-FY-01776,2025-11-03,Inbound Call,General Query,Sneha Das,12,10.5,No,Yes,5
+TKT-FY-01777,2026-01-17,Inbound Call,Billing & Invoices,Faizan Ali,5,1.3,No,Yes,4
+TKT-FY-01778,2026-01-21,Inbound Call,Billing & Invoices,Sneha Das,11,2.6,No,No,4
+TKT-FY-01779,2025-11-21,Outbound Follow-up,Account Onboarding,Sneha Das,98,3.5,No,Yes,3
+TKT-FY-01780,2026-06-19,Outbound Follow-up,Billing & Invoices,Priya Nair,89,3.1,No,Yes,4
+TKT-FY-01781,2026-06-13,Inbound Call,Billing & Invoices,Faizan Ali,12,1.3,No,Yes,4
+TKT-FY-01782,2026-11-21,Email,General Query,Sneha Das,152,4.1,No,No,4
+TKT-FY-01783,2025-12-22,Inbound Call,Account Onboarding,Zoya Naushad,21,6.3,No,Yes,3
+TKT-FY-01784,2025-08-01,Inbound Call,Technical Issue,Ankit Verma,21,4.4,No,Yes,4
+TKT-FY-01785,2025-08-10,Inbound Call,General Query,Ankit Verma,9,24.9,No,Yes,1
+TKT-FY-01786,2026-11-05,Chat,Account Onboarding,Sneha Das,19,7.8,No,Yes,4
+TKT-FY-01787,2026-04-20,Email,Contract Renewal,Faizan Ali,104,14.7,No,Yes,2
+TKT-FY-01788,2026-02-06,Chat,Technical Issue,Faizan Ali,12,1.6,Yes,No,3
+TKT-FY-01789,2026-08-26,Inbound Call,General Query,Ankit Verma,10,9.3,No,Yes,5
+TKT-FY-01790,2025-04-01,Outbound Follow-up,Contract Renewal,Ankit Verma,126,13.5,No,Yes,4
+TKT-FY-01791,2025-12-31,Inbound Call,Contract Renewal,Zoya Naushad,15,10.3,No,Yes,
+TKT-FY-01792,2026-09-05,Inbound Call,Billing & Invoices,Rohan Chatterjee,13,1.2,No,Yes,4
+TKT-FY-01793,2025-12-16,Inbound Call,Contract Renewal,Ankit Verma,4,15.4,No,No,4
+TKT-FY-01794,2025-08-04,Chat,General Query,Ankit Verma,2,6.4,No,No,4
+TKT-FY-01795,2025-09-30,Inbound Call,Technical Issue,Sneha Das,11,5.0,No,Yes,4
+TKT-FY-01796,2026-10-14,Outbound Follow-up,Account Onboarding,Rohan Chatterjee,101,8.9,No,Yes,4
+TKT-FY-01797,2026-06-06,Inbound Call,Technical Issue,Priya Nair,21,12.3,Yes,No,3
+TKT-FY-01798,2026-08-21,Inbound Call,General Query,Ankit Verma,11,13.6,No,Yes,5
+TKT-FY-01799,2026-05-06,Email,Billing & Invoices,Rohan Chatterjee,37,2.1,No,Yes,4
+TKT-FY-01800,2026-03-17,Email,Account Onboarding,Sneha Das,174,4.0,No,No,
