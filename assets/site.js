@@ -1,4 +1,4 @@
-// Zoya Naushad Portfolio — Self-contained Interactive Engine (v4)
+// Zoya Naushad Portfolio — Fluid Animations, Left Drawer, Sunset/Sound Icons & Contact Us (v5)
 let soundOn = localStorage.getItem('zoya_sound') !== 'off';
 let audioCtx = null;
 
@@ -51,7 +51,7 @@ function openLeftDrawer() {
   const overlay = document.getElementById('drawerOverlay');
   if (!drawer || !overlay) return;
   overlay.style.display = 'block';
-  requestAnimationFrame(() => { drawer.style.transform = 'translateX(0)'; });
+  requestAnimationFrame(() => { drawer.style.transform = 'translate3d(0,0,0)'; });
   playTone(520, 0.05);
 }
 
@@ -59,17 +59,27 @@ function closeLeftDrawer() {
   const drawer = document.getElementById('leftDrawer');
   const overlay = document.getElementById('drawerOverlay');
   if (!drawer || !overlay) return;
-  drawer.style.transform = 'translateX(-100%)';
-  setTimeout(() => { overlay.style.display = 'none'; }, 240);
+  drawer.style.transform = 'translate3d(-100%,0,0)';
+  setTimeout(() => { overlay.style.display = 'none'; }, 260);
 }
 
 function toggleContactMenu() {
   const menu = document.getElementById('contactMenu');
   if (!menu) return;
   const isOpen = menu.getAttribute('data-open') === 'true';
-  menu.style.display = isOpen ? 'none' : 'flex';
-  menu.setAttribute('data-open', isOpen ? 'false' : 'true');
-  playTone(isOpen ? 440 : 620, 0.06, 'triangle');
+  if (isOpen) {
+    menu.style.opacity = '0';
+    menu.style.transform = 'translate3d(0,12px,0) scale(0.95)';
+    menu.style.pointerEvents = 'none';
+    menu.setAttribute('data-open', 'false');
+    playTone(440, 0.05, 'triangle');
+  } else {
+    menu.style.opacity = '1';
+    menu.style.transform = 'translate3d(0,0,0) scale(1)';
+    menu.style.pointerEvents = 'auto';
+    menu.setAttribute('data-open', 'true');
+    playTone(620, 0.06, 'triangle');
+  }
 }
 
 function openModal(title, html) {
