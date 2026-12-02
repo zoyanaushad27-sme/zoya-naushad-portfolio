@@ -226,10 +226,10 @@ function openResumeModal() {
     'Download Zoya Naushad Resume',
     `<p class="text-sm text-slate-600 dark:text-slate-300 mb-4">Choose your preferred format — both PDF and Word (.docx) share the exact same layout and styling.</p>
      <div class="flex flex-col gap-3">
-       <a href="./assets/Zoya_Naushad_Resume.pdf" target="_blank" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-gradient-to-r from-rose-600 to-purple-600 text-white font-bold text-sm shadow-lg hover:opacity-95 transition">
+       <a href="./assets/Zoya_Naushad_Resume.pdf?v=20261202b" target="_blank" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-gradient-to-r from-rose-600 to-purple-600 text-white font-bold text-sm shadow-lg hover:opacity-95 transition">
          <span>View / Download PDF Resume</span><span>PDF →</span>
        </a>
-       <a href="./assets/Zoya_Naushad_Resume.docx" download="Zoya_Naushad_Resume.docx" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-rose-50 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-bold text-sm hover:bg-rose-100 dark:hover:bg-white/15 transition">
+       <a href="./assets/Zoya_Naushad_Resume.docx?v=20261202b" download="Zoya_Naushad_Resume.docx" onclick="playTone(720);closeModal();" class="flex items-center justify-between px-5 py-3.5 rounded-2xl bg-rose-50 dark:bg-white/10 border border-rose-300 dark:border-rose-700 text-rose-700 dark:text-rose-200 font-bold text-sm hover:bg-rose-100 dark:hover:bg-white/15 transition">
          <span>Download Editable Word Resume</span><span>DOCX ↓</span>
        </a>
      </div>`
